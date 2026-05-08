@@ -60,6 +60,21 @@
 .filter-label { font-family: var(--mono); font-size: 10px; color: var(--ink-muted); text-transform: uppercase; letter-spacing: 0.08em; }
 .filter-select { font-family: var(--mono); font-size: 11px; padding: 6px 10px; border: 1.5px solid var(--grid); border-radius: 8px; background: var(--bg); color: var(--ink); outline: none; cursor: pointer; }
 .filter-select:focus { border-color: var(--accent); }
+.trend-summary { background:var(--surface); border-radius:14px; padding:14px 18px 12px; box-shadow:0 1px 3px rgba(0,0,0,.05),0 4px 16px rgba(0,0,0,.04); margin-bottom:14px; animation:sbsCardIn 0.35s ease both; }
+.ts-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; }
+.ts-headline { font-size:13px; font-weight:600; color:var(--ink); display:flex; align-items:center; gap:6px; }
+.ts-dismiss { background:none; border:none; cursor:pointer; font-size:16px; color:var(--ink-muted); padding:0; line-height:1; }
+.ts-metrics { display:flex; gap:20px; flex-wrap:wrap; }
+.ts-metric { display:flex; flex-direction:column; gap:2px; }
+.ts-metric-label { font-family:var(--mono); font-size:9px; text-transform:uppercase; letter-spacing:.08em; color:var(--ink-muted); }
+.ts-metric-value { font-family:var(--mono); font-size:11px; color:var(--ink); }
+.ts-sparkrow { display:flex; align-items:center; gap:4px; font-family:var(--mono); font-size:11px; color:var(--ink-muted); }
+.ts-dot-old { color:var(--ink-muted); opacity:.5; }
+.ts-dot-mid { color:var(--ink-muted); opacity:.75; }
+.ts-dot-new { color:var(--ink); }
+.ts-up { color:#16a34a; }
+.ts-down { color:#dc2626; }
+.ts-flat { color:var(--ink-muted); }
 .analytics-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 24px; }
 @media (max-width: 700px) { .analytics-grid { grid-template-columns: 1fr; } }
 .stat-card { background: var(--surface); border-radius: 16px; padding: 22px 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.05), 0 4px 16px rgba(0,0,0,0.04); }
@@ -405,6 +420,7 @@ input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 13px;
 
   </div>
   <div id="load-acts" class="loading-msg"><div class="spinner"></div>Fetching activities…</div>
+  <div id="trend-summary" style="display:none"></div>
   <div class="activity-list" id="act-list"></div>
   <div style="display:flex;gap:10px;flex-wrap:wrap">
     <button class="btn btn-primary" id="btn-viz" style="display:none" onclick="loadSelected()">Visualize selected →</button>
@@ -1159,11 +1175,116 @@ async function fetchActivities() {
     populateShoeFilterBar();
     initDateSlider();
     filterAndRenderList();
+    showTrendSummary();
   } catch(e) {
     document.getElementById('load-acts').style.display='none';
     showErr('picker-err','Failed: '+e.message);
   }
 }
+function showTrendSummary() {
+  const el = document.getElementById('trend-summary');
+  if (!el) return;
+
+  const now = new Date();
+  const daysAgo = n => { const d = new Date(now); d.setDate(now.getDate() - n); return d; };
+
+  const runs = S.activities.filter(a =>
+    (['Run','VirtualRun','TrailRun'].includes(a.type||'') || (a.sport_type||'').toLowerCase().includes('run')) &&
+    a.average_heartrate && a.average_speed
+  );
+
+  // Three 30-day buckets: b0=recent, b1=mid, b2=oldest
+  const bucket = (from, to) => runs.filter(a => { const d=new Date(a.start_date_local); return d>=from && d<to; });
+  const d30=daysAgo(30), d60=daysAgo(60), d90=daysAgo(90);
+  const b0=bucket(d30,now), b1=bucket(d60,d30), b2=bucket(d90,d60);
+
+  if (b0.length < 2 && b1.length < 2) { el.style.display='none'; return; }
+
+  const aeOf  = b => avg(b.map(a => a.average_speed/a.average_heartrate*1000));
+  const paceOf = b => avg(b.map(a => a.average_speed ? 1609.34/(60*a.average_speed) : null));
+
+  const ae0=aeOf(b0), ae1=aeOf(b1), ae2=aeOf(b2);
+  const p0=paceOf(b0), p1=paceOf(b1), p2=paceOf(b2);
+
+  if (ae0==null || ae1==null) { el.style.display='none'; return; }
+
+  // Trend: compare recent bucket vs prior 60-day average
+  const aeRef = ae2!=null ? (ae1+ae2)/2 : ae1;
+  const aePct = (ae0-aeRef)/aeRef*100;
+  const paceRef = p2!=null && p1!=null ? (p1+p2)/2 : p1;
+  const pacePct = p0!=null && paceRef!=null ? (paceRef-p0)/paceRef*100 : null; // positive = faster
+
+  // Headline
+  const isUp = aePct > 1.5, isDown = aePct < -1.5;
+  const icon = isUp ? '📈' : isDown ? '📉' : '〰️';
+  const direction = isUp ? 'Improving form' : isDown ? 'Form declining' : 'Steady form';
+  const aeCls = isUp ? 'ts-up' : isDown ? 'ts-down' : 'ts-flat';
+  const aePctStr = `<span class="${aeCls}">${aePct>=0?'+':''}${aePct.toFixed(1)}%</span>`;
+
+  // Build a colored spark row: values left→right, arrows colored by direction
+  // higherBetter: true = up is green (AE), false = down is green (pace)
+  function sparkRow(vals, fmt, higherBetter) {
+    return vals.map((v, i) => {
+      const prev = vals[i-1];
+      const next  = vals[i+1];
+      // Color the value based on change from previous non-null value
+      let valColor = 'var(--ink-muted)';
+      if (i > 0 && v != null && prev != null) {
+        const better = higherBetter ? v > prev : v < prev;
+        const worse  = higherBetter ? v < prev : v > prev;
+        valColor = better ? '#16a34a' : worse ? '#dc2626' : 'var(--ink-muted)';
+      }
+      const opacity = i === 0 ? '.5' : i === 1 ? '.75' : '1';
+      const valSpan = v != null
+        ? `<span style="color:${valColor};opacity:${opacity}">${fmt(v)}</span>`
+        : `<span style="opacity:.3">—</span>`;
+
+      if (i === vals.length - 1) return valSpan;
+      // Arrow between this value and next
+      let arrowColor = 'var(--ink-muted)';
+      if (v != null && next != null) {
+        const better = higherBetter ? next > v : next < v;
+        const worse  = higherBetter ? next < v : next > v;
+        arrowColor = better ? '#16a34a' : worse ? '#dc2626' : 'var(--ink-muted)';
+      }
+      return valSpan + `<span style="color:${arrowColor};opacity:.7;padding:0 3px">›</span>`;
+    }).join('');
+  }
+
+  const sparkAE   = sparkRow([ae2,ae1,ae0], v => parseFloat(v).toFixed(2), true);
+  let   sparkPace = '';
+  if (p0!=null || p1!=null || p2!=null) {
+    sparkPace = sparkRow([p2,p1,p0], fmtPace, false); // lower pace = faster = better
+  }
+
+  // Runs/wk
+  const rpw0 = (b0.length/4.3).toFixed(1), rpw1 = (b1.length/4.3).toFixed(1);
+  const volChange = b0.length - b1.length;
+  const volStr = volChange > 0 ? `<span class="ts-up">↑</span>${rpw0}/wk` : volChange < 0 ? `<span class="ts-down">↓</span>${rpw0}/wk` : `${rpw0}/wk`;
+
+  el.style.display = 'block';
+  el.innerHTML = `<div class="trend-summary">
+    <div class="ts-header">
+      <div class="ts-headline">${icon} ${direction} &nbsp;${aePctStr} &nbsp;<span style="font-size:10px;font-weight:400;color:var(--ink-muted)">vs prior 60 days</span></div>
+      <button class="ts-dismiss" onclick="document.getElementById('trend-summary').style.display='none'">×</button>
+    </div>
+    <div class="ts-metrics">
+      <div class="ts-metric">
+        <span class="ts-metric-label">Aerobic Efficiency</span>
+        <div class="ts-sparkrow">${sparkAE}</div>
+      </div>
+      ${sparkPace ? `<div class="ts-metric">
+        <span class="ts-metric-label">Avg Pace${pacePct!=null?' &nbsp;<span class="'+(pacePct>1.5?'ts-up':pacePct<-1.5?'ts-down':'ts-flat')+'">'+(pacePct>=0?'↑':'↓')+Math.abs(pacePct).toFixed(1)+'%</span>':''}</span>
+        <div class="ts-sparkrow">${sparkPace}</div>
+      </div>` : ''}
+      <div class="ts-metric">
+        <span class="ts-metric-label">Volume</span>
+        <div class="ts-sparkrow">${volStr}</div>
+      </div>
+    </div>
+  </div>`;
+}
+
 function renderList(acts) {
   const list=document.getElementById('act-list');
   list.innerHTML='';

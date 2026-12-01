@@ -18,11 +18,12 @@ def contest_distance(name):
     n = strip(name)
     if re.search(r"\b(medio marat|half marat|media marat|21 ?k|21\.1)", n):
         return 21097
-    if re.search(r"\bmarat(on|hon)\b", n) and not re.search(r"medio|half|media", n):
-        return 42195
+    # an explicit distance wins over "maraton" (in PR "maraton" often names any road race: "Maraton 5km del Pavo")
     m = re.search(r"(\d+(?:[.,]\d+)?)\s*(k|km|kms|kilometros?)\b", n)
     if m:
         return float(m[1].replace(",", ".")) * 1000
+    if re.search(r"\bmarat(on|hon)\b", n) and not re.search(r"medio|half|media", n):
+        return 42195
     m = re.search(r"(\d+(?:[.,]\d+)?)\s*(millas?|miles?|mi)\b", n) or (re.search(r"\b(una|1)\s*milla\b", n) and re.match(r"(1)", "1"))
     if m:
         v = float(str(m[1]).replace(",", ".")) if m[1] not in ("una",) else 1.0
@@ -49,7 +50,9 @@ def norm_timer(t):
     return names.get(t, t or "Timer not named (RaceResult)")
 
 
-AGE_VAL = re.compile(r"^\s*\d{1,2}\s*[-–]\s*\d{1,2}\s*(m|f|años|anos)?\s*$", re.I)
+AGE_VAL = re.compile(r"^\s*(infantil\s*)?\d{1,2}\s*[-–/]\s*\d{1,2}\s*(m|f|años|anos|masculino|femenino|ninos|ninas|niños|niñas)?\s*$", re.I)
+# events named "Maraton ..." that are really 5Ks (checked against their own labeled 5K lists)
+FIVE_K_MARATON = re.compile(r"maraton del pavo aibonito|race for the cure", re.I)
 
 
 def main():
@@ -70,7 +73,13 @@ def main():
         if not per:
             continue  # results page exists but no finishers published
         dlist = [x for x in (r.get("dist") or "").split(",") if x.strip()]
-        ev_dm = contest_distance(name) or (contest_distance(dlist[0]) if len(dlist) == 1 else None)
+        # event-level fallback for lists with no distance (wheelchair, age groups): explicit km in the name,
+        # else the biggest list that does state a distance, else the name ("maraton") or the single listed distance
+        labeled = [(n, contest_distance(v)) for v, n in per.items() if v != "_all" and contest_distance(v) and not is_kids(v)]
+        km_name = re.search(r"\d\s*(k|km|kms)\b", strip(name))
+        ev_dm = (contest_distance(name) if km_name else None) or (max(labeled)[1] if labeled else None) \
+            or (5000 if FIVE_K_MARATON.search(strip(name)) else None) \
+            or contest_distance(name) or (contest_distance(dlist[0]) if len(dlist) == 1 else None)
         kids_event = is_kids(name)
         gen = r.get("gender") or {}
         for v, n in per.items():

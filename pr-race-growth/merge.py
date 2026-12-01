@@ -1,6 +1,7 @@
 """Merge Sporthive, RaceRecord, MiCarreraPR archive and Speedhive cycling index into events + races tables."""
 import os as _os; _os.makedirs("data", exist_ok=True)
 import csv
+import re
 import json
 from collections import defaultdict
 from datetime import date
@@ -28,6 +29,9 @@ races = [dict(r, event_uid=f"SH-{r['source_event_id']}") for r in sh] + \
 
 # known source date error: Sporthive lists the 2025 Lola 5k on 2025-12-04 (race weekend was Nov 7-9)
 for r in races:
+    # Sembrando Vida ultra is a 5K + 60K event: its partial-distance lists (21K, 49K) belong to the 60K
+    if re.search(r"(?i)ultra", r["event_name"]) and re.search(r"(?i)sembr", r["event_name"]) and (r["distance_m"] or 0) > 15000:
+        r["distance_m"], r["distance_bucket"], r["sport"] = 60000, "Marathon+", "Running"
     if "lola" in r["event_name"].lower() and r["date"] == "2025-12-04":
         r["date"] = "2025-11-07"
 
@@ -234,6 +238,8 @@ for e in ev.values():
     e["distance_groups"] = "|".join(k for k in b if b[k] > 0) if b else ""
     e["distances_km"] = ", ".join(f"{x:g}" for x in sorted(e.pop("distances")))
     e["is_virtual"] = e["modality"] == "Virtual"
+    if e["is_virtual"]:
+        e["municipality"] = "Virtual"
     e["has_virtual_option"] = e["modality"] != "In-person"
     e["year"] = int(e["date"][:4])
     e["month"] = int(e["date"][5:7])
@@ -255,6 +261,10 @@ keep = {e["event_uid"] for e in out}
 rcols = ["event_uid", "date", "event_name", "municipality", "sport", "race_name", "distance_m", "distance_bucket",
          "finishers", "men", "women", "avg_speed_kmh", "avg_time", "median_time", "is_trail", "is_virtual", "timer", "source"]
 races = [r for r in races if r["event_uid"] in keep]
+virt = {e["event_uid"] for e in out if e["is_virtual"]}
+for r in races:
+    if r["event_uid"] in virt:
+        r["municipality"] = "Virtual"
 with open("data/pr_race_distances.csv", "w", newline="", encoding="utf-8") as f:
     w = csv.DictWriter(f, fieldnames=rcols, extrasaction="ignore")
     w.writeheader(); w.writerows(races)

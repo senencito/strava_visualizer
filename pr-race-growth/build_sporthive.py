@@ -64,14 +64,19 @@ def main():
             continue
         sport = sport_of(e["name"], e.get("type"))
         name_l = e["name"].lower()
+        is_ultra = re.search(r"\bultra\b", name_l) and "sembr" in name_l
+        if is_ultra:
+            sport = "Running"  # Sembrando Vida ultra is a run (5K + 60K event), not a triathlon
         races_in = []
         for x in e["races"]:
             x = dict(x)
             # known source errors (checked against other platforms / other years)
             if "ibiza" in name_l and x.get("m") == 21000:
                 continue  # 959-runner "21k" list uploaded into a 5K; RaceRecord's copy has only the 5K
-            if x.get("m") == 8046 and re.search(r"\b5\s?k\b", name_l):
-                x["m"] = 5000  # 5 miles entered for a 5 km race
+            if re.search(r"\b5\s?k\b", name_l) and 5000 < (x.get("m") or 0) <= 8100:
+                x["m"] = 5000  # a race named 5K entered as 5 miles / 6 km / 5.68 km
+            if is_ultra and (x.get("m") or 0) > 15000:
+                x["m"] = 60000  # the ultra's partial-distance lists belong to its 60K
             races_in.append(x)
         for r in collapse(races_in, sport):
             if r["distance_m"] > 300000:  # bogus (e.g. 600,000 m kids heats)

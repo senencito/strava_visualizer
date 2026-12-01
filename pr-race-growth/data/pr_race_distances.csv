@@ -1,5 +1,5 @@
 event_uid,date,event_name,municipality,sport,race_name,distance_m,distance_bucket,finishers,men,women,avg_speed_kmh,avg_time,median_time,is_trail,is_virtual,timer,source
-SH-7431162530193249792,2026-02-22,5k Del Frio,Adjuntas,Running,,6000,6–9K,527,300,227,8.87,,,False,False,MiCarreraPR,Sporthive
+SH-7431162530193249792,2026-02-22,5k Del Frio,Adjuntas,Running,,5000,5K,527,300,227,8.87,,,False,False,MiCarreraPR,Sporthive
 SH-7431176441592329216,2026-02-22,5k Por Tu Heroe 'Hogar Infantil Jesus Nazareno',Isabela,Running,,5000,5K,460,253,207,8.78,,,False,False,MiCarreraPR,Sporthive
 SH-7431000077344184832,2026-02-21,Segundo Encuentro de Runners y Joggers,Ponce,Running,,5000,5K,481,215,266,8.02,,,False,False,MiCarreraPR,Sporthive
 SH-7430942640752750336,2026-02-21,Run Roses 5k,Arecibo,Running,,5000,5K,1523,525,998,7.87,,,False,False,MiCarreraPR,Sporthive
@@ -9,7 +9,7 @@ SH-7428620493671526400,2026-02-15,Trialo de Toa Baja,Toa Baja,Triathlon,,29768,T
 SH-7428620493671526400,2026-02-15,Trialo de Toa Baja,Toa Baja,Triathlon,,78047,Triathlon,93,69,17,19.45,,,False,False,MiCarreraPR,Sporthive
 SH-7428620493671526400,2026-02-15,Trialo de Toa Baja,Toa Baja,Triathlon,,32186,Triathlon,22,22,,17.4,,,False,False,MiCarreraPR,Sporthive
 SH-7426226801023455744,2026-02-08,3ra Edicion 5k Run Nax,Aibonito,Running,,5000,5K,212,126,85,9.73,,,False,False,MiCarreraPR,Sporthive
-SH-7426083022695159040,2026-02-07,5k Dos Pueblos,Coamo,Running,,5021,5K,695,341,354,8.7,,,False,False,MiCarreraPR,Sporthive
+SH-7426083022695159040,2026-02-07,5k Dos Pueblos,Coamo,Running,,5000,5K,695,341,354,8.7,,,False,False,MiCarreraPR,Sporthive
 SH-7426371769115772160,2026-02-08,10k Puente Atirantado 2026,Naranjito,Running,,10000,10K,806,388,418,9.06,,,False,False,MiCarreraPR,Sporthive
 SH-7425741379516621056,2026-02-07,Fundacion Forjadores de Esperanza 02.07.2026,Canóvanas,Running,,5000,5K,325,165,160,7.51,,,False,False,MiCarreraPR,Sporthive
 SH-7423599045534441728,2026-02-01,Ruta Union 5.34k,San Juan,Running,,5340,5K,981,451,530,7.9,,,False,False,MiCarreraPR,Sporthive
@@ -206,7 +206,7 @@ SH-7314484215968793088,2025-04-06,5k Once Upon a Time,San Juan,Running,,5000,5K,
 SH-7312213329393101056,2025-03-30,5k San Patricio 2025,Guaynabo,Running,,5000,5K,3037,1496,1541,7.7,,,False,False,MiCarreraPR,Sporthive
 SH-7309622360255480576,2025-03-22,Sembrando Vida 60k,Toa Baja,Running,,30000,22–41K,5,,,4.35,,,False,False,MiCarreraPR,Sporthive
 SH-7309622360255480576,2025-03-22,Sembrando Vida 60k,Toa Baja,Running,,59545,Marathon+,19,,,8.49,,,False,False,MiCarreraPR,Sporthive
-SH-7309622360255480576,2025-03-22,5k Sembrando Vidas,Toa Baja,Running,,5680,5K,276,117,159,7.73,,,False,False,MiCarreraPR,Sporthive
+SH-7309622360255480576,2025-03-22,5k Sembrando Vidas,Toa Baja,Running,,5000,5K,276,117,159,7.73,,,False,False,MiCarreraPR,Sporthive
 SH-7306709586429472512,2025-03-14,5k Med Centro,Ponce,Running,,5000,5K,1335,678,655,8.14,,,False,False,MiCarreraPR,Sporthive
 SH-7304330500988251648,2025-03-08,Deja Tu Huella (UAGM) 03.08.2025,San Juan,Running,,5000,5K,730,398,330,7.96,,,False,False,MiCarreraPR,Sporthive
 SH-7309423722303402240,2025-03-22,13k Malelo 2025 (2),Luquillo,Running,,13500,11–20K,557,361,196,9.63,,,False,False,MiCarreraPR,Sporthive
@@ -376,8 +376,7 @@ SH-7175241342044795136,2024-03-16,San Patricio - Carrera 1200m,Guaynabo,Running,
 SH-7175241342044795136,2024-03-16,San Patricio - Carrera 600m,Guaynabo,Running,,600,Kids/<1.5K,13,5,8,10.79,,,False,False,MiCarreraPR,Sporthive
 SH-7175219626689121280,2024-03-16,San Patricio - Carrera 800m,,Running,,800,Kids/<1.5K,3,,,11.4,,,False,False,MiCarreraPR,Sporthive
 SH-7174874998380403712,2024-03-15,5k Sembrando Vidas,Toa Baja,Running,,5000,5K,246,110,132,7.74,,,False,False,MiCarreraPR,Sporthive
-SH-7174874998380403712,2024-03-16,ULTRA SEMBRANDO VIDAD,Toa Baja,Triathlon,,48280,Triathlon,1,1,,7.09,,,False,False,Other (MyLaps),Sporthive
-SH-7174874998380403712,2024-03-16,ULTRA SEMBRANDO VIDAD,Toa Baja,Triathlon,,64374,Triathlon,10,7,3,9.02,,,False,False,Other (MyLaps),Sporthive
+SH-7174874998380403712,2024-03-16,ULTRA SEMBRANDO VIDAD,Toa Baja,Running,,60000,Marathon+,11,8,3,8.84,,,False,False,Other (MyLaps),Sporthive
 SH-7170123811217847040,2024-03-02,5K UNIENDO GENERACIONES COLEGIO DE CPA,San Juan,Running,,5000,5K,467,232,234,7.52,,,False,False,MiCarreraPR,Sporthive
 SH-7172565341026926848,2024-03-10,5k Colegio Congregación Mita - Abraza tu Salud,San Juan,Running,,5000,5K,610,290,308,7.1,,,False,False,MiCarreraPR,Sporthive
 SH-7170038903958043648,2024-03-03,62da Edición Medio Maraton San Blas,Coamo,Running,,21000,Half (21K),1820,1217,603,9.3,,,False,False,MiCarreraPR,Sporthive
@@ -518,7 +517,7 @@ SH-7005185939934914048,2022-12-04,5k Rio Blanco,Naguabo,Running,,5000,5K,152,89,
 SH-7004632374459040256,2022-12-03,5k_10k Disability Pride Run,San Juan,Running,,5000,5K,316,,,12.64,,,False,False,MiCarreraPR,Sporthive
 SH-7004632374459040256,2022-12-03,5k_10k Disability Pride Run,San Juan,Running,,10000,10K,250,,,9.03,,,False,False,MiCarreraPR,Sporthive
 SH-7004977672656954112,2022-12-04,5k Cupey Ville Seniors  2023,San Juan,Running,,5000,5K,141,,,7.95,,,False,False,MiCarreraPR,Sporthive
-SH-7001299986546158080,2022-11-24,5k Turkey Run Puerto Rico,San Juan,Running,,5149,5K,792,370,422,8.64,,,False,False,MiCarreraPR,Sporthive
+SH-7001299986546158080,2022-11-24,5k Turkey Run Puerto Rico,San Juan,Running,,5000,5K,792,370,422,8.64,,,False,False,MiCarreraPR,Sporthive
 SH-6995105694187848448,2022-11-06,5k Mayaguez Mall,Mayagüez,Running,,5000,5K,290,173,115,8.0,,,False,False,MiCarreraPR,Sporthive
 SH-7000224191695676160,2022-11-20,5k de la Salud,Lares,Running,,5000,5K,155,,,8.7,,,False,False,MiCarreraPR,Sporthive
 SH-6995063740946436608,2022-11-05,AGUADILLA 5K DE LA BAHIA SAN CARLOS BARROMEO,Aguadilla,Running,,5000,5K,232,116,116,7.83,,,False,False,MiCarreraPR,Sporthive
@@ -584,10 +583,9 @@ SH-6936490307586080000,2022-05-29,Event-2022-05-29,Loíza,Triathlon,,15750,Triat
 SH-6936490307586080000,2022-05-29,Event-2022-05-29,Loíza,Triathlon,,51500,Triathlon,13,11,1,20.58,,,False,False,MiCarreraPR,Sporthive
 SH-6933967620557931776,2022-05-21,Event-2022-05-22 LA SERIE DUALO DE DORADO,Dorado,Duathlon,,27500,Duathlon,127,94,28,19.4,,,False,False,MiCarreraPR,Sporthive
 SH-6933622176309433856,2022-05-21,TITANS RACE COMERIO,Comerío,Running,,5000,5K,929,,,1.61,,,False,False,MiCarreraPR,Sporthive
-SH-6931631411697875968,2022-05-14,Event-2022-05-15 5k Fiestas Patronales de Arecibo,Arecibo,Running,,5021,5K,260,182,74,11.85,,,False,False,MiCarreraPR,Sporthive
-SH-6931631411697875968,2022-05-14,Event-2022-05-15 5k Fiestas Patronales de Arecibo,Arecibo,Running,,5000,5K,0,,,,,,False,False,MiCarreraPR,Sporthive
+SH-6931631411697875968,2022-05-14,Event-2022-05-15 5k Fiestas Patronales de Arecibo,Arecibo,Running,,5000,5K,260,182,74,11.85,,,False,False,MiCarreraPR,Sporthive
 SH-6925995104312737792,2022-05-01,Fajardo OCR,Fajardo,Running,,2414,<5K,128,,,3.26,,,False,False,MiCarreraPR,Sporthive
-SH-6927102900968284672,2022-05-01,5k Survivor,San Juan,Running,,5021,5K,742,,,8.07,,,False,False,MiCarreraPR,Sporthive
+SH-6927102900968284672,2022-05-01,5k Survivor,San Juan,Running,,5000,5K,742,,,8.07,,,False,False,MiCarreraPR,Sporthive
 SH-6916121253913325824,2022-04-01,Event-2022 HEAT 3.SALINAS,Salinas,Triathlon,,5200,Triathlon,18,18,,22.28,,,False,False,MiCarreraPR,Sporthive
 SH-6923802055275697152,2022-04-23,SECTOR 6,Manatí,Running,,2300,<5K,405,,,7.53,,,False,False,MiCarreraPR,Sporthive
 SH-6915823509596514560,2022-04-01,Event-2022-04-02 TRIATLON DE NINOS,Salinas,Triathlon,,625,Triathlon,0,,,,,,False,False,MiCarreraPR,Sporthive
@@ -600,14 +598,14 @@ SH-6905997865211947008,2022-03-06,CAMPAMENTO DE TRIATLON,Salinas,Triathlon,,2550
 SH-6905997865211947008,2022-03-06,CAMPAMENTO DE TRIATLON,Salinas,Triathlon,,5010,Triathlon,4,,,19.22,,,False,False,MiCarreraPR,Sporthive
 SH-6905997865211947008,2022-03-06,CAMPAMENTO DE TRIATLON,Salinas,Triathlon,,5100,Triathlon,7,,,16.32,,,False,False,MiCarreraPR,Sporthive
 SH-6905997865211947008,2022-03-06,CAMPAMENTO DE TRIATLON,Salinas,Triathlon,,8200,Triathlon,8,,,16.72,,,False,False,MiCarreraPR,Sporthive
-SH-6913667470266790912,2022-03-27,Event-2022-03-27 5K LEVANTA TUS HUELLAS UAGM,San Juan,Running,,5021,5K,340,,,7.44,,,False,False,MiCarreraPR,Sporthive
+SH-6913667470266790912,2022-03-27,Event-2022-03-27 5K LEVANTA TUS HUELLAS UAGM,San Juan,Running,,5000,5K,340,,,7.44,,,False,False,MiCarreraPR,Sporthive
 SH-6913683731012974592,2022-03-27,Event-2022-03-27 DUALO CAPITAN,Arecibo,Duathlon,,28356,Duathlon,149,95,44,20.77,,,False,False,MiCarreraPR,Sporthive
 SH-6901002813824832000,2022-02-20,TRIALO DE TOA BAJA,Toa Baja,Triathlon,,27036,Triathlon,79,60,17,15.69,,,False,False,MiCarreraPR,Sporthive
 SH-6901002813824832000,2022-02-20,TRIALO DE TOA BAJA,Toa Baja,Triathlon,,79821,Triathlon,98,76,16,19.34,,,False,False,MiCarreraPR,Sporthive
 SH-f08effae-e968-487b-8979-97e5efe2f8cc,2026-03-20,5k Glow in the Dark,Mayagüez,Running,,5000,5K,300,,,9.35,,,False,False,Other (MyLaps),Sporthive
-RR-6219,2026-03-20,ULTRA SEMBRNADO VIDA,Toa Baja,Running,,21000,Half (21K),17,,,,,,False,False,Other (MyLaps),Sporthive
-RR-6219,2026-03-20,ULTRA SEMBRNADO VIDA,Toa Baja,Running,,60000,Marathon+,20,,,,,,False,False,Other (MyLaps),Sporthive
-RR-6219,2026-03-20,ULTRA SEMBRNADO VIDA,Toa Baja,Running,,49000,Marathon+,4,,,,,,False,False,Other (MyLaps),Sporthive
+RR-6219,2026-03-21,Sembrando Vida Ultra,Toa Baja,Running,21k,60000,Marathon+,12,,,6.64,3:09:42,3:41:45,False,False,MiCarreraPR,RaceRecord
+RR-6219,2026-03-21,Sembrando Vida Ultra,Toa Baja,Running,49k,60000,Marathon+,2,1,1,7.08,6:55:15,6:58:22,False,False,MiCarreraPR,RaceRecord
+RR-6219,2026-03-21,Sembrando Vida Ultra,Toa Baja,Running,60k,60000,Marathon+,15,,,8.48,7:04:40,7:16:44,False,False,MiCarreraPR,RaceRecord
 RR-6219,2026-03-22,5k Sembrando Vida,Toa Baja,Running,5k,5000,5K,192,,,7.6,39:28,36:38,False,False,MiCarreraPR,RaceRecord
 RR-6219,2026-03-22,5k Sembrando Vida,Toa Baja,Running,Silla de Ruedas,5000,5K,2,2,,5.89,50:57,1:08:56,False,False,MiCarreraPR,RaceRecord
 SH-3e952235-336d-4f14-a9fd-9b696d93e745,2026-03-14,MedCentro,Ponce,Running,,5000,5K,3131,,,8.59,,,False,False,Other (MyLaps),Sporthive
@@ -1035,40 +1033,40 @@ RR-6898,2026-11-29,5k de los Santos Inocentes,Hatillo,Running,5k,5000,5K,893,,,7
 RR-6171,2026-03-01,64ta Edición - Medio Maratón San Blas,Coamo,Running,21K General,21000,Half (21K),4251,2824,1427,9.04,2:19:25,,False,False,MiCarreraPR,RaceRecord
 RR-6171,2026-03-01,64ta Edición - Medio Maratón San Blas,Coamo,Running,21K Wheelchair,21000,Half (21K),4,3,1,8.92,2:21:18,2:33:45,False,False,MiCarreraPR,RaceRecord
 RX-224631,2023-03-12,Run Knight Run 3k &5k Fun,Mayagüez,Running,,3000,<5K,225,,,,,,False,False,MiResultadoOnline,RaceResult
-RX-224861,2023-04-15,XTERRA Puerto Rico and TRAIL RUN,Fajardo,Triathlon,XTRERRA Duathlon,,Triathlon,12,,,,,,True,False,Timer not named (RaceResult),RaceResult
-RX-224861,2023-04-15,XTERRA Puerto Rico and TRAIL RUN,Fajardo,Triathlon,XTERRA Triathlon,,Triathlon,29,,,,,,True,False,Timer not named (RaceResult),RaceResult
+RX-224861,2023-04-15,XTERRA Puerto Rico and TRAIL RUN,Fajardo,Triathlon,XTRERRA Duathlon,10000,Triathlon,12,,,,,,True,False,Timer not named (RaceResult),RaceResult
+RX-224861,2023-04-15,XTERRA Puerto Rico and TRAIL RUN,Fajardo,Triathlon,XTERRA Triathlon,10000,Triathlon,29,,,,,,True,False,Timer not named (RaceResult),RaceResult
 RX-224861,2023-04-15,XTERRA Puerto Rico and TRAIL RUN,Fajardo,Triathlon,XTERRA Trail Run 10km,10000,Triathlon,37,,,,,,True,False,Timer not named (RaceResult),RaceResult
 RX-224861,2023-04-15,XTERRA Puerto Rico and TRAIL RUN,Fajardo,Triathlon,XTERRA Trail Run 21km,21097,Triathlon,36,,,,,,True,False,Timer not named (RaceResult),RaceResult
-RX-224861,2023-04-15,XTERRA Puerto Rico and TRAIL RUN,Fajardo,Triathlon,XTERRA TRI ELITE DIVISION,,Triathlon,3,,,,,,True,False,Timer not named (RaceResult),RaceResult
-RX-224861,2023-04-15,XTERRA Puerto Rico and TRAIL RUN,Fajardo,Triathlon,XTERRA Sprint,,Triathlon,20,,,,,,True,False,Timer not named (RaceResult),RaceResult
-RX-224861,2023-04-15,XTERRA Puerto Rico and TRAIL RUN,Fajardo,Triathlon,Full XTERRA Mixed Relay,,Triathlon,4,,,,,,True,False,Timer not named (RaceResult),RaceResult
-RX-224861,2023-04-15,XTERRA Puerto Rico and TRAIL RUN,Fajardo,Triathlon,XTERRA SWIM RUN 6-7,,Triathlon,2,,,,,,True,False,Timer not named (RaceResult),RaceResult
-RX-224861,2023-04-15,XTERRA Puerto Rico and TRAIL RUN,Fajardo,Triathlon,XTERRA SWIM RUN 8-9,,Triathlon,4,,,,,,True,False,Timer not named (RaceResult),RaceResult
-RX-224861,2023-04-15,XTERRA Puerto Rico and TRAIL RUN,Fajardo,Triathlon,XTERRA SWIM RUN 10-11,,Triathlon,9,,,,,,True,False,Timer not named (RaceResult),RaceResult
-RX-224861,2023-04-15,XTERRA Puerto Rico and TRAIL RUN,Fajardo,Triathlon,XTERRA SWIM RUN 12-13,,Triathlon,4,,,,,,True,False,Timer not named (RaceResult),RaceResult
-RX-224861,2023-04-15,XTERRA Puerto Rico and TRAIL RUN,Fajardo,Triathlon,XTERRA SWIM RUN 14-15,,Triathlon,6,,,,,,True,False,Timer not named (RaceResult),RaceResult
-RX-224861,2023-04-15,XTERRA Puerto Rico and TRAIL RUN,Fajardo,Triathlon,XTERRA SWIM RUN 16+,,Triathlon,11,,,,,,True,False,Timer not named (RaceResult),RaceResult
-RX-229465,2023-01-29,Acuatlon Copa Olimpica 2023,Toa Baja,Triathlon,6-7M,,Triathlon,2,,,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-229465,2023-01-29,Acuatlon Copa Olimpica 2023,Toa Baja,Triathlon,6-7F,,Triathlon,1,,,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-224861,2023-04-15,XTERRA Puerto Rico and TRAIL RUN,Fajardo,Triathlon,XTERRA TRI ELITE DIVISION,10000,Triathlon,3,,,,,,True,False,Timer not named (RaceResult),RaceResult
+RX-224861,2023-04-15,XTERRA Puerto Rico and TRAIL RUN,Fajardo,Triathlon,XTERRA Sprint,10000,Triathlon,20,,,,,,True,False,Timer not named (RaceResult),RaceResult
+RX-224861,2023-04-15,XTERRA Puerto Rico and TRAIL RUN,Fajardo,Triathlon,Full XTERRA Mixed Relay,10000,Triathlon,4,,,,,,True,False,Timer not named (RaceResult),RaceResult
+RX-224861,2023-04-15,XTERRA Puerto Rico and TRAIL RUN,Fajardo,Triathlon,XTERRA SWIM RUN 6-7,10000,Triathlon,2,,,,,,True,False,Timer not named (RaceResult),RaceResult
+RX-224861,2023-04-15,XTERRA Puerto Rico and TRAIL RUN,Fajardo,Triathlon,XTERRA SWIM RUN 8-9,10000,Triathlon,4,,,,,,True,False,Timer not named (RaceResult),RaceResult
+RX-224861,2023-04-15,XTERRA Puerto Rico and TRAIL RUN,Fajardo,Triathlon,XTERRA SWIM RUN 10-11,10000,Triathlon,9,,,,,,True,False,Timer not named (RaceResult),RaceResult
+RX-224861,2023-04-15,XTERRA Puerto Rico and TRAIL RUN,Fajardo,Triathlon,XTERRA SWIM RUN 12-13,10000,Triathlon,4,,,,,,True,False,Timer not named (RaceResult),RaceResult
+RX-224861,2023-04-15,XTERRA Puerto Rico and TRAIL RUN,Fajardo,Triathlon,XTERRA SWIM RUN 14-15,10000,Triathlon,6,,,,,,True,False,Timer not named (RaceResult),RaceResult
+RX-224861,2023-04-15,XTERRA Puerto Rico and TRAIL RUN,Fajardo,Triathlon,XTERRA SWIM RUN 16+,10000,Triathlon,11,,,,,,True,False,Timer not named (RaceResult),RaceResult
+RX-229465,2023-01-29,Acuatlon Copa Olimpica 2023,Toa Baja,Triathlon,6-7M,15,Triathlon,2,,,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-229465,2023-01-29,Acuatlon Copa Olimpica 2023,Toa Baja,Triathlon,6-7F,15,Triathlon,1,,,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-229465,2023-01-29,Acuatlon Copa Olimpica 2023,Toa Baja,Triathlon,10-11M,11,Triathlon,4,,,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-229465,2023-01-29,Acuatlon Copa Olimpica 2023,Toa Baja,Triathlon,12-13M,13,Triathlon,3,,,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-229465,2023-01-29,Acuatlon Copa Olimpica 2023,Toa Baja,Triathlon,Sprint Distance,,Triathlon,23,,,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-229465,2023-01-29,Acuatlon Copa Olimpica 2023,Toa Baja,Triathlon,Sprint Distance Femina,,Triathlon,11,,,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-229465,2023-01-29,Acuatlon Copa Olimpica 2023,Toa Baja,Triathlon,Sprint Distance,15,Triathlon,23,,,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-229465,2023-01-29,Acuatlon Copa Olimpica 2023,Toa Baja,Triathlon,Sprint Distance Femina,15,Triathlon,11,,,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-229465,2023-01-29,Acuatlon Copa Olimpica 2023,Toa Baja,Triathlon,14-15M,15,Triathlon,4,,,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-229465,2023-01-29,Acuatlon Copa Olimpica 2023,Toa Baja,Triathlon,14-15F,,Triathlon,3,,,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-229465,2023-01-29,Acuatlon Copa Olimpica 2023,Toa Baja,Triathlon,12-13F,,Triathlon,4,,,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-229465,2023-01-29,Acuatlon Copa Olimpica 2023,Toa Baja,Triathlon,10-11F,,Triathlon,3,,,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-229465,2023-01-29,Acuatlon Copa Olimpica 2023,Toa Baja,Triathlon,8-9M,,Triathlon,2,,,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-229465,2023-01-29,Acuatlon Copa Olimpica 2023,Toa Baja,Triathlon,Special Olympics,,Triathlon,3,,,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-229465,2023-01-29,Acuatlon Copa Olimpica 2023,Toa Baja,Triathlon,14-15F,15,Triathlon,3,,,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-229465,2023-01-29,Acuatlon Copa Olimpica 2023,Toa Baja,Triathlon,12-13F,15,Triathlon,4,,,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-229465,2023-01-29,Acuatlon Copa Olimpica 2023,Toa Baja,Triathlon,10-11F,15,Triathlon,3,,,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-229465,2023-01-29,Acuatlon Copa Olimpica 2023,Toa Baja,Triathlon,8-9M,15,Triathlon,2,,,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-229465,2023-01-29,Acuatlon Copa Olimpica 2023,Toa Baja,Triathlon,Special Olympics,15,Triathlon,3,,,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-231068,2023-01-22,5k Frank Alvarado,Ponce,Running,5km,5000,5K,225,,,,,,False,False,MiResultadoOnline,RaceResult
 RX-231068,2023-01-22,5k Frank Alvarado,Ponce,Running,Silla de ruedas,5000,5K,2,,,,,,False,False,MiResultadoOnline,RaceResult
 RX-231068,2023-01-22,5km Frank Alvarado Carrera de Ninos,Ponce,Running,10-11M,11,Kids/<1.5K,7,,,,,,False,False,MiResultadoOnline,RaceResult
 RX-231068,2023-01-22,5km Frank Alvarado Carrera de Ninos,Ponce,Running,12-14M,14,Kids/<1.5K,4,,,,,,False,False,MiResultadoOnline,RaceResult
 RX-231194,2023-05-27,Festival Caribe,Vieques,Swim,Open water Swim 4k,4000,Swim,6,,,,,,False,False,MiResultadoOnline,RaceResult
-RX-231194,2023-05-27,Festival Caribe,Vieques,Swim,Open Water Swim 2500/ asistida,,Swim,22,,,,,,False,False,MiResultadoOnline,RaceResult
-RX-231194,2023-05-27,Festival Caribe,Vieques,Swim,Open water swim 500,,Swim,3,,,,,,False,False,MiResultadoOnline,RaceResult
+RX-231194,2023-05-27,Festival Caribe,Vieques,Swim,Open Water Swim 2500/ asistida,5000,Swim,22,,,,,,False,False,MiResultadoOnline,RaceResult
+RX-231194,2023-05-27,Festival Caribe,Vieques,Swim,Open water swim 500,5000,Swim,3,,,,,,False,False,MiResultadoOnline,RaceResult
 RX-231194,2023-05-27,Festival Caribe,Vieques,Running,5km Run,5000,5K,60,,,,,,False,False,MiResultadoOnline,RaceResult
-RX-231194,2023-05-27,Festival Caribe,Vieques,Triathlon,Sprint Triathlon,,Triathlon,17,,,,,,False,False,MiResultadoOnline,RaceResult
+RX-231194,2023-05-27,Festival Caribe,Vieques,Triathlon,Sprint Triathlon,5000,Triathlon,17,,,,,,False,False,MiResultadoOnline,RaceResult
 RX-231614,2023-01-22,Triportivo 2023,Cabo Rojo,Triathlon,Sprint Distance,,Triathlon,50,,,,,,False,False,MiResultadoOnline,RaceResult
 RX-231614,2023-01-22,Triportivo 2023,Cabo Rojo,Triathlon,Olympic Distance,,Triathlon,26,,,,,,False,False,MiResultadoOnline,RaceResult
 RX-231614,2023-01-22,Triportivo 2023,Cabo Rojo,Triathlon,Relevo Sprint,,Triathlon,2,,,,,,False,False,MiResultadoOnline,RaceResult
@@ -1101,13 +1099,13 @@ RX-238938,2023-04-22,Duatlon Kids @ Salinas Speedway,Salinas,Triathlon,10/11,,Tr
 RX-238938,2023-04-22,Duatlon Kids @ Salinas Speedway,Salinas,Triathlon,8/9,,Triathlon,4,,,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-238938,2023-04-22,Duatlon Kids @ Salinas Speedway,Salinas,Triathlon,6/7,,Triathlon,1,,,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-238938,2023-04-22,Duatlon Kids @ Salinas Speedway,Salinas,Triathlon,4/5,,Triathlon,3,,,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-247803,2023-06-03,Triatlon Juegos de PR,San Juan,Triathlon,16-17,,Triathlon,7,,,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-247803,2023-06-03,Triatlon Juegos de PR,San Juan,Triathlon,14-15,,Triathlon,8,,,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-247803,2023-06-03,Triatlon Juegos de PR,San Juan,Triathlon,12-13,,Triathlon,7,,,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-247803,2023-06-03,Triatlon Juegos de PR,San Juan,Triathlon,16-17,11,Triathlon,7,,,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-247803,2023-06-03,Triatlon Juegos de PR,San Juan,Triathlon,14-15,11,Triathlon,8,,,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-247803,2023-06-03,Triatlon Juegos de PR,San Juan,Triathlon,12-13,11,Triathlon,7,,,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-247803,2023-06-03,Triatlon Juegos de PR,San Juan,Triathlon,10-11M,11,Triathlon,7,,,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-247803,2023-06-03,Triatlon Juegos de PR,San Juan,Triathlon,10-11F,,Triathlon,9,,,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-247803,2023-06-03,Triatlon Juegos de PR,San Juan,Triathlon,8-9,,Triathlon,5,,,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-247803,2023-06-03,Triatlon Juegos de PR,San Juan,Triathlon,6-7,,Triathlon,2,,,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-247803,2023-06-03,Triatlon Juegos de PR,San Juan,Triathlon,10-11F,11,Triathlon,9,,,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-247803,2023-06-03,Triatlon Juegos de PR,San Juan,Triathlon,8-9,11,Triathlon,5,,,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-247803,2023-06-03,Triatlon Juegos de PR,San Juan,Triathlon,6-7,11,Triathlon,2,,,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-248952,2023-06-11,5K por lo Valores,San Juan,Running,5km,5000,5K,470,,,,,,False,False,MiResultadoOnline,RaceResult
 RX-248952,2023-06-11,5K por lo Valores,San Juan,Running,OEG,5000,5K,20,,,,,,False,False,MiResultadoOnline,RaceResult
 RX-248952,2023-06-11,5K por lo Valores,San Juan,Running,Silla de Ruedas,5000,5K,2,,,,,,False,False,MiResultadoOnline,RaceResult
@@ -1153,18 +1151,18 @@ RX-266950,2023-11-14,LdC Camina y Corre contra la Diabetes,Carolina,Running,5km 
 RX-266950,2023-11-14,LdC Camina y Corre contra la Diabetes,Carolina,Running,3km Caminantes,3000,<5K,84,,,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-266958,2023-10-21,LAMEPI XC 2023 Stage 2,Trujillo Alto,Running,Girls MINI,,Unknown,93,,,,,,False,False,MiResultadoOnline,RaceResult
 RX-266958,2023-10-21,LAMEPI XC 2023 Stage 2,Trujillo Alto,Running,Boys Mini,,Unknown,90,,,,,,False,False,MiResultadoOnline,RaceResult
-RX-267230,2024-04-06,XTERRA Puerto Rico & Trail Run,Cabo Rojo,Triathlon,XTRERRA Duathlon,,Triathlon,29,,,,,,True,False,Timer not named (RaceResult),RaceResult
-RX-267230,2024-04-06,XTERRA Puerto Rico & Trail Run,Cabo Rojo,Triathlon,XTERRA Triathlon Championship Race,,Triathlon,37,,,,,,True,False,Timer not named (RaceResult),RaceResult
+RX-267230,2024-04-06,XTERRA Puerto Rico & Trail Run,Cabo Rojo,Triathlon,XTRERRA Duathlon,10000,Triathlon,29,,,,,,True,False,Timer not named (RaceResult),RaceResult
+RX-267230,2024-04-06,XTERRA Puerto Rico & Trail Run,Cabo Rojo,Triathlon,XTERRA Triathlon Championship Race,10000,Triathlon,37,,,,,,True,False,Timer not named (RaceResult),RaceResult
 RX-267230,2024-04-06,XTERRA Puerto Rico & Trail Run,Cabo Rojo,Triathlon,XTERRA Trail Run 10km,10000,Triathlon,108,,,,,,True,False,Timer not named (RaceResult),RaceResult
 RX-267230,2024-04-06,XTERRA Puerto Rico & Trail Run,Cabo Rojo,Triathlon,XTERRA Trail Run 21km,21097,Triathlon,52,,,,,,True,False,Timer not named (RaceResult),RaceResult
-RX-267230,2024-04-06,XTERRA Puerto Rico & Trail Run,Cabo Rojo,Triathlon,XTERRA Sprint,,Triathlon,41,,,,,,True,False,Timer not named (RaceResult),RaceResult
-RX-267230,2024-04-06,XTERRA Puerto Rico & Trail Run,Cabo Rojo,Triathlon,XTERRA SWIM RUN 8-9,,Triathlon,2,,,,,,True,False,Timer not named (RaceResult),RaceResult
-RX-267230,2024-04-06,XTERRA Puerto Rico & Trail Run,Cabo Rojo,Triathlon,XTERRA SWIM RUN 10-11,,Triathlon,8,,,,,,True,False,Timer not named (RaceResult),RaceResult
-RX-267230,2024-04-06,XTERRA Puerto Rico & Trail Run,Cabo Rojo,Triathlon,XTERRA SWIM RUN 12-13,,Triathlon,12,,,,,,True,False,Timer not named (RaceResult),RaceResult
-RX-267230,2024-04-06,XTERRA Puerto Rico & Trail Run,Cabo Rojo,Triathlon,XTERRA SWIM RUN 14-15,,Triathlon,9,,,,,,True,False,Timer not named (RaceResult),RaceResult
-RX-267230,2024-04-06,XTERRA Puerto Rico & Trail Run,Cabo Rojo,Triathlon,XTERRA SWIM Categoria Adaptada,,Triathlon,2,,,,,,True,False,Timer not named (RaceResult),RaceResult
-RX-267230,2024-04-06,XTERRA Puerto Rico & Trail Run,Cabo Rojo,Triathlon,XTRERRA Gravel Race,,Triathlon,20,,,,,,True,False,Timer not named (RaceResult),RaceResult
-RX-267230,2024-04-06,XTERRA Puerto Rico & Trail Run,Cabo Rojo,Triathlon,XTERRA Full Elite,,Triathlon,7,,,,,,True,False,Timer not named (RaceResult),RaceResult
+RX-267230,2024-04-06,XTERRA Puerto Rico & Trail Run,Cabo Rojo,Triathlon,XTERRA Sprint,10000,Triathlon,41,,,,,,True,False,Timer not named (RaceResult),RaceResult
+RX-267230,2024-04-06,XTERRA Puerto Rico & Trail Run,Cabo Rojo,Triathlon,XTERRA SWIM RUN 8-9,10000,Triathlon,2,,,,,,True,False,Timer not named (RaceResult),RaceResult
+RX-267230,2024-04-06,XTERRA Puerto Rico & Trail Run,Cabo Rojo,Triathlon,XTERRA SWIM RUN 10-11,10000,Triathlon,8,,,,,,True,False,Timer not named (RaceResult),RaceResult
+RX-267230,2024-04-06,XTERRA Puerto Rico & Trail Run,Cabo Rojo,Triathlon,XTERRA SWIM RUN 12-13,10000,Triathlon,12,,,,,,True,False,Timer not named (RaceResult),RaceResult
+RX-267230,2024-04-06,XTERRA Puerto Rico & Trail Run,Cabo Rojo,Triathlon,XTERRA SWIM RUN 14-15,10000,Triathlon,9,,,,,,True,False,Timer not named (RaceResult),RaceResult
+RX-267230,2024-04-06,XTERRA Puerto Rico & Trail Run,Cabo Rojo,Triathlon,XTERRA SWIM Categoria Adaptada,10000,Triathlon,2,,,,,,True,False,Timer not named (RaceResult),RaceResult
+RX-267230,2024-04-06,XTERRA Puerto Rico & Trail Run,Cabo Rojo,Triathlon,XTRERRA Gravel Race,10000,Triathlon,20,,,,,,True,False,Timer not named (RaceResult),RaceResult
+RX-267230,2024-04-06,XTERRA Puerto Rico & Trail Run,Cabo Rojo,Triathlon,XTERRA Full Elite,10000,Triathlon,7,,,,,,True,False,Timer not named (RaceResult),RaceResult
 RX-267653,2023-10-28,LAMEPI Cross Country Final 2023,Trujillo Alto,Running,Girls MINI,,Unknown,84,,,,,,False,False,MiResultadoOnline,RaceResult
 RX-267653,2023-10-28,LAMEPI Cross Country Final 2023,Trujillo Alto,Running,Boys Mini,,Unknown,99,,,,,,False,False,MiResultadoOnline,RaceResult
 RX-267779,2023-10-29,Beast OCR Ninja,Hormigueros,Obstacle/Fitness,,,Obstacle/Fitness,36,,,,,,False,False,Timer not named (RaceResult),RaceResult
@@ -1205,16 +1203,16 @@ RX-270008,2023-11-18,PRHSAA Cross Country Final 2023,San Juan,Running,BOYS JV,50
 RX-270008,2023-11-18,PRHSAA Cross Country Final 2023,San Juan,Running,GIRLS VARSITY,5000,5K,79,,,,,,False,False,MiResultadoOnline,RaceResult
 RX-270008,2023-11-18,PRHSAA Cross Country Final 2023,San Juan,Running,BOYS VARSITY,5000,5K,61,,,,,,False,False,MiResultadoOnline,RaceResult
 RX-273215,2023-12-31,10km San Silvestre,San Juan,Running,,10000,10K,552,,,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-273735,2024-02-11,Acuatlon Punta Salinas,Toa Baja,Triathlon,Sprint Distance,,Triathlon,49,,,,,,False,False,Official Results PR,RaceResult
-RX-273735,2024-02-11,Acuatlon Punta Salinas,Toa Baja,Triathlon,8-9 M,,Triathlon,1,,,,,,False,False,Official Results PR,RaceResult
-RX-273735,2024-02-11,Acuatlon Punta Salinas,Toa Baja,Triathlon,8-9 F,,Triathlon,1,,,,,,False,False,Official Results PR,RaceResult
+RX-273735,2024-02-11,Acuatlon Punta Salinas,Toa Baja,Triathlon,Sprint Distance,11,Triathlon,49,,,,,,False,False,Official Results PR,RaceResult
+RX-273735,2024-02-11,Acuatlon Punta Salinas,Toa Baja,Triathlon,8-9 M,11,Triathlon,1,,,,,,False,False,Official Results PR,RaceResult
+RX-273735,2024-02-11,Acuatlon Punta Salinas,Toa Baja,Triathlon,8-9 F,11,Triathlon,1,,,,,,False,False,Official Results PR,RaceResult
 RX-273735,2024-02-11,Acuatlon Punta Salinas,Toa Baja,Triathlon,10-11 M,11,Triathlon,5,,,,,,False,False,Official Results PR,RaceResult
-RX-273735,2024-02-11,Acuatlon Punta Salinas,Toa Baja,Triathlon,10-11 F,,Triathlon,4,,,,,,False,False,Official Results PR,RaceResult
+RX-273735,2024-02-11,Acuatlon Punta Salinas,Toa Baja,Triathlon,10-11 F,11,Triathlon,4,,,,,,False,False,Official Results PR,RaceResult
 RX-273735,2024-02-11,Acuatlon Punta Salinas,Toa Baja,Triathlon,12-13 M,13,Triathlon,4,,,,,,False,False,Official Results PR,RaceResult
-RX-273735,2024-02-11,Acuatlon Punta Salinas,Toa Baja,Triathlon,12-13 F,,Triathlon,7,,,,,,False,False,Official Results PR,RaceResult
+RX-273735,2024-02-11,Acuatlon Punta Salinas,Toa Baja,Triathlon,12-13 F,11,Triathlon,7,,,,,,False,False,Official Results PR,RaceResult
 RX-273735,2024-02-11,Acuatlon Punta Salinas,Toa Baja,Triathlon,14-15 M,15,Triathlon,3,,,,,,False,False,Official Results PR,RaceResult
-RX-273735,2024-02-11,Acuatlon Punta Salinas,Toa Baja,Triathlon,14-15 F,,Triathlon,2,,,,,,False,False,Official Results PR,RaceResult
-RX-273735,2024-02-11,Acuatlon Punta Salinas,Toa Baja,Triathlon,Categoria Adaptada,,Triathlon,4,,,,,,False,False,Official Results PR,RaceResult
+RX-273735,2024-02-11,Acuatlon Punta Salinas,Toa Baja,Triathlon,14-15 F,11,Triathlon,2,,,,,,False,False,Official Results PR,RaceResult
+RX-273735,2024-02-11,Acuatlon Punta Salinas,Toa Baja,Triathlon,Categoria Adaptada,11,Triathlon,4,,,,,,False,False,Official Results PR,RaceResult
 RX-274522,2024-01-14,Correlo o caminalo 5k BG. Victor Torres,Guayama,Running,,5000,5K,100,,,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-275621,2024-02-04,21km El Mulo,Juncos,Running,Half Marathon,21097,Half (21K),345,,,,,,False,False,Official Results PR,RaceResult
 RX-275621,2024-02-04,21km El Mulo,Juncos,Running,Silla de Ruedas,21097,Half (21K),5,,,,,,False,False,Official Results PR,RaceResult
@@ -1250,7 +1248,7 @@ RX-285696,2024-05-04,Campeonato Nacional de Acuatlon,Guayama,Triathlon,Categoria
 RX-286664,2024-04-20,World Triathlon Development Camp Relay,Salinas,Triathlon,,,Triathlon,10,,,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-289201,2024-05-04,5K PARADISIACO,Lajas,Running,,5000,5K,847,,,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-289535,2025-05-03,5km Paradisiaco,Lajas,Running,,5000,5K,1219,538,681,,,,False,False,MiResultadoOnline,RaceResult
-RX-289799,2024-07-28,Cross Duathlon and Trail Run,Rincón,Duathlon,Cross Duathlon (Trail Run/MTB/Trail Run,,Duathlon,37,,,,,,True,False,Timer not named (RaceResult),RaceResult
+RX-289799,2024-07-28,Cross Duathlon and Trail Run,Rincón,Duathlon,Cross Duathlon (Trail Run/MTB/Trail Run,5000,Duathlon,37,,,,,,True,False,Timer not named (RaceResult),RaceResult
 RX-289799,2024-07-28,Cross Duathlon and Trail Run,Rincón,Duathlon,5km Trail Run,5000,Duathlon,27,,,,,,True,False,Timer not named (RaceResult),RaceResult
 RX-289799,2024-07-28,Cross Duathlon and Trail Run,Rincón,Duathlon,10km Trail Run,10000,Duathlon,23,,,,,,True,False,Timer not named (RaceResult),RaceResult
 RX-290072,2024-10-19,Triatlon y Duatlon,Cabo Rojo,Triathlon,Sprint Distance,,Triathlon,56,45,11,,,,False,False,Timer not named (RaceResult),RaceResult
@@ -1334,7 +1332,7 @@ RX-312444,2024-10-05,PRHSAA Ccountry 2024 Stage 2,San Juan,Running,BOYS VARSITY,
 RX-312450,2024-10-06,5km Correlo o Caminalo RC Cycling,,Running,,5000,5K,266,121,145,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-312720,2024-12-14,5km San Antonio de Padua,Coamo,Running,,5000,5K,156,99,57,,,,False,False,MiResultadoOnline,RaceResult
 RX-312727,2024-12-01,Maraton del Pavo Aibonito,Aibonito,Running,5km,5000,5K,596,379,217,,,,False,False,MiResultadoOnline,RaceResult
-RX-312727,2024-12-01,Maraton del Pavo Aibonito,Aibonito,Running,Silla de Ruedas,42195,Marathon+,2,2,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-312727,2024-12-01,Maraton del Pavo Aibonito,Aibonito,Running,Silla de Ruedas,5000,5K,2,2,0,,,,False,False,MiResultadoOnline,RaceResult
 RX-312885,2025-01-12,Aventura en Dos Aromas Trail Run 5km,Juncos,Running,,5000,5K,191,,,,,,True,False,Timer not named (RaceResult),RaceResult
 RX-313265,2024-11-24,5km CPA,San Juan,Running,5km,5000,5K,336,178,158,,,,False,False,MiResultadoOnline,RaceResult
 RX-313265,2024-11-24,5km CPA,San Juan,Running,5km Silla de ruedas,5000,5K,5,4,1,,,,False,False,MiResultadoOnline,RaceResult
@@ -1346,14 +1344,14 @@ RX-314778,2025-04-05,XTERRA Puerto Rico 2025,Cabo Rojo,Triathlon,XTERRA Duathlon
 RX-314778,2025-04-05,XTERRA Puerto Rico 2025,Cabo Rojo,Triathlon,XTERRA Triathlon Championship Race 1500m/30km/10km,30000,Triathlon,33,31,2,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-314778,2025-04-05,XTERRA Puerto Rico 2025,Cabo Rojo,Triathlon,XTERRA Trail Run 10km,10000,Triathlon,122,61,60,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-314778,2025-04-05,XTERRA Puerto Rico 2025,Cabo Rojo,Triathlon,XTERRA Trail Run 21km,21097,Triathlon,67,55,12,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-314778,2025-04-05,XTERRA Puerto Rico 2025,Cabo Rojo,Triathlon,XTERRA ELITE,,Triathlon,9,6,3,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-314778,2025-04-05,XTERRA Puerto Rico 2025,Cabo Rojo,Triathlon,XTERRA ELITE,10000,Triathlon,9,6,3,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-314778,2025-04-05,XTERRA Puerto Rico 2025,Cabo Rojo,Triathlon,XTERRA Sprint 750m/15km/ 5km,15000,Triathlon,39,32,7,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-314778,2025-04-05,XTERRA Puerto Rico 2025,Cabo Rojo,Triathlon,Full XTERRA Mixed Relay,,Triathlon,4,1,3,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-314778,2025-04-05,XTERRA Puerto Rico 2025,Cabo Rojo,Triathlon,XTERRA SWIM RUN 8-9,,Triathlon,1,0,1,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-314778,2025-04-05,XTERRA Puerto Rico 2025,Cabo Rojo,Triathlon,XTERRA SWIM RUN 10-11,,Triathlon,3,2,1,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-314778,2025-04-05,XTERRA Puerto Rico 2025,Cabo Rojo,Triathlon,XTERRA SWIM RUN 12-13,,Triathlon,10,3,7,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-314778,2025-04-05,XTERRA Puerto Rico 2025,Cabo Rojo,Triathlon,XTERRA SWIM RUN 14-15,,Triathlon,9,3,6,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-314778,2025-04-05,XTERRA Puerto Rico 2025,Cabo Rojo,Triathlon,XTERRA Ebike Race,,Triathlon,44,2,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-314778,2025-04-05,XTERRA Puerto Rico 2025,Cabo Rojo,Triathlon,Full XTERRA Mixed Relay,10000,Triathlon,4,1,3,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-314778,2025-04-05,XTERRA Puerto Rico 2025,Cabo Rojo,Triathlon,XTERRA SWIM RUN 8-9,10000,Triathlon,1,0,1,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-314778,2025-04-05,XTERRA Puerto Rico 2025,Cabo Rojo,Triathlon,XTERRA SWIM RUN 10-11,10000,Triathlon,3,2,1,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-314778,2025-04-05,XTERRA Puerto Rico 2025,Cabo Rojo,Triathlon,XTERRA SWIM RUN 12-13,10000,Triathlon,10,3,7,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-314778,2025-04-05,XTERRA Puerto Rico 2025,Cabo Rojo,Triathlon,XTERRA SWIM RUN 14-15,10000,Triathlon,9,3,6,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-314778,2025-04-05,XTERRA Puerto Rico 2025,Cabo Rojo,Triathlon,XTERRA Ebike Race,10000,Triathlon,44,2,0,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-315325,2024-12-15,5km de la Mujer Puertorriqueña,San Germán,Running,,5000,5K,112,0,112,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-315425,2024-12-07,Boque-Run 5km,,Running,,5000,5K,257,128,129,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-317036,2024-11-10,PRHSAA Final,San Juan,Running,Girls Youth,5000,5K,54,0,54,,,,False,False,MiResultadoOnline,RaceResult
@@ -1390,14 +1388,14 @@ RX-318717,2024-12-07,Festival deportivo Pedreño ( Carrera de Patines),Las Piedr
 RX-318717,2024-12-07,Festival deportivo Pedreño ( Carrera de Patines),Las Piedras,Running,Kids patines,5000,Kids/<1.5K,5,1,4,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-320420,2024-12-15,Campeonato Triatlon,Salinas,Triathlon,Sprint Distance Masculino,,Triathlon,5,5,0,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-320420,2024-12-15,Campeonato Triatlon,Salinas,Triathlon,Sprint Distance Femenino,,Triathlon,2,0,2,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-321618,2025-02-09,Acuatlon Festival Olimpico de Playa,Toa Baja,Triathlon,Sprint Distance,,Triathlon,28,22,6,,,,False,False,Official Results PR,RaceResult
-RX-321618,2025-02-09,Acuatlon Festival Olimpico de Playa,Toa Baja,Triathlon,8-9 M,,Triathlon,1,1,0,,,,False,False,Official Results PR,RaceResult
+RX-321618,2025-02-09,Acuatlon Festival Olimpico de Playa,Toa Baja,Triathlon,Sprint Distance,15,Triathlon,28,22,6,,,,False,False,Official Results PR,RaceResult
+RX-321618,2025-02-09,Acuatlon Festival Olimpico de Playa,Toa Baja,Triathlon,8-9 M,15,Triathlon,1,1,0,,,,False,False,Official Results PR,RaceResult
 RX-321618,2025-02-09,Acuatlon Festival Olimpico de Playa,Toa Baja,Triathlon,10-11 M,11,Triathlon,3,3,0,,,,False,False,Official Results PR,RaceResult
-RX-321618,2025-02-09,Acuatlon Festival Olimpico de Playa,Toa Baja,Triathlon,10-11 F,,Triathlon,2,0,2,,,,False,False,Official Results PR,RaceResult
+RX-321618,2025-02-09,Acuatlon Festival Olimpico de Playa,Toa Baja,Triathlon,10-11 F,15,Triathlon,2,0,2,,,,False,False,Official Results PR,RaceResult
 RX-321618,2025-02-09,Acuatlon Festival Olimpico de Playa,Toa Baja,Triathlon,12-13 M,13,Triathlon,4,4,0,,,,False,False,Official Results PR,RaceResult
-RX-321618,2025-02-09,Acuatlon Festival Olimpico de Playa,Toa Baja,Triathlon,12-13 F,,Triathlon,7,0,7,,,,False,False,Official Results PR,RaceResult
+RX-321618,2025-02-09,Acuatlon Festival Olimpico de Playa,Toa Baja,Triathlon,12-13 F,15,Triathlon,7,0,7,,,,False,False,Official Results PR,RaceResult
 RX-321618,2025-02-09,Acuatlon Festival Olimpico de Playa,Toa Baja,Triathlon,14-15 M,15,Triathlon,6,6,0,,,,False,False,Official Results PR,RaceResult
-RX-321618,2025-02-09,Acuatlon Festival Olimpico de Playa,Toa Baja,Triathlon,14-15 F,,Triathlon,5,0,5,,,,False,False,Official Results PR,RaceResult
+RX-321618,2025-02-09,Acuatlon Festival Olimpico de Playa,Toa Baja,Triathlon,14-15 F,15,Triathlon,5,0,5,,,,False,False,Official Results PR,RaceResult
 RX-324097,2025-03-30,5km Clase SATYA 2025 ( Correlo o Caminalo),Aibonito,Running,,5000,5K,301,157,144,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-324104,2025-04-18,Carrera Santa,Cidra,Running,11 millas,17703,11–20K,174,126,48,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-324104,2025-04-18,Carrera Santa,Cidra,Running,5 millas,8047,6–9K,257,138,119,,,,False,False,Timer not named (RaceResult),RaceResult
@@ -1492,12 +1490,12 @@ RX-344327,2025-05-31,ENCHUMBATE 5KM,Naguabo,Running,,5000,5K,69,27,42,,,,False,F
 RX-344346,2025-06-01,5km Valores,San Juan,Running,5km,5000,5K,870,,,,,,False,False,MiResultadoOnline,RaceResult
 RX-344346,2025-06-01,5km Valores,San Juan,Running,SILLA DE RUEDAS,5000,5K,2,1,1,,,,False,False,MiResultadoOnline,RaceResult
 RX-344768,2025-06-29,Acuatlon FTPR,Guayama,Triathlon,10-11 M,11,Triathlon,3,3,0,,,,False,False,Official Results PR,RaceResult
-RX-344768,2025-06-29,Acuatlon FTPR,Guayama,Triathlon,10-11 F,,Triathlon,1,0,1,,,,False,False,Official Results PR,RaceResult
+RX-344768,2025-06-29,Acuatlon FTPR,Guayama,Triathlon,10-11 F,15,Triathlon,1,0,1,,,,False,False,Official Results PR,RaceResult
 RX-344768,2025-06-29,Acuatlon FTPR,Guayama,Triathlon,12-13 M,13,Triathlon,3,3,0,,,,False,False,Official Results PR,RaceResult
-RX-344768,2025-06-29,Acuatlon FTPR,Guayama,Triathlon,12-13 F,,Triathlon,3,0,3,,,,False,False,Official Results PR,RaceResult
+RX-344768,2025-06-29,Acuatlon FTPR,Guayama,Triathlon,12-13 F,15,Triathlon,3,0,3,,,,False,False,Official Results PR,RaceResult
 RX-344768,2025-06-29,Acuatlon FTPR,Guayama,Triathlon,14-15 M,15,Triathlon,4,4,0,,,,False,False,Official Results PR,RaceResult
-RX-344768,2025-06-29,Acuatlon FTPR,Guayama,Triathlon,14-15 F,,Triathlon,3,0,3,,,,False,False,Official Results PR,RaceResult
-RX-344768,2025-06-29,Acuatlon FTPR,Guayama,Triathlon,6-7M,,Triathlon,1,1,0,,,,False,False,Official Results PR,RaceResult
+RX-344768,2025-06-29,Acuatlon FTPR,Guayama,Triathlon,14-15 F,15,Triathlon,3,0,3,,,,False,False,Official Results PR,RaceResult
+RX-344768,2025-06-29,Acuatlon FTPR,Guayama,Triathlon,6-7M,15,Triathlon,1,1,0,,,,False,False,Official Results PR,RaceResult
 RX-345848,2025-07-12,Extreme Tropical Fitness Hyrox Simulation,,Triathlon,Individual Beginner,,Triathlon,10,4,6,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-345848,2025-07-12,Extreme Tropical Fitness Hyrox Simulation,,Triathlon,Doubles Masculino,,Triathlon,20,20,0,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-345848,2025-07-12,Extreme Tropical Fitness Hyrox Simulation,,Triathlon,Individual,,Triathlon,16,11,5,,,,False,False,Timer not named (RaceResult),RaceResult
@@ -1512,10 +1510,10 @@ RX-346002,2025-10-26,3era edicion 5km y 10km Benito Cerezo,Aguadilla,Running,10-
 RX-346002,2025-10-26,3era edicion 5km y 10km Benito Cerezo,Aguadilla,Running,12-14,5000,Kids/<1.5K,14,9,5,,,,False,False,MiResultadoOnline,RaceResult
 RX-346002,2025-10-26,3era edicion 5km y 10km Benito Cerezo,Aguadilla,Running,5km Silla de ruedas,5000,5K,4,3,1,,,,False,False,MiResultadoOnline,RaceResult
 RX-346002,2025-10-26,3era edicion 5km y 10km Benito Cerezo,Aguadilla,Running,10km Silla de ruedas,10000,10K,4,3,1,,,,False,False,MiResultadoOnline,RaceResult
-RX-346002,2025-10-26,3era edicion 5km y 10km Benito Cerezo,Aguadilla,Running,6-7 Femenino,5000,5K,9,0,9,,,,False,False,MiResultadoOnline,RaceResult
-RX-346002,2025-10-26,3era edicion 5km y 10km Benito Cerezo,Aguadilla,Running,4-5 Femenino,5000,5K,8,0,8,,,,False,False,MiResultadoOnline,RaceResult
-RX-346002,2025-10-26,3era edicion 5km y 10km Benito Cerezo,Aguadilla,Running,10-11 Femenino,5000,5K,4,0,4,,,,False,False,MiResultadoOnline,RaceResult
-RX-346002,2025-10-26,3era edicion 5km y 10km Benito Cerezo,Aguadilla,Running,8-9 Femenino,5000,5K,11,0,11,,,,False,False,MiResultadoOnline,RaceResult
+RX-346002,2025-10-26,3era edicion 5km y 10km Benito Cerezo,Aguadilla,Running,6-7 Femenino,5000,Kids/<1.5K,9,0,9,,,,False,False,MiResultadoOnline,RaceResult
+RX-346002,2025-10-26,3era edicion 5km y 10km Benito Cerezo,Aguadilla,Running,4-5 Femenino,5000,Kids/<1.5K,8,0,8,,,,False,False,MiResultadoOnline,RaceResult
+RX-346002,2025-10-26,3era edicion 5km y 10km Benito Cerezo,Aguadilla,Running,10-11 Femenino,5000,Kids/<1.5K,4,0,4,,,,False,False,MiResultadoOnline,RaceResult
+RX-346002,2025-10-26,3era edicion 5km y 10km Benito Cerezo,Aguadilla,Running,8-9 Femenino,5000,Kids/<1.5K,11,0,11,,,,False,False,MiResultadoOnline,RaceResult
 RX-346689,2025-07-20,5km de las Ruinas,Aguadilla,Running,,5000,5K,173,70,103,,,,False,False,MiResultadoOnline,RaceResult
 RX-347921,2025-06-21,5km Bieke,Añasco,Running,5km,5000,5K,258,124,134,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-347921,2025-06-21,5km Bieke,Añasco,Running,Silla de Ruedas,5000,5K,2,0,2,,,,False,False,Timer not named (RaceResult),RaceResult
@@ -1537,12 +1535,12 @@ RX-348539,2025-08-10,Cierre de verano 2025,Aibonito,Running,12-13F,5000,Kids/<1.
 RX-348539,2025-08-10,Cierre de verano 2025,Aibonito,Running,14-15M,15,Kids/<1.5K,9,9,0,,,,False,False,MiResultadoOnline,RaceResult
 RX-348539,2025-08-10,Cierre de verano 2025,Aibonito,Running,14-15f,5000,Kids/<1.5K,3,0,3,,,,False,False,MiResultadoOnline,RaceResult
 RX-351248,2025-09-07,5km Army National Guard,Salinas,Running,,5000,5K,290,153,137,,,,False,False,MiResultadoOnline,RaceResult
-RX-351295,2025-11-22,Maratón Sabanero,Cidra,Running,4-5,42195,Kids/<1.5K,7,5,2,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-351295,2025-11-22,Maratón Sabanero,Cidra,Running,6-7,42195,Kids/<1.5K,18,14,4,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-351295,2025-11-22,Maratón Sabanero,Cidra,Running,8-9,42195,Kids/<1.5K,10,2,8,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-351295,2025-11-22,Maratón Sabanero,Cidra,Running,10-11,42195,Kids/<1.5K,19,8,11,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-351295,2025-11-22,Maratón Sabanero,Cidra,Running,12-13,42195,Kids/<1.5K,13,8,5,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-351295,2025-11-22,Maratón Sabanero,Cidra,Running,14-15,42195,Kids/<1.5K,7,7,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-351295,2025-11-22,Maratón Sabanero,Cidra,Running,4-5,5000,Kids/<1.5K,7,5,2,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-351295,2025-11-22,Maratón Sabanero,Cidra,Running,6-7,5000,Kids/<1.5K,18,14,4,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-351295,2025-11-22,Maratón Sabanero,Cidra,Running,8-9,5000,Kids/<1.5K,10,2,8,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-351295,2025-11-22,Maratón Sabanero,Cidra,Running,10-11,5000,Kids/<1.5K,19,8,11,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-351295,2025-11-22,Maratón Sabanero,Cidra,Running,12-13,5000,Kids/<1.5K,13,8,5,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-351295,2025-11-22,Maratón Sabanero,Cidra,Running,14-15,5000,Kids/<1.5K,7,7,0,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-351295,2025-11-22,Maratón Sabanero,Cidra,Running,5km (16 años o mas),5000,5K,371,232,139,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-351446,2025-08-03,5km del Guamani,Guayama,Running,5km,5000,5K,417,228,189,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-351446,2025-08-03,5km del Guamani,Guayama,Running,Silla de ruedas,5000,5K,7,5,2,,,,False,False,Timer not named (RaceResult),RaceResult
@@ -1570,7 +1568,7 @@ RX-357012,2025-11-23,Campeonato Nacional de PR Sprint,Toa Baja,Triathlon,Elite M
 RX-357012,2025-11-23,Campeonato Nacional de PR Sprint,Toa Baja,Triathlon,Elite Femenino,,Triathlon,6,0,6,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-357018,2025-08-24,CSILO Run 2025,Loíza,Running,Half Marathon,21097,Half (21K),1832,,,,,,False,False,MiResultadoOnline,RaceResult
 RX-357018,2025-08-24,CSILO Run 2025,Loíza,Running,5K,5000,5K,540,,,,,,False,False,MiResultadoOnline,RaceResult
-RX-357018,2025-08-24,CSILO Run 2025,Loíza,Running,Silla de ruedas,,Unknown,7,4,3,,,,False,False,MiResultadoOnline,RaceResult
+RX-357018,2025-08-24,CSILO Run 2025,Loíza,Running,Silla de ruedas,21097,Half (21K),7,4,3,,,,False,False,MiResultadoOnline,RaceResult
 RX-357869,2025-10-25,5km Azairus,Guayama,Running,,5000,5K,150,80,70,,,,False,False,MiResultadoOnline,RaceResult
 RX-358653,2025-11-16,2nda Edicion 5km Dumeng Elite Training,Isabela,Running,,5000,5K,68,46,22,,,,False,False,MiResultadoOnline,RaceResult
 RX-358715,2025-09-01,5k Caminatón ¡Viva Loíza!,Loíza,Running,,5000,5K,3,2,1,,,,False,False,Timer not named (RaceResult),RaceResult
@@ -1581,14 +1579,14 @@ RX-359417,2026-04-18,XTERRA Puerto Rico 2026,Cabo Rojo,Triathlon,XTERRA Duathlon
 RX-359417,2026-04-18,XTERRA Puerto Rico 2026,Cabo Rojo,Triathlon,XTERRA Triathlon Championship Race 1500m/30km/10km,30000,Triathlon,44,36,8,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-359417,2026-04-18,XTERRA Puerto Rico 2026,Cabo Rojo,Triathlon,XTERRA Trail Run 10km,10000,Triathlon,102,51,51,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-359417,2026-04-18,XTERRA Puerto Rico 2026,Cabo Rojo,Triathlon,XTERRA Trail Run 21km,21097,Triathlon,115,82,33,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-359417,2026-04-18,XTERRA Puerto Rico 2026,Cabo Rojo,Triathlon,XTERRA ELITE,,Triathlon,7,4,3,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-359417,2026-04-18,XTERRA Puerto Rico 2026,Cabo Rojo,Triathlon,XTERRA ELITE,21097,Triathlon,7,4,3,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-359417,2026-04-18,XTERRA Puerto Rico 2026,Cabo Rojo,Triathlon,XTERRA Sprint 750m/15km/ 5km,15000,Triathlon,52,44,8,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-359417,2026-04-18,XTERRA Puerto Rico 2026,Cabo Rojo,Triathlon,Full XTERRA Mixed Relay,,Triathlon,2,,,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-359417,2026-04-18,XTERRA Puerto Rico 2026,Cabo Rojo,Triathlon,XTERRA SWIM RUN 8-9,,Triathlon,1,0,1,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-359417,2026-04-18,XTERRA Puerto Rico 2026,Cabo Rojo,Triathlon,XTERRA SWIM RUN 10-11,,Triathlon,1,0,1,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-359417,2026-04-18,XTERRA Puerto Rico 2026,Cabo Rojo,Triathlon,XTERRA SWIM RUN 12-13,,Triathlon,4,3,1,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-359417,2026-04-18,XTERRA Puerto Rico 2026,Cabo Rojo,Triathlon,XTERRA SWIM RUN 14-15,,Triathlon,8,3,5,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-359417,2026-04-18,XTERRA Puerto Rico 2026,Cabo Rojo,Triathlon,XTERRA Ebike Race,,Triathlon,17,16,1,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-359417,2026-04-18,XTERRA Puerto Rico 2026,Cabo Rojo,Triathlon,Full XTERRA Mixed Relay,21097,Triathlon,2,,,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-359417,2026-04-18,XTERRA Puerto Rico 2026,Cabo Rojo,Triathlon,XTERRA SWIM RUN 8-9,21097,Triathlon,1,0,1,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-359417,2026-04-18,XTERRA Puerto Rico 2026,Cabo Rojo,Triathlon,XTERRA SWIM RUN 10-11,21097,Triathlon,1,0,1,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-359417,2026-04-18,XTERRA Puerto Rico 2026,Cabo Rojo,Triathlon,XTERRA SWIM RUN 12-13,21097,Triathlon,4,3,1,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-359417,2026-04-18,XTERRA Puerto Rico 2026,Cabo Rojo,Triathlon,XTERRA SWIM RUN 14-15,21097,Triathlon,8,3,5,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-359417,2026-04-18,XTERRA Puerto Rico 2026,Cabo Rojo,Triathlon,XTERRA Ebike Race,21097,Triathlon,17,16,1,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-359472,2025-10-05,5km Corre en Plazuela,Barceloneta,Running,,5000,5K,536,212,324,,,,False,False,MiResultadoOnline,RaceResult
 RX-359755,2025-09-13,Urban Run - De Aquí Pal' Mundo,San Juan,Running,5K Race,5000,5K,390,155,235,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-359755,2025-09-13,Urban Run - De Aquí Pal' Mundo,San Juan,Running,5k Silla de Ruedas,5000,5K,1,1,0,,,,False,False,Timer not named (RaceResult),RaceResult
@@ -1604,8 +1602,8 @@ RX-364850,2025-12-06,18vo Grand Prix de Marcha,San Juan,Running,,,Unknown,682,,,
 RX-364919,2025-11-02,CPA 5km,San Juan,Running,,5000,5K,282,,,,,,False,False,MiResultadoOnline,RaceResult
 RX-365273,2025-10-04,Iron Bear 2025,Dorado,Running,,5000,5K,314,,,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-365347,2025-12-21,5km Corre por tu familia,Añasco,Running,,5000,5K,180,106,74,,,,False,False,MiResultadoOnline,RaceResult
-RX-365348,2025-11-30,Maraton del Pavo Aibonito,Aibonito,Running,,42195,Marathon+,366,242,124,,,,False,False,MiResultadoOnline,RaceResult
-RX-365443,2025-10-05,Race for the Cure - Puerto Rico,San Juan,Running,,,Unknown,7376,,,,,,False,False,Tiempodellegada,RaceResult
+RX-365348,2025-11-30,Maraton del Pavo Aibonito,Aibonito,Running,,5000,5K,366,242,124,,,,False,False,MiResultadoOnline,RaceResult
+RX-365443,2025-10-05,Race for the Cure - Puerto Rico,San Juan,Running,,5000,5K,7376,,,,,,False,False,Tiempodellegada,RaceResult
 RX-365467,2025-10-04,PRHSAA Cross Country 2025 Stage 1,San Juan,Running,Girls Youth,5000,5K,69,0,69,,,,False,False,MiResultadoOnline,RaceResult
 RX-365467,2025-10-04,PRHSAA Cross Country 2025 Stage 1,San Juan,Running,Boys Youth,5000,5K,71,71,0,,,,False,False,MiResultadoOnline,RaceResult
 RX-365467,2025-10-04,PRHSAA Cross Country 2025 Stage 1,San Juan,Running,BOYS JV,5000,5K,57,57,0,,,,False,False,MiResultadoOnline,RaceResult
@@ -1638,7 +1636,7 @@ RX-370202,2025-11-01,PRHSAA CROSS COUNTRY FINAL,San Juan,Running,BOYS JV,5000,5K
 RX-370202,2025-11-01,PRHSAA CROSS COUNTRY FINAL,San Juan,Running,GIRLS VARSITY,5000,5K,86,0,86,,,,False,False,MiResultadoOnline,RaceResult
 RX-370202,2025-11-01,PRHSAA CROSS COUNTRY FINAL,San Juan,Running,BOYS VARSITY,5000,5K,60,60,0,,,,False,False,MiResultadoOnline,RaceResult
 RX-370409,2025-11-03,BAXTER 5km,Guayama,Running,,5000,5K,51,23,28,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-370610,2026-01-11,42K Toa Baja Maratón,Toa Baja,Running,,42195,Marathon+,404,292,112,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-370610,2026-01-11,42K Toa Baja Maratón,Toa Baja,Running,,42000,Marathon+,404,292,112,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-370617,2025-12-14,Maratón La Guadalupe,Ponce,Running,,42195,Marathon+,153,122,31,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-370791,2025-12-07,La Milla Llanera TO,Toa Baja,Running,,1609,<5K,327,198,129,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-370810,2025-11-24,Doctor's Center - Carrera del Pavo,Carolina,Running,,,Unknown,76,,,,,,False,False,Tiempodellegada,RaceResult
@@ -1786,17 +1784,17 @@ RX-392830,2026-04-12,PUR Running League: 5k Lajas,Lajas,Running,Female,5000,5K,2
 RX-392830,2026-04-12,PUR Running League: 5k Lajas,Lajas,Running,Male,5000,5K,266,266,0,,,,False,False,Eventix Sports,RaceResult
 RX-393228,2026-05-09,"5km Aurora ""We are ready""",Canóvanas,Running,,5000,5K,47,24,23,,,,False,False,MiResultadoOnline,RaceResult
 RX-393752,2026-07-18,Maraton del Carmen 5km,Cidra,Running,5km,5000,5K,470,200,270,,,,False,False,MiResultadoOnline,RaceResult
-RX-393752,2026-07-18,Maraton del Carmen 5km,Cidra,Running,4-5,42195,Kids/<1.5K,7,6,1,,,,False,False,MiResultadoOnline,RaceResult
-RX-393752,2026-07-18,Maraton del Carmen 5km,Cidra,Running,6-7,42195,Kids/<1.5K,6,0,6,,,,False,False,MiResultadoOnline,RaceResult
-RX-393752,2026-07-18,Maraton del Carmen 5km,Cidra,Running,10-11,42195,Kids/<1.5K,10,0,10,,,,False,False,MiResultadoOnline,RaceResult
-RX-393752,2026-07-18,Maraton del Carmen 5km,Cidra,Running,8-9,42195,Kids/<1.5K,14,0,14,,,,False,False,MiResultadoOnline,RaceResult
-RX-393752,2026-07-18,Maraton del Carmen 5km,Cidra,Running,12-13,42195,Kids/<1.5K,9,0,9,,,,False,False,MiResultadoOnline,RaceResult
-RX-393752,2026-07-18,Maraton del Carmen 5km,Cidra,Running,14-15,42195,Kids/<1.5K,1,0,1,,,,False,False,MiResultadoOnline,RaceResult
-RX-393752,2026-07-18,Maraton del Carmen 5km,Cidra,Running,6-7 masculino,42195,Marathon+,6,6,0,,,,False,False,MiResultadoOnline,RaceResult
-RX-393752,2026-07-18,Maraton del Carmen 5km,Cidra,Running,8-9 masculino,42195,Marathon+,11,11,0,,,,False,False,MiResultadoOnline,RaceResult
-RX-393752,2026-07-18,Maraton del Carmen 5km,Cidra,Running,10-11 masculino,42195,Marathon+,8,8,0,,,,False,False,MiResultadoOnline,RaceResult
-RX-393752,2026-07-18,Maraton del Carmen 5km,Cidra,Running,12-13 masculino,42195,Marathon+,8,8,0,,,,False,False,MiResultadoOnline,RaceResult
-RX-393752,2026-07-18,Maraton del Carmen 5km,Cidra,Running,14-15 masculino,42195,Marathon+,11,11,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-393752,2026-07-18,Maraton del Carmen 5km,Cidra,Running,4-5,5000,Kids/<1.5K,7,6,1,,,,False,False,MiResultadoOnline,RaceResult
+RX-393752,2026-07-18,Maraton del Carmen 5km,Cidra,Running,6-7,5000,Kids/<1.5K,6,0,6,,,,False,False,MiResultadoOnline,RaceResult
+RX-393752,2026-07-18,Maraton del Carmen 5km,Cidra,Running,10-11,5000,Kids/<1.5K,10,0,10,,,,False,False,MiResultadoOnline,RaceResult
+RX-393752,2026-07-18,Maraton del Carmen 5km,Cidra,Running,8-9,5000,Kids/<1.5K,14,0,14,,,,False,False,MiResultadoOnline,RaceResult
+RX-393752,2026-07-18,Maraton del Carmen 5km,Cidra,Running,12-13,5000,Kids/<1.5K,9,0,9,,,,False,False,MiResultadoOnline,RaceResult
+RX-393752,2026-07-18,Maraton del Carmen 5km,Cidra,Running,14-15,5000,Kids/<1.5K,1,0,1,,,,False,False,MiResultadoOnline,RaceResult
+RX-393752,2026-07-18,Maraton del Carmen 5km,Cidra,Running,6-7 masculino,5000,Kids/<1.5K,6,6,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-393752,2026-07-18,Maraton del Carmen 5km,Cidra,Running,8-9 masculino,5000,Kids/<1.5K,11,11,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-393752,2026-07-18,Maraton del Carmen 5km,Cidra,Running,10-11 masculino,5000,Kids/<1.5K,8,8,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-393752,2026-07-18,Maraton del Carmen 5km,Cidra,Running,12-13 masculino,5000,Kids/<1.5K,8,8,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-393752,2026-07-18,Maraton del Carmen 5km,Cidra,Running,14-15 masculino,5000,Kids/<1.5K,11,11,0,,,,False,False,MiResultadoOnline,RaceResult
 RX-393753,2026-06-28,5km Fade & Run,San Juan,Running,Entrada General,5000,5K,93,44,49,,,,False,False,MiResultadoOnline,RaceResult
 RX-393753,2026-06-28,5km Fade & Run,San Juan,Running,Barberos,5000,5K,117,102,15,,,,False,False,MiResultadoOnline,RaceResult
 RX-393754,2026-05-31,Inquebrantables 5km E.M.,Cabo Rojo,Running,,5000,5K,170,68,102,,,,False,False,MiResultadoOnline,RaceResult
@@ -1815,13 +1813,13 @@ RX-396398,2026-08-01,5km Corre con Proposito 2nda Ed.,Añasco,Running,,5000,5K,2
 RX-397094,2026-05-02,5km Paradisiaco 2026,Lajas,Running,,5000,5K,855,,,,,,False,False,MiResultadoOnline,RaceResult
 RX-398079,2026-06-28,6km RespirARTE,San Germán,Running,6km,6000,6–9K,162,70,92,,,,False,False,MiResultadoOnline,RaceResult
 RX-398079,2026-06-28,6km RespirARTE,San Germán,Running,Artista solidario,6000,6–9K,2,0,2,,,,False,False,MiResultadoOnline,RaceResult
-RX-398081,2026-05-31,Acuatlon Festival Mar y Arenas,Guayama,Triathlon,8-9 M,,Triathlon,1,1,0,,,,False,False,Official Results PR,RaceResult
-RX-398081,2026-05-31,Acuatlon Festival Mar y Arenas,Guayama,Triathlon,8-9 F,,Triathlon,1,0,1,,,,False,False,Official Results PR,RaceResult
-RX-398081,2026-05-31,Acuatlon Festival Mar y Arenas,Guayama,Triathlon,10-11 F,,Triathlon,2,0,2,,,,False,False,Official Results PR,RaceResult
+RX-398081,2026-05-31,Acuatlon Festival Mar y Arenas,Guayama,Triathlon,8-9 M,13,Triathlon,1,1,0,,,,False,False,Official Results PR,RaceResult
+RX-398081,2026-05-31,Acuatlon Festival Mar y Arenas,Guayama,Triathlon,8-9 F,13,Triathlon,1,0,1,,,,False,False,Official Results PR,RaceResult
+RX-398081,2026-05-31,Acuatlon Festival Mar y Arenas,Guayama,Triathlon,10-11 F,13,Triathlon,2,0,2,,,,False,False,Official Results PR,RaceResult
 RX-398081,2026-05-31,Acuatlon Festival Mar y Arenas,Guayama,Triathlon,12-13 M,13,Triathlon,3,3,0,,,,False,False,Official Results PR,RaceResult
-RX-398081,2026-05-31,Acuatlon Festival Mar y Arenas,Guayama,Triathlon,12-13 F,,Triathlon,1,0,1,,,,False,False,Official Results PR,RaceResult
+RX-398081,2026-05-31,Acuatlon Festival Mar y Arenas,Guayama,Triathlon,12-13 F,13,Triathlon,1,0,1,,,,False,False,Official Results PR,RaceResult
 RX-398081,2026-05-31,Acuatlon Festival Mar y Arenas,Guayama,Triathlon,14-15 M,15,Triathlon,1,1,0,,,,False,False,Official Results PR,RaceResult
-RX-398081,2026-05-31,Acuatlon Festival Mar y Arenas,Guayama,Triathlon,16&Over,,Triathlon,12,9,3,,,,False,False,Official Results PR,RaceResult
+RX-398081,2026-05-31,Acuatlon Festival Mar y Arenas,Guayama,Triathlon,16&Over,13,Triathlon,12,9,3,,,,False,False,Official Results PR,RaceResult
 RX-398311,2026-09-20,Danz Dynamite 5k,Cidra,Running,,5000,5K,96,48,48,,,,False,False,MiResultadoOnline,RaceResult
 RX-398524,2026-05-31,5k San Fernando de la Carolina,Carolina,Running,,5000,5K,500,238,262,,,,False,False,Tiempodellegada,RaceResult
 RX-398553,2026-06-27,10km San Juan Bautista,Maricao,Running,,10000,10K,199,,,,,,False,False,MiResultadoOnline,RaceResult
@@ -1856,18 +1854,18 @@ RX-407858,2026-09-27,3ra edición 5k Ryder Health Plan,Humacao,Running,12-13 ni�
 RX-407858,2026-09-27,3ra edición 5k Ryder Health Plan,Humacao,Running,14-15 niños,5000,Kids/<1.5K,4,2,2,,,,False,False,MiResultadoOnline,RaceResult
 RX-408714,2026-06-27,BoqueRun 2026,Cabo Rojo,Running,,,Unknown,966,525,441,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-410648,2026-11-21,23ra edició 5k Maratón Sabanero,Cidra,Running,5km,5000,5K,483,215,268,,,,False,False,MiResultadoOnline,RaceResult
-RX-410648,2026-11-21,23ra edició 5k Maratón Sabanero,Cidra,Running,Silla de Ruedas,42195,Marathon+,1,0,1,,,,False,False,MiResultadoOnline,RaceResult
-RX-410648,2026-11-21,23ra edició 5k Maratón Sabanero,Cidra,Running,Infantil 4-5,42195,Kids/<1.5K,4,3,1,,,,False,False,MiResultadoOnline,RaceResult
-RX-410648,2026-11-21,23ra edició 5k Maratón Sabanero,Cidra,Running,Infantil 6-7,42195,Kids/<1.5K,3,3,0,,,,False,False,MiResultadoOnline,RaceResult
-RX-410648,2026-11-21,23ra edició 5k Maratón Sabanero,Cidra,Running,Infantil 8-9,42195,Kids/<1.5K,10,10,0,,,,False,False,MiResultadoOnline,RaceResult
-RX-410648,2026-11-21,23ra edició 5k Maratón Sabanero,Cidra,Running,Infantil 10-11,42195,Kids/<1.5K,7,7,0,,,,False,False,MiResultadoOnline,RaceResult
-RX-410648,2026-11-21,23ra edició 5k Maratón Sabanero,Cidra,Running,Infantil 12-13,42195,Kids/<1.5K,6,6,0,,,,False,False,MiResultadoOnline,RaceResult
-RX-410648,2026-11-21,23ra edició 5k Maratón Sabanero,Cidra,Running,Infantil 14-15,42195,Kids/<1.5K,9,9,0,,,,False,False,MiResultadoOnline,RaceResult
-RX-410648,2026-11-21,23ra edició 5k Maratón Sabanero,Cidra,Running,Infantil 6-7 F,42195,Kids/<1.5K,3,0,3,,,,False,False,MiResultadoOnline,RaceResult
-RX-410648,2026-11-21,23ra edició 5k Maratón Sabanero,Cidra,Running,Infantil 8-9F,42195,Kids/<1.5K,12,0,12,,,,False,False,MiResultadoOnline,RaceResult
-RX-410648,2026-11-21,23ra edició 5k Maratón Sabanero,Cidra,Running,Infantil 10-11F,42195,Kids/<1.5K,9,0,9,,,,False,False,MiResultadoOnline,RaceResult
-RX-410648,2026-11-21,23ra edició 5k Maratón Sabanero,Cidra,Running,Infantil 12-13F,42195,Kids/<1.5K,3,0,3,,,,False,False,MiResultadoOnline,RaceResult
-RX-410648,2026-11-21,23ra edició 5k Maratón Sabanero,Cidra,Running,Infantil 14-15F,42195,Kids/<1.5K,1,0,1,,,,False,False,MiResultadoOnline,RaceResult
+RX-410648,2026-11-21,23ra edició 5k Maratón Sabanero,Cidra,Running,Silla de Ruedas,5000,5K,1,0,1,,,,False,False,MiResultadoOnline,RaceResult
+RX-410648,2026-11-21,23ra edició 5k Maratón Sabanero,Cidra,Running,Infantil 4-5,5000,Kids/<1.5K,4,3,1,,,,False,False,MiResultadoOnline,RaceResult
+RX-410648,2026-11-21,23ra edició 5k Maratón Sabanero,Cidra,Running,Infantil 6-7,5000,Kids/<1.5K,3,3,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-410648,2026-11-21,23ra edició 5k Maratón Sabanero,Cidra,Running,Infantil 8-9,5000,Kids/<1.5K,10,10,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-410648,2026-11-21,23ra edició 5k Maratón Sabanero,Cidra,Running,Infantil 10-11,5000,Kids/<1.5K,7,7,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-410648,2026-11-21,23ra edició 5k Maratón Sabanero,Cidra,Running,Infantil 12-13,5000,Kids/<1.5K,6,6,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-410648,2026-11-21,23ra edició 5k Maratón Sabanero,Cidra,Running,Infantil 14-15,5000,Kids/<1.5K,9,9,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-410648,2026-11-21,23ra edició 5k Maratón Sabanero,Cidra,Running,Infantil 6-7 F,5000,Kids/<1.5K,3,0,3,,,,False,False,MiResultadoOnline,RaceResult
+RX-410648,2026-11-21,23ra edició 5k Maratón Sabanero,Cidra,Running,Infantil 8-9F,5000,Kids/<1.5K,12,0,12,,,,False,False,MiResultadoOnline,RaceResult
+RX-410648,2026-11-21,23ra edició 5k Maratón Sabanero,Cidra,Running,Infantil 10-11F,5000,Kids/<1.5K,9,0,9,,,,False,False,MiResultadoOnline,RaceResult
+RX-410648,2026-11-21,23ra edició 5k Maratón Sabanero,Cidra,Running,Infantil 12-13F,5000,Kids/<1.5K,3,0,3,,,,False,False,MiResultadoOnline,RaceResult
+RX-410648,2026-11-21,23ra edició 5k Maratón Sabanero,Cidra,Running,Infantil 14-15F,5000,Kids/<1.5K,1,0,1,,,,False,False,MiResultadoOnline,RaceResult
 RX-410725,2026-11-08,5k Yaucoop,Yauco,Running,,5000,5K,548,319,229,,,,False,False,Tiempodellegada,RaceResult
 RX-411086,2026-07-18,Pepino Challenge 5k Campo Traviesa,San Sebastián,Running,Female,5000,5K,69,0,69,,,,True,False,Eventix Sports,RaceResult
 RX-411086,2026-07-18,Pepino Challenge 5k Campo Traviesa,San Sebastián,Running,Male,5000,5K,95,95,0,,,,True,False,Eventix Sports,RaceResult
@@ -1892,7 +1890,7 @@ RX-416427,2026-10-25,4th Comets Run or Walk,San Juan,Running,Kid's Dash 3-5yrs,5
 RX-416427,2026-10-25,4th Comets Run or Walk,San Juan,Running,Kid's Dash 6-8yrs,5000,Kids/<1.5K,40,20,20,,,,False,False,Official Results PR,RaceResult
 RX-416427,2026-10-25,4th Comets Run or Walk,San Juan,Running,Kid's Dash 9-12yrs,5000,Kids/<1.5K,41,20,21,,,,False,False,Official Results PR,RaceResult
 RX-416427,2026-10-25,4th Comets Run or Walk,San Juan,Running,Virtual Challenge,5000,5K,3,0,3,,,,False,True,Official Results PR,RaceResult
-RX-417441,2026-10-04,Race for the Cure,San Juan,Running,,,Unknown,7691,,,,,,False,False,Tiempodellegada,RaceResult
+RX-417441,2026-10-04,Race for the Cure,San Juan,Running,,5000,5K,7691,,,,,,False,False,Tiempodellegada,RaceResult
 RX-417448,2026-10-10,PRHSAA Cross Country 2026 Stage 1,San Juan,Running,Girls Youth,5000,5K,59,0,59,,,,False,False,MiResultadoOnline,RaceResult
 RX-417448,2026-10-10,PRHSAA Cross Country 2026 Stage 1,San Juan,Running,Boys Youth,5000,5K,66,66,0,,,,False,False,MiResultadoOnline,RaceResult
 RX-417448,2026-10-10,PRHSAA Cross Country 2026 Stage 1,San Juan,Running,BOYS JV,5000,5K,58,58,0,,,,False,False,MiResultadoOnline,RaceResult
@@ -1960,16 +1958,16 @@ RX-433166,2026-10-31,PRHSAA Cross Country 2026 Final,San Juan,Running,Boys Youth
 RX-433166,2026-10-31,PRHSAA Cross Country 2026 Final,San Juan,Running,BOYS JV,5000,5K,57,57,0,,,,False,False,MiResultadoOnline,RaceResult
 RX-433166,2026-10-31,PRHSAA Cross Country 2026 Final,San Juan,Running,GIRLS VARSITY,5000,5K,82,0,82,,,,False,False,MiResultadoOnline,RaceResult
 RX-433166,2026-10-31,PRHSAA Cross Country 2026 Final,San Juan,Running,BOYS VARSITY,5000,5K,58,58,0,,,,False,False,MiResultadoOnline,RaceResult
-RX-433740,2026-11-04,Campo Traviesa Regional Escolar,Aibonito,Running,16-17 Maculino,5000,5K,22,22,0,,,,False,False,MiResultadoOnline,RaceResult
-RX-433740,2026-11-04,Campo Traviesa Regional Escolar,Aibonito,Running,16-17 Femenino,5000,5K,13,0,13,,,,False,False,MiResultadoOnline,RaceResult
-RX-433740,2026-11-04,Campo Traviesa Regional Escolar,Aibonito,Running,14-15 Masculino,5000,5K,38,38,0,,,,False,False,MiResultadoOnline,RaceResult
-RX-433740,2026-11-04,Campo Traviesa Regional Escolar,Aibonito,Running,14--15 femenino,5000,5K,23,0,23,,,,False,False,MiResultadoOnline,RaceResult
+RX-433740,2026-11-04,Campo Traviesa Regional Escolar,Aibonito,Running,16-17 Maculino,11,Kids/<1.5K,22,22,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-433740,2026-11-04,Campo Traviesa Regional Escolar,Aibonito,Running,16-17 Femenino,11,Kids/<1.5K,13,0,13,,,,False,False,MiResultadoOnline,RaceResult
+RX-433740,2026-11-04,Campo Traviesa Regional Escolar,Aibonito,Running,14-15 Masculino,11,Kids/<1.5K,38,38,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-433740,2026-11-04,Campo Traviesa Regional Escolar,Aibonito,Running,14--15 femenino,11,Kids/<1.5K,23,0,23,,,,False,False,MiResultadoOnline,RaceResult
 RX-433740,2026-11-04,Campo Traviesa Regional Escolar,Aibonito,Running,12-13 M,13,Kids/<1.5K,32,32,0,,,,False,False,MiResultadoOnline,RaceResult
-RX-433740,2026-11-04,Campo Traviesa Regional Escolar,Aibonito,Running,12-13 F,5000,Kids/<1.5K,26,0,26,,,,False,False,MiResultadoOnline,RaceResult
+RX-433740,2026-11-04,Campo Traviesa Regional Escolar,Aibonito,Running,12-13 F,11,Kids/<1.5K,26,0,26,,,,False,False,MiResultadoOnline,RaceResult
 RX-433740,2026-11-04,Campo Traviesa Regional Escolar,Aibonito,Running,10-11 M,11,Kids/<1.5K,35,35,0,,,,False,False,MiResultadoOnline,RaceResult
-RX-433740,2026-11-04,Campo Traviesa Regional Escolar,Aibonito,Running,10-11 F,5000,Kids/<1.5K,33,0,33,,,,False,False,MiResultadoOnline,RaceResult
-RX-433740,2026-11-04,Campo Traviesa Regional Escolar,Aibonito,Running,18-19 Maculino,5000,5K,2,2,0,,,,False,False,MiResultadoOnline,RaceResult
-RX-434004,2026-11-14,Tradicional Maratón 5km del Pavo,Florida,Running,,42195,Marathon+,193,119,74,,,,False,False,MiResultadoOnline,RaceResult
+RX-433740,2026-11-04,Campo Traviesa Regional Escolar,Aibonito,Running,10-11 F,11,Kids/<1.5K,33,0,33,,,,False,False,MiResultadoOnline,RaceResult
+RX-433740,2026-11-04,Campo Traviesa Regional Escolar,Aibonito,Running,18-19 Maculino,11,Kids/<1.5K,2,2,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-434004,2026-11-14,Tradicional Maratón 5km del Pavo,Florida,Running,,5000,5K,193,119,74,,,,False,False,MiResultadoOnline,RaceResult
 RX-434426,2026-11-10,Atletismo Escolar - Campo Traviesa Regional Este 2026,Humacao,Running,Carrera 1 - Femenino 10-11,1609,<5K,16,0,16,,,,False,False,regiticket.com,RaceResult
 RX-434426,2026-11-10,Atletismo Escolar - Campo Traviesa Regional Este 2026,Humacao,Running,Carrera 2 - Masculino 10-11 / Femenino 12-13,1609,<5K,40,15,25,,,,False,False,regiticket.com,RaceResult
 RX-434426,2026-11-10,Atletismo Escolar - Campo Traviesa Regional Este 2026,Humacao,Running,Carrera 3 - Masculino 12-13 / Femenino 14-15,1609,<5K,22,20,2,,,,False,False,regiticket.com,RaceResult

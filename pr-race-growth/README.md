@@ -28,7 +28,7 @@ An event is one real-world race day or weekend. A multi-day weekend (e.g. Lola C
 | `sport` | Running, Trail running, Triathlon, Duathlon, Swim, Paddle, Cycling, Obstacle/Fitness |
 | `main_distance` | Distance group with the most finishers |
 | `distances_km` | Every distance raced, in km |
-| `distance_groups` | Pipe-separated distance groups present (Kids/<1.5K, <5K, 5K, 6–9K, 10K, 11–20K, Half (21K), 22–41K, Marathon+, or the sport name for non-running) |
+| `distance_groups` | Pipe-separated distance groups present (Kids/<1.5K, <5K, 5K, 6–9K, 10K, 11–20K, Half (21K), 22–41K, Marathon (42K), Ultra (43K+), or the sport name for non-running) |
 | `finishers` | Finishes summed over all distances; blank when results were PDF-only |
 | `men`, `women` | Finishers by gender where results split them (blank otherwise) |
 | `modality` | In-person, Virtual, or Hybrid (in-person + virtual) |

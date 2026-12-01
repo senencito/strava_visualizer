@@ -31,7 +31,7 @@ races = [dict(r, event_uid=f"SH-{r['source_event_id']}") for r in sh] + \
 for r in races:
     # Sembrando Vida ultra is a 5K + 60K event: its partial-distance lists (21K, 49K) belong to the 60K
     if re.search(r"(?i)ultra", r["event_name"]) and re.search(r"(?i)sembr", r["event_name"]) and (r["distance_m"] or 0) > 15000:
-        r["distance_m"], r["distance_bucket"], r["sport"] = 60000, "Marathon+", "Running"
+        r["distance_m"], r["distance_bucket"], r["sport"] = 60000, "Ultra (43K+)", "Running"
     if "lola" in r["event_name"].lower() and r["date"] == "2025-12-04":
         r["date"] = "2025-11-07"
 

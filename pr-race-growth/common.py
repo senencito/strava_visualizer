@@ -61,7 +61,7 @@ def sport_of(name, source_type=None):
         return "Cycling"
     if source_type == "Cycling":
         return "Cycling"
-    if re.search(r"\b(gran fondo)\b", n):
+    if re.search(r"\b(gran fondo|gfpr)\b", n):
         return "Cycling"
     if re.search(r"\bhyrox\b|obstacle|spartan|warrior", n):
         return "Obstacle/Fitness"
@@ -98,9 +98,11 @@ def dist_bucket(m, sport):
         return "11–20K"
     if km <= 22:
         return "Half (21K)"
-    if km < 42:
+    if km < 41:
         return "22–41K"
-    return "Marathon+"
+    if km <= 43.5:
+        return "Marathon (42K)"
+    return "Ultra (43K+)"
 
 
 _STOP = {"edicion", "ra", "da", "ta", "ma", "va", "era", "er", "the", "de", "del", "la", "el", "los", "las", "y",

@@ -59,7 +59,7 @@ An event is one real-world race day or weekend. A multi-day weekend (e.g. Lola C
 
 ## Status
 
-The RaceResult crawl is still in progress (currently through April 2026). Later 2026 events from non-MiCarreraPR timers are undercounted until the files are updated.
+RaceResult running and multisport events are complete through November 2026. Its cycling and mountain-bike events are still being added.
 
 ## Rebuild
 

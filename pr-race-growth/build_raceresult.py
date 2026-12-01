@@ -56,7 +56,7 @@ def main():
     recs = json.load(open("raw/pr_races_raceresult.json"))
     rows, events_no_results = [], []
     for r in recs:
-        name = (r.get("name") or "").strip()
+        name = " ".join((r.get("name") or "").split())
         if SKIP_EVENT.search(name) or r.get("status") != "ok":
             continue
         timer = norm_timer(r.get("timer"))

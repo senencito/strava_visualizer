@@ -26,7 +26,7 @@ ALIASES = {
     "castaner": "Lares", "jajome": "Cayey", "villaba": "Villalba", "junco": "Juncos",
     "aguadila": "Aguadilla", "catano": "Cataño", "albergue olimpico": "Salinas", "boqueron": "Cabo Rojo",
     "piñones": "Loíza", "pinones": "Loíza", "mayaguez": "Mayagüez", "bayamon": "Bayamón", "monagas": "Bayamón", "cupey": "San Juan",
-    "la perla": "San Juan", "guaynobo": "Guaynabo", "larcoop": "Lares", "salina": "Salinas", "triujillo alto": "Trujillo Alto", "caborojo": "Cabo Rojo", "cabor rojo": "Cabo Rojo", "guyama": "Guayama", "levittown": "Toa Baja", "adjubntas": "Adjuntas", "latcoopp": "Lares",
+    "la perla": "San Juan", "guaynobo": "Guaynabo", "larcoop": "Lares", "salina": "Salinas", "triujillo alto": "Trujillo Alto", "caborojo": "Cabo Rojo", "toabaja": "Toa Baja", "joyuda": "Cabo Rojo", "cabor rojo": "Cabo Rojo", "guyama": "Guayama", "levittown": "Toa Baja", "adjubntas": "Adjuntas", "latcoopp": "Lares",
 }
 
 

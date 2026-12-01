@@ -87,45 +87,65 @@ SH-7014651700142102784,2022-12-31,2022,12,10 K SAN SILVESTRE,San Juan,San JUAN,R
 SH-7019480265770649344,2023-01-15,2023,1,trialo de vega baja,Vega Baja,Vega baja,Triathlon,Triathlon,25.75,Triathlon,62,,,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 RX-231068,2023-01-22,2023,1,5k Frank Alvarado,Ponce,Ponce,Running,5K,"0.01, 5",5K|Kids/<1.5K,238,,,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 RX-231614,2023-01-22,2023,1,Triportivo 2023,Cabo Rojo,Cabo Rojo,Triathlon,Triathlon,,Triathlon,78,,,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
+RX-201975,2023-01-29,2023,1,TrailBlazer Duo,Guayama,Guayama,Cycling,Cycling,,Cycling,318,253,26,In-person,False,False,True,MiResultadoOnline,RaceResult,RaceResult,True
 RX-229465,2023-01-29,2023,1,Acuatlon Copa Olimpica 2023,Toa Baja,Toa Baja,Triathlon,Triathlon,0.01,Triathlon,63,,,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
 SH-7027967158237149440,2023-02-04,2023,2,5k La Candelaria (Manatí),Manatí,Manatí,Running,5K,5,5K,277,,,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7027629530835328000,2023-02-04,2023,2,WARRIORS OBSTACULE RACE,Guayanilla,Guayanilla,Obstacle/Fitness,Obstacle/Fitness,5,Obstacle/Fitness,224,,,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7028803302500386816,2023-02-04,2023,2,GFNYPR,San Juan,SAN JUAN,Triathlon,Triathlon,"80.47, 152.89",Triathlon,244,,,In-person,False,False,False,Other (MyLaps),Sporthive,Sporthive (other MyLaps timers),True
 SH-7028141546810681856,2023-02-05,2023,2,Fun Run 10k La Candelaria (Mayagüez),Mayagüez,Mayaguez,Running,10K,10,10K,272,187,85,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
+RX-234104,2023-02-05,2023,2,2nda Copa MTB ECEDAO,Salinas,Salinas,Cycling,Cycling,,Cycling,467,406,61,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 SH-7030197487552205312,2023-02-10,2023,2,5K Sueño de Alana,Bayamón,BAYAMON,Running,5K,5,5K,272,,,In-person,False,False,False,Other (MyLaps),Sporthive,Sporthive (other MyLaps timers),True
 RX-233591,2023-02-12,2023,2,World Triathlon Development Regional Cup,Fajardo,Fajardo,Triathlon,Triathlon,,Triathlon,16,,,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 RX-233832,2023-02-12,2023,2,The East Triathlon,Fajardo,Fajardo,Triathlon,Triathlon,,Triathlon,55,,,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 SH-7033053847103927552,2023-02-18,2023,2,Trialo de Toa Baja,Toa Baja,Toa Baja,Triathlon,Triathlon,"26.71, 28.45, 79.05",Triathlon,155,,,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 RX-234250,2023-02-18,2023,2,SMF Charities,San Juan,Rio Piedras,Running,5K,5,5K,154,,,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
+RX-232082,2023-02-19,2023,2,Clásico de Florida MTB UCI C-1,Florida,Florida,Cycling,Cycling,,Cycling,137,121,16,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
+RX-235027,2023-02-25,2023,2,Tropical MTB Challenge (Nacionales),Salinas,Salinas,Cycling,Cycling,,Cycling,175,152,23,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 SH-7035719381243882240,2023-02-26,2023,2,5k CPA - Tus Pasos Cuentan,San Juan,Hato Rey,Running,5K,5,5K,339,185,154,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 MC-2023-02-26-25146,2023-02-26,2023,2,1er Dúalo Isla Menos,Morovis,"Morovis, PR · Morovis",Duathlon,,,,,,,In-person,False,False,False,MiCarreraPR,MiCarreraPR archive,MiCarreraPR,False
 SH-7037981381162489600,2023-03-04,2023,3,5k Corre o camina por ellas,San Juan,San Juan,Running,5K,5,5K,452,,,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7037753679198600448,2023-03-04,2023,3,Titans Race,Orocovis,Orocovis,Running,5K,5,5K,1087,,,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
+RX-235626,2023-03-04,2023,3,PR MTB Cup,Rincón,Rincon,Cycling,Cycling,,Cycling,176,143,24,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 MC-2023-03-05-870729,2023-03-05,2023,3,Running,Coamo,"Coamo, PR · Coamo",Running,,,,,,,In-person,False,False,False,MiCarreraPR,MiCarreraPR archive,MiCarreraPR,False
 SH-7038119107899307264,2023-03-09,2023,3,Medio Maratón San Blas,Coamo,Coamo,Running,Half (21K),21,Half (21K),2828,968,430,In-person,False,False,False,Other (MyLaps),Sporthive,Sporthive (other MyLaps timers),True
 RX-224631,2023-03-12,2023,3,Run Knight Run 3k &5k Fun,Mayagüez,Mayaguez,Running,<5K,3,<5K,225,,,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
+RX-236635,2023-03-12,2023,3,MTB DUO,Cabo Rojo,Cabo Rojo,Cycling,Cycling,,Cycling,487,1,17,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 SH-7045862504584914432,2023-03-25,2023,3,5K  San Patricio Plaza,Guaynabo,Guaynabo,Running,5K,"0.6, 0.8, 1.2, 5",5K|Kids/<1.5K,2034,1011,990,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 RX-238167,2023-03-26,2023,3,BEAST OCR Series 2023,Hormigueros,Hormigueros,Obstacle/Fitness,Obstacle/Fitness,,Obstacle/Fitness,576,,,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
+RX-238373,2023-03-26,2023,3,Clasico de ciclismo el Arrecostao,Trujillo Alto,trujiilo alto,Cycling,Cycling,,Cycling,101,91,10,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
+RX-238389,2023-03-26,2023,3,3er clasico Las Flores,Aibonito,Aibonito,Cycling,Cycling,,Cycling,206,181,25,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 RX-233389,2023-04-09,2023,4,FROEBEL 5KM,Aguadilla,aguadilla,Running,5K,5,5K,135,,,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 RX-224861,2023-04-15,2023,4,XTERRA Puerto Rico and TRAIL RUN,Fajardo,Fajardo,Triathlon,Triathlon,"10, 21.1",Triathlon,177,,,In-person,False,False,True,Timer not named (RaceResult),RaceResult,RaceResult,True
 SH-7053308835792543488,2023-04-16,2023,4,PR10k Run,San Juan,San Juan,Running,10K,10,10K,4544,2411,2133,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
+RX-240888,2023-04-16,2023,4,Pepino Challenge 2023,San Sebastián,San Sebastian,Cycling,Cycling,,Cycling,148,128,20,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 SH-7055743295735385600,2023-04-22,2023,4,5K Deja tu Huella 04.23.2023 UAGM,San Juan,San Juan,Running,5K,5,5K,451,218,233,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7055668082263755264,2023-04-22,2023,4,Family Fun and Run Day 2023 - Carreras 3k y 5k,Dorado,Dorado,Running,5K,"0.6, 1.2, 3, 5",Kids/<1.5K|<5K|5K,171,63,64,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 RX-238938,2023-04-22,2023,4,Duatlon Kids @ Salinas Speedway,Salinas,salinas,Triathlon,Triathlon,,Triathlon,34,,,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
 SH-7055919711559510016,2023-04-23,2023,4,Gran Fondo de Puerto Rico,Bayamón,Bayamón,Cycling,Cycling,"55.68, 79.66, 153.53",Cycling,188,,,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7058232435586378240,2023-04-29,2023,4,FAJARDO OCR,Fajardo,FAJARDO,Running,5K,5,5K,109,,,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7058361705516106496,2023-04-30,2023,4,5k Altamesa,Guaynabo,Guaynabo,Running,5K,"1, 5",5K|Kids/<1.5K,814,388,426,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
+RX-242872,2023-04-30,2023,4,Cambalace XC 2023,San Sebastián,San Sebastian,Cycling,Cycling,,Cycling,131,117,14,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
+RX-242888,2023-04-30,2023,4,Cambalache XC 2023 (PUEBLO),Arecibo,Arecibo,Cycling,Cycling,,Cycling,9,9,0,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
 SH-7060947993274687744,2023-05-06,2023,5,5k CIAPR,San Juan,San Juan,Running,5K,5,5K,318,187,131,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7061089344955921920,2023-05-07,2023,5,Carrera 5k Fiestas Patronales de Arecibo,Arecibo,Arecibo,Running,5K,5,5K,330,223,107,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7060941903007401984,2023-05-07,2023,5,5k Colegio Catolico Notre Dame,Caguas,Caguas,Running,5K,5,5K,219,111,107,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 RX-238910,2023-05-07,2023,5,5km Laboratorio Clinico Irizarry Guash,Yauco,Yauco,Running,5K,5,5K,229,,,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
+RX-241615,2023-05-07,2023,5,Caminos Brujos 2023,Guayama,guayama,Cycling,Cycling,,Cycling,544,481,63,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
+RX-243855,2023-05-07,2023,5,Next Level KOM Challenge,Arecibo,arecibo,Cycling,Cycling,,Cycling,76,,,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 SH-7065497815493697536,2023-05-20,2023,5,Ocean Challenge,Cabo Rojo,Cabo Rojo,Running,5K,"1, 5, 13",Kids/<1.5K|5K|11–20K,75,48,21,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
+RX-245967,2023-05-21,2023,5,Cerro Gordo XC (categorias Nacionales),Vega Alta,vega alta,Cycling,Cycling,,Cycling,144,125,19,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 SH-7068005393843427328,2023-05-26,2023,5,Trialfiesta and challenge Weekend,Bayamón,Bayamon,Trail running,5K,"5, 10, 15",11–20K|5K|10K,206,154,52,In-person,False,False,True,MiCarreraPR,Sporthive,MiCarreraPR,True
+RX-246906,2023-05-26,2023,5,Hacienda Sabanera XCC Elite,Cidra,Cidra,Cycling,Cycling,,Cycling,20,,,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
 SH-7068322706038509824,2023-05-27,2023,5,5k Nuestra Reina,Toa Alta,Toa Alta,Running,5K,5,5K,184,107,77,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 RX-231194,2023-05-27,2023,5,Festival Caribe,Vieques,vieques,Triathlon,5K,"4, 5",Swim|5K|Triathlon,108,,,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
+RX-247004,2023-05-28,2023,5,Hacienda Sabanera Catergorias Nacionales,Cidra,Cidra,Cycling,Cycling,,Cycling,137,118,19,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
+RX-247021,2023-05-28,2023,5,Hacienda Sabanera XCO Elites,Vega Alta,Vega Alta,Cycling,Cycling,,Cycling,18,,,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
 RX-247803,2023-06-03,2023,6,Triatlon Juegos de PR,San Juan,San Juan,Triathlon,Triathlon,0.01,Triathlon,45,,,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
+RX-247990,2023-06-04,2023,6,Women's MTB Day,Salinas,salinas,Cycling,Cycling,,Cycling,125,26,99,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
+RX-248018,2023-06-04,2023,6,Campeonato Nacional XCO,Bayamón,Bayamon,Cycling,Cycling,,Cycling,190,166,24,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 SH-7072950420837251584,2023-06-10,2023,6,TRI KIDS RINCON 2023,Rincón,Rincon,Triathlon,Triathlon,"0.11, 1.12, 1.52, 3.1, 6.7, 9.3, 12.85",Triathlon,65,,,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7073642301565349632,2023-06-11,2023,6,Triatlon Rincoeño 2023,Rincón,Rincon,Triathlon,Triathlon,"25.75, 45.75, 51.5",Triathlon,397,276,90,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
+RX-248485,2023-06-11,2023,6,Ciclismo San Antonio de Padua,Guayama,Guayama,Cycling,Cycling,0.01,Cycling,213,181,32,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
 RX-248952,2023-06-11,2023,6,5K por lo Valores,San Juan,San Juan,Running,5K,5,5K,492,,,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 RX-248976,2023-06-11,2023,6,Cerro Gordo Off Road Trail Series,Arecibo,Arecibo,Trail running,5K,"5, 10",10K|5K,143,,,In-person,False,False,True,MiResultadoOnline,RaceResult,RaceResult,True
 SH-7078144591266084608,2023-06-23,2023,6,Trialfesta - 5k Night Run,Bayamón,Bayamón,Trail running,5K,5,5K,94,57,37,In-person,False,False,True,MiCarreraPR,Sporthive,MiCarreraPR,True
@@ -137,7 +157,9 @@ SH-7082836422474512128,2023-07-05,2023,7,5k Abbvie 2023,Barceloneta,Barceloneta,
 SH-7083409070466168832,2023-07-09,2023,7,5k Survivor Cancer,San Juan,San Juan,Running,5K,5,5K,742,316,426,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7083578983672729600,2023-07-09,2023,7,TRI CATANO,Cataño,CATANO,Triathlon,Triathlon,"12.85, 25.75, 27.5, 51.5",Triathlon,139,,,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 RX-251588,2023-07-15,2023,7,"2023 DEKA FIT - Puerto Rico - Rio Piedras, PR",San Juan,San Juan,Running,Unknown,,Unknown,94,,,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
+RX-253168,2023-07-15,2023,7,Campeonatos del Caribe XCC,Salinas,Salinas,Cycling,Cycling,,Cycling,33,,,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
 SH-7086365533307450624,2023-07-16,2023,7,Cruce de Nado 2023,Cataño,Cataño,Swim,Swim,2.5,Swim,237,163,74,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
+RX-254034,2023-07-23,2023,7,Isleño MTB 2023,Salinas,Salinas,Cycling,Cycling,,Cycling,376,320,56,In-person,False,False,False,Official Results PR,RaceResult,RaceResult,True
 SH-7091258676656149760,2023-07-29,2023,7,DUALO ROMANTICO,Camuy,Camuy,Duathlon,Duathlon,27.5,Duathlon,92,54,16,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7091148356118404608,2023-07-29,2023,7,52da Edición - 12k El Gigante,Adjuntas,Adjuntas,Running,11–20K,12,11–20K,250,166,84,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7093406649925207040,2023-08-03,2023,8,TITANS,Orocovis,OROCOVIS,Running,5K,5,5K,571,,,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
@@ -145,19 +167,25 @@ SH-7093886260348893952,2023-08-06,2023,8,16 Millas de Sabrina,Toa Baja,Toa Baja,
 RX-255936,2023-08-06,2023,8,5km San Antonio de Padua,Coamo,Coamo,Running,5K,5,5K,189,110,79,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 RX-256695,2023-08-12,2023,8,Irialex 5km,Añasco,Añasco,Running,5K,5,5K,109,53,56,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 RX-233387,2023-08-13,2023,8,CSILO 21km y 5KM,Loíza,Loiza,Running,5K,"5, 21.1",Half (21K)|5K,664,,,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
+RX-256626,2023-08-13,2023,8,Las 100 de la Parguera 2023,Lajas,Lajas,Cycling,Cycling,,Cycling,1913,1676,237,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 SH-7100771084445623808,2023-08-25,2023,8,Lola Challenge Weekend,San Juan,San Juan,Running,5K,"5, 10, 21",Half (21K)|5K|10K,7044,2919,4059,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 MC-2023-08-26-870729,2023-08-26,2023,8,Running,San Juan,"San Juan, PR · San Juan",Running,,,,,,,In-person,False,False,False,MiCarreraPR,MiCarreraPR archive,MiCarreraPR,False
 MC-2023-08-27-870729,2023-08-27,2023,8,Running,San Juan,"San Juan, PR · San Juan",Running,,,,,,,In-person,False,False,False,MiCarreraPR,MiCarreraPR archive,MiCarreraPR,False
 SH-7104078557303762944,2023-09-03,2023,9,Trialo de Aguadilla,Aguadilla,Aguadilla,Triathlon,Triathlon,"25.75, 51.5",Triathlon,94,75,14,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
+RX-259800,2023-09-03,2023,9,Clasico de Ciclismo Por Aguada Fue,Aguada,Aguada,Cycling,Cycling,0.01,Cycling,73,70,3,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
 SH-7106601416636970496,2023-09-10,2023,9,Dualo Valerosos,Ciales,Ciales,Duathlon,Duathlon,26.55,Duathlon,124,67,17,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 RX-258441,2023-09-10,2023,9,5km Puerto Rico National Guard,Salinas,Salinas,Running,5K,5,5K,162,113,49,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
+RX-260904,2023-09-10,2023,9,3er Clasico de Ciclismo el Jardin del Norsete,Isabela,Isabela,Cycling,Cycling,0.01,Cycling,51,49,2,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
+RX-260906,2023-09-10,2023,9,XCM Campeonato Nacional 2023,Salinas,salinas,Cycling,Cycling,"30, 60",Cycling,187,163,24,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
 SH-7109285307247095808,2023-09-16,2023,9,2do 5k Stefano,Dorado,Dorado,Running,5K,5,5K,375,212,163,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
+RX-261953,2023-09-16,2023,9,Clasica de ciclismo Patillas,Patillas,Patillas,Cycling,Cycling,0.01,Cycling,4,4,0,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
 SH-7108957403724505856,2023-09-17,2023,9,10 k Domingo Apellaniz,Cataño,Cataño,Running,10K,10,10K,358,247,106,In-person,False,False,False,Other (MyLaps),Sporthive,Sporthive (other MyLaps timers),True
 MC-2023-09-17-870729,2023-09-17,2023,9,Running,Cataño,"Cataño, PR · Cataño",Running,,,,,,,In-person,False,False,False,MiCarreraPR,MiCarreraPR archive,MiCarreraPR,False
 SH-7111077412437238528,2023-09-23,2023,9,Tri Lola,Guánica,Guanica,Triathlon,Triathlon,"25.08, 25.54, 65.5",Triathlon,120,73,27,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7113684736744354816,2023-09-30,2023,9,5k Corre por sus Recuerdos,Bayamón,Bayamon,Running,5K,5,5K,309,,,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7114195816414267904,2023-10-01,2023,10,5k - 50 Años Salvando Vidas,Gurabo,Gurabo,Running,5K,5,5K,153,,,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7114080685501895680,2023-10-01,2023,10,Trialo de Añasco,Añasco,Añasco,Triathlon,Triathlon,"12.85, 25.75, 27.5, 46.5",Triathlon,74,,,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
+RX-263834,2023-10-01,2023,10,The Beast MTB Challenge,Manatí,Manati,Cycling,Cycling,,Cycling,236,218,18,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 SH-7116837839744246528,2023-10-08,2023,10,10K SAN FRANCISCO DE ASIS,Aguada,Aguada,Running,10K,10,10K,86,62,24,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 RX-265283,2023-10-08,2023,10,5km Adventista,San Juan,rio piedras,Running,5K,5,5K|Kids/<1.5K,109,,,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
 SH-7119404147163389184,2023-10-14,2023,10,5k por Ellos,Bayamón,BAYAMON,Running,5K,5,5K,225,126,99,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
@@ -169,6 +197,7 @@ RX-259335,2023-10-15,2023,10,5km Run Benito Cerezo Vazquez y Pratt & Whitney PR,
 RX-261744,2023-10-15,2023,10,5km del Arrecostao,Trujillo Alto,Triujillo Alto,Running,5K,"0.5, 0.8, 1.2, 1.6, 5",5K|Kids/<1.5K|<5K,635,368,267,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 RX-266958,2023-10-21,2023,10,LAMEPI XC 2023 Stage 2,Trujillo Alto,Trujillo Alto,Running,Unknown,,Unknown,183,,,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 SH-7121690444217752064,2023-10-22,2023,10,5K La Tierra es Nuestra,San Juan,San Juan,Running,5K,5,5K,341,,,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
+RX-267059,2023-10-22,2023,10,Campeonato Nacional de Ruta 2023,Peñuelas,Penuelas,Cycling,Cycling,,Cycling,165,137,28,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
 SH-7123969066354364160,2023-10-26,2023,10,SESO Walk Or Run 1k & 5k,Mayagüez,Mayaguez,Running,5K,5,5K,207,,,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7124359727827563264,2023-10-28,2023,10,5k Por tu Rinon 2023,Naranjito,Naranjito,Running,5K,5,5K,246,133,113,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 RX-255088,2023-10-28,2023,10,5km Commonwealth Parkville School,San Juan,Hato Rey,Running,5K,5,5K,550,,,In-person,False,False,False,Official Results PR,RaceResult,RaceResult,True
@@ -194,6 +223,7 @@ RX-269431,2023-11-19,2023,11,Carrera Trineos de Santa,Cataño,CATANO,Running,Unk
 SH-7133263130927609856,2023-11-24,2023,11,Turkey Run Puerto Rico,San Juan,Condado,Running,5K,5,5K,1124,508,616,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7134097664563816448,2023-11-25,2023,11,WARRIORS,Salinas,Salinas,Obstacle/Fitness,Obstacle/Fitness,5,Obstacle/Fitness,210,,,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7134649495078839040,2023-11-26,2023,11,Media Maratón Che Márquez,Toa Baja,Toa Baja,Running,5K,"5, 21",Half (21K)|5K,479,304,173,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
+RX-271143,2023-12-02,2023,12,Paddle Fest Puerto Rico 2023,Aguadilla,Aguadilla,Paddle,Paddle,,Paddle,103,75,28,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 SH-7136896978323674624,2023-12-03,2023,12,Tri Vega Baja 2023,Vega Baja,Vega Baja,Triathlon,Triathlon,25.75,Triathlon,103,76,19,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7139208395919633920,2023-12-08,2023,12,TCS 5k 10k Disability Pride Run,San Juan,San Juan,Running,5K,"5, 10",5K|10K,1217,,,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7139417921600316160,2023-12-10,2023,12,5k Feria de Artesanias y Moldes,San Juan,San Juan,Running,5K,5,5K,198,99,96,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
@@ -202,9 +232,13 @@ SH-7142126890645872640,2023-12-17,2023,12,Chrijtmas Espirit 5K,Dorado,Dorado,Run
 SH-7141970729924865536,2023-12-17,2023,12,LA SERIE TRIALO DE SAN JUAN,San Juan,San Juan,Triathlon,Triathlon,"25.54, 25.67, 27.15, 51.02",Triathlon,197,127,40,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 RX-273215,2023-12-31,2023,12,10km San Silvestre,San Juan,san juan,Running,10K,10,10K,552,,,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
 SH-7152120472274886912,2024-01-13,2024,1,10 K San Antonio Abad,Añasco,Añasco,Running,10K,10,10K,459,315,140,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
+RX-274146,2024-01-13,2024,1,Barceloneta MTB Team Relay 2024,Barceloneta,Barceloneta,Cycling,Cycling,,Cycling,55,,,In-person,False,False,False,Official Results PR,RaceResult,RaceResult,True
 RX-274522,2024-01-14,2024,1,Correlo o caminalo 5k BG. Victor Torres,Guayama,Guayama,Running,5K,5,5K,100,,,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
 SH-7154944610956711168,2024-01-21,2024,1,5k Colegio Ponceño,Ponce,Ponce,Running,5K,5,5K,444,247,197,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
+RX-273144,2024-01-21,2024,1,Clasico de Ciclismo Sangermeño Portacoeli,San Germán,san German,Cycling,Cycling,,Cycling,116,103,13,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
+RX-275335,2024-01-21,2024,1,Ebike Mega Bolt,Cabo Rojo,Cabo Rojo,Cycling,Cycling,,Cycling,39,36,3,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
 SH-7157141959198373120,2024-01-27,2024,1,Trialfesta  Night Run,Bayamón,Bayamon,Trail running,5K,5,5K,120,86,34,In-person,False,False,True,MiCarreraPR,Sporthive,MiCarreraPR,True
+RX-275656,2024-01-28,2024,1,MTB ECEDAO 2024,Salinas,Salinas,Cycling,Cycling,,Cycling,261,231,30,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 SPD-2511279,2024-02-03,2024,2,MCL - Bayamon,Bayamón,Circuito Vaquero,Cycling,,,,,,,In-person,False,False,False,STICK SPORTS,Speedhive,Speedhive (MyLaps),False
 SH-7159738670676761088,2024-02-04,2024,2,5k La Candelaria Manati,Manatí,Manati,Running,5K,5,5K,312,,,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7159867454932532992,2024-02-04,2024,2,5k Run Nax,Aibonito,Aibonito,Running,5K,5,5K,371,210,160,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
@@ -215,14 +249,20 @@ SH-7162516410374419200,2024-02-10,2024,2,5k La Perla Abre sus Puertas,San Juan,L
 SH-7162139123239312896,2024-02-10,2024,2,El Sueño de Alana 5k,Bayamón,Bayamon,Running,5K,5,5K,328,,,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SPD-2514813,2024-02-10,2024,2,MCL - San Juan,San Juan,MCL - San Juan,Cycling,,,,,,,In-person,False,False,False,STICK SPORTS,Speedhive,Speedhive (MyLaps),False
 RX-273735,2024-02-11,2024,2,Acuatlon Punta Salinas,Toa Baja,Toa Baja,Triathlon,Triathlon,0.01,Triathlon,80,,,In-person,False,False,False,Official Results PR,RaceResult,RaceResult,True
+RX-277183,2024-02-11,2024,2,Pepino Challenge 2024,Salinas,Salinas,Cycling,Cycling,,Cycling,221,194,27,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 RX-277667,2024-02-11,2024,2,5km Colegio San Jose,San Juan,San Juan,Running,5K,5,5K,152,,,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
 SH-7165122192907457792,2024-02-17,2024,2,Trialo de Toa Baja 2024,Toa Baja,Toa Baja,Triathlon,Triathlon,"29.97, 32.19, 79.25, 90",Triathlon,253,209,36,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
+RX-278155,2024-02-18,2024,2,TrailBlazer Duo,Salinas,Salinas,Cycling,Cycling,,Cycling,136,,,In-person,False,False,True,MiResultadoOnline,RaceResult,RaceResult,True
+RX-279174,2024-02-24,2024,2,Tropical MTB Challenge Nacionales,Salinas,Salinas,Cycling,Cycling,,Cycling,197,142,26,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
+RX-279149,2024-02-24,2024,2,Master League Gurabo,Gurabo,Gurabo,Cycling,Cycling,,Cycling,87,0,6,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
 SH-7170123811217847040,2024-03-02,2024,3,5K UNIENDO GENERACIONES COLEGIO DE CPA,San Juan,SAN JUAN,Running,5K,5,5K,467,232,234,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7170234011489395200,2024-03-02,2024,3,5k Corre Camina por Ellas 2024,San Juan,San Juan,Running,5K,5,5K,693,211,482,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 RX-280067,2024-03-02,2024,3,TITANS Race,Cidra,cidra,Obstacle/Fitness,Obstacle/Fitness,,Obstacle/Fitness,778,,,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
+RX-280168,2024-03-02,2024,3,PR MTB CUP (Nacionales),Rincón,Rincon,Cycling,Cycling,,Cycling,176,152,24,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 SPD-2525307,2024-03-02,2024,3,MCL - Bayamon,Bayamón,Circuito Vaquero,Cycling,,,,,,,In-person,False,False,False,STICK SPORTS,Speedhive,Speedhive (MyLaps),False
 SH-7170038903958043648,2024-03-03,2024,3,62da Edición Medio Maraton San Blas,Coamo,Coamo,Running,Half (21K),"5, 21",Half (21K)|5K,1890,1217,603,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7172565341026926848,2024-03-10,2024,3,5k Colegio Congregación Mita - Abraza tu Salud,San Juan,HATO REY,Running,5K,5,5K,610,290,308,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
+RX-281025,2024-03-10,2024,3,MTB duo,Cabo Rojo,Cabo Rojo,Cycling,Cycling,,Cycling,320,12,3,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 SPD-2533593,2024-03-10,2024,3,Circuito Via Libre,San Juan,MCL - San Juan,Cycling,,,,,,,In-person,False,False,False,STICK SPORTS,Speedhive,Speedhive (MyLaps),False
 SH-7174874998380403712,2024-03-15,2024,3,Sembrando Vidas Weekend,Toa Baja,Toa baja,Running,5K,"5, 60",5K|Marathon+,257,118,135,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7175241342044795136,2024-03-16,2024,3,28va Edicion - San Patricio Weekend,Guaynabo,Guaynabo,Running,5K,"0.6, 1.2, 5",5K|Kids/<1.5K,2444,1180,1261,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
@@ -237,12 +277,14 @@ SH-7184754570106857216,2024-04-12,2024,4,WARRIORS RACE,Salinas,SALINAS,Obstacle/
 MC-2024-04-13-16545,2024-04-13,2024,4,5k Valerosos,Canóvanas,"Canóvanas, PR · Canóvanas",Running,,,,,,,In-person,False,False,False,MiCarreraPR,MiCarreraPR archive,MiCarreraPR,False
 SPD-2564853,2024-04-13,2024,4,MCL - SAN JUAN,San Juan,MCL - San Juan,Cycling,,,,,,,In-person,False,False,False,STICK SPORTS,Speedhive,Speedhive (MyLaps),False
 SH-7185096917676623616,2024-04-14,2024,4,5k Aa G Medez,San Juan,Cupey,Running,5K,5,5K,655,310,343,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
+RX-285811,2024-04-14,2024,4,Cerro Gordo MTB,Vega Alta,Vega Alta,Cycling,Cycling,,Cycling,196,171,25,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 SH-7187577248243341824,2024-04-19,2024,4,Dorado Academy Weekend,Dorado,Dorado,Running,5K,"0.05, 0.1, 1, 3, 5",5K|<5K|Kids/<1.5K,129,37,18,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7187628457138715392,2024-04-20,2024,4,5k NOTRE DAME,Caguas,Caguas,Running,5K,5,5K,341,150,191,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7188342821919993088,2024-04-20,2024,4,5k Running Challenge-FINAL3,Manatí,Manati,Running,5K,5,5K,332,,,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 RX-286664,2024-04-20,2024,4,World Triathlon Development Camp Relay,Salinas,salinas,Triathlon,Triathlon,,Triathlon,10,,,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
 SH-7187739782712311040,2024-04-21,2024,4,GFPR CHALLENGE,Manatí,MANATI,Running,Marathon+,"50, 95, 120",Marathon+,136,,,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 RX-283353,2024-04-21,2024,4,2024 World Triathlon Development Regional Cup,Toa Baja,toa baja,Triathlon,Triathlon,,Triathlon,51,,,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
+RX-286976,2024-04-21,2024,4,Florida MTB 2024,Vega Alta,Vega Alta,Cycling,Cycling,,Cycling,111,97,14,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 SH-7190383008781272320,2024-04-27,2024,4,5k Altamesa 2024,San Juan,San Juan,Running,5K,"1, 5",5K|Kids/<1.5K,685,323,354,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7190196100257808640,2024-04-27,2024,4,CIAPR 5k 2024.04.28,San Juan,San Juan,Running,5K,5,5K,353,,,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7190156887199450112,2024-04-28,2024,4,3k and 5k Walk Run N Roll,Toa Baja,Toa Baja,Running,5K,"3, 5, 16.09",<5K|5K|11–20K,405,,,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
@@ -251,20 +293,26 @@ RX-285696,2024-05-04,2024,5,Campeonato Nacional de Acuatlon,Guayama,Guayama,Tria
 RX-289201,2024-05-04,2024,5,5K PARADISIACO,Lajas,LAJAS,Running,5K,5,5K,847,,,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
 SPD-2594094,2024-05-04,2024,5,MCL - Bayamon,Bayamón,Circuito Vaquero,Cycling,,,,,,,In-person,False,False,False,STICK SPORTS,Speedhive,Speedhive (MyLaps),False
 SH-7192678806040563456,2024-05-05,2024,5,Puerto Rico 10k Run 2024,San Juan,San Juan,Running,10K,10,10K,5233,2705,2528,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
+RX-289292,2024-05-05,2024,5,Caminos Brujos Etapa Reina,Guayama,Guayama,Cycling,Cycling,,Cycling,381,344,37,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
 SPD-2611317,2024-05-11,2024,5,MCL - San Juan,San Juan,MCL - San Juan,Cycling,,,,,,,In-person,False,False,False,STICK SPORTS,Speedhive,Speedhive (MyLaps),False
 SH-7197369112166142720,2024-05-18,2024,5,5k Mar Azul,Guaynabo,Guaynabo,Running,5K,5,5K,613,,,In-person,False,False,False,Other (MyLaps),Sporthive,Sporthive (other MyLaps timers),True
 SH-7197441959106452736,2024-05-18,2024,5,5k APPR-La Guancha,Ponce,Ponce,Running,5K,5,5K,242,,,In-person,False,False,False,Other (MyLaps),Sporthive,Sporthive (other MyLaps timers),True
 SH-7197792742022487808,2024-05-19,2024,5,5k Cougars Sagrado Corazon,San Juan,San juan,Running,5K,5,5K,304,155,148,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
+RX-291516,2024-05-19,2024,5,1er Clasico de Ciclismo Azucarero,,,Cycling,Cycling,,Cycling,95,91,4,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
+RX-291554,2024-05-19,2024,5,Cambalache MTB challenge,Arecibo,Arecibo,Cycling,Cycling,,Cycling,175,155,20,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 SH-7200215417057619968,2024-05-24,2024,5,5K AGRICOLA,Toa Alta,TOA ALTA,Running,5K,5,5K,153,84,69,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7200228602607303168,2024-05-25,2024,5,10k En Honor a las Madres 2024,Ponce,Ponce,Running,10K,10,10K,134,91,43,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7200604618405139200,2024-05-26,2024,5,37ta Edición - Carrera Abraham Rosa 10K y 5K,Toa Baja,Toa Baja,Running,5K,"5, 10",10K|5K,1301,695,606,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SPD-2631820,2024-05-26,2024,5,Clasico Florida,Florida,Clasica Florada,Cycling,,,,,,,In-person,False,False,False,STICK SPORTS,Speedhive,Speedhive (MyLaps),False
 RX-282309,2024-05-27,2024,5,5km Laboratorio Clinico Irizarry Guash,San Germán,San German,Running,5K,5,5K,287,,,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
+RX-293664,2024-06-01,2024,6,Salinas MTB UCI-1,Salinas,salinas,Cycling,Cycling,,Cycling,150,127,23,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 SPD-2639959,2024-06-01,2024,6,MCL Bayamon,Bayamón,Circuito Vaquero,Cycling,,,,,,,In-person,False,False,False,STICK SPORTS,Speedhive,Speedhive (MyLaps),False
 SH-7204726833529274880,2024-06-08,2024,6,TRIATLON DE RINCON,Rincón,Rincon,Triathlon,Triathlon,"25.75, 51.5",Triathlon,404,263,115,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7204714266454962944,2024-06-08,2024,6,Tri kids Rincon 2024,Rincón,RINCON,Triathlon,Triathlon,"0, 0.55, 1.45, 2.5, 6.15, 8.2, 12.85",Triathlon,67,,,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SH-7205966275187881984,2024-06-09,2024,6,Circuito de Patinaje Juegos de PR,Toa Baja,Toa Baja,Running,<5K,"2.57, 3.22",<5K,24,12,12,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
+RX-288662,2024-06-09,2024,6,42do Clasico de CIclismo San Antonio de Padua,Guayama,guayama,Cycling,Cycling,"0.01, 0.02, 0.04, 0.05, 0.06",Cycling,225,199,26,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
 RX-294784,2024-06-09,2024,6,PGB Run for Her,Aguadilla,Aguadilla,Running,5K,5,5K,175,,,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
+RX-295895,2024-06-15,2024,6,Las Flores MTB,Aibonito,Aibonito,Cycling,Cycling,,Cycling,87,70,17,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 SH-7210459399426777856,2024-06-22,2024,6,10K San Juan Bautista ( MSJ) Ciudad de Deporte,San Juan,San Juan,Running,10K,10,10K,2317,,,In-person,False,False,False,MiCarreraPR,Sporthive,MiCarreraPR,True
 SPD-2672744,2024-06-22,2024,6,CAMPEONATO CONTRA RELOJ DE PUERTO RICO,Toa Baja,Ruta CR Toa Baja,Cycling,,,,,,,In-person,False,False,False,STICK SPORTS,Speedhive,Speedhive (MyLaps),False
 RX-296520,2024-06-23,2024,6,10km San Juan Bautista Maricao,Maricao,Maricao,Running,10K,10,10K|Kids/<1.5K,105,,,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
@@ -1082,7 +1130,7 @@ RX-430391,2026-11-07,2026,11,Iron Bear 2026,Dorado,Dorado,Running,5K,5,5K,299,,,
 RX-410725,2026-11-08,2026,11,5k Yaucoop,Yauco,Yauco,Running,5K,5,5K,548,319,229,In-person,False,False,False,Tiempodellegada,RaceResult,RaceResult,True
 RX-412525,2026-11-08,2026,11,5km Paralimpico,Canóvanas,Canovanas,Running,5K,5,5K,213,104,109,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
 RX-429351,2026-11-10,2026,11,Regiticket x GGO Runner,,,Running,Unknown,,Unknown,22,16,6,In-person,False,False,False,Timer not named (RaceResult),RaceResult,RaceResult,True
-RX-434426,2026-11-10,2026,11,Atletismo Escolar - Campo Traviesa Regional Este 2026,Humacao,Humacao,Running,<5K,1.61,<5K,94,49,45,In-person,False,False,False,regiticket.com,RaceResult,RaceResult,True
+RX-434426,2026-11-10,2026,11,Atletismo Escolar - Campo Traviesa Regional Este 2026,Humacao,Humacao,Running,<5K,1.61,<5K,94,49,45,In-person,False,False,False,Regiticket,RaceResult,RaceResult,True
 RR-6859,2026-11-11,2026,11,5k Veterans Day Run,Coamo,"Coamo, PR",Running,5K,5,5K,687,384,303,In-person,False,False,False,MiCarreraPR,RaceRecord,MiCarreraPR,True
 MC-2026-11-11-164441,2026-11-11,2026,11,5k Veterans Day Run (Virtual),Virtual,,Running,,,,,,,Virtual,True,True,False,MiCarreraPR,MiCarreraPR archive,MiCarreraPR,False
 RR-6860,2026-11-12,2026,11,5k & 2k Amgen,Juncos,"Juncos, PR",Running,5K,"2.5, 5",5K|<5K,110,52,32,In-person,False,False,False,MiCarreraPR,RaceRecord,MiCarreraPR,True
@@ -1132,6 +1180,8 @@ RR-6894,2026-11-28,2026,11,10k: Da Gracias,San Juan,"San Juan, PR",Running,10K,1
 RR-6895,2026-11-28,2026,11,Hacienda San Jose Turkey Race,Caguas,"Caguas, PR",Running,5K,"0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 5",Kids/<1.5K|5K,109,37,30,In-person,False,False,False,MiCarreraPR,RaceRecord,MiCarreraPR,True
 RR-6897,2026-11-29,2026,11,Bravura 5k,Isabela,"Isabela, PR",Running,5K,5,5K,1199,,,Hybrid (in-person + virtual),False,True,False,MiCarreraPR,RaceRecord,MiCarreraPR,True
 RR-6898,2026-11-29,2026,11,5k de los Santos Inocentes,Hatillo,"Hatillo, PR",Running,5K,5,5K,893,,,Hybrid (in-person + virtual),False,True,False,MiCarreraPR,RaceRecord,MiCarreraPR,True
+RX-420062,2026-11-29,2026,11,Edición 54 del Maratón del Pavo,Aibonito,Aibonito,Running,5K,5,5K,344,210,134,In-person,False,False,False,MiResultadoOnline,RaceResult,RaceResult,True
+RX-432206,2026-11-30,2026,11,5K Virtual pro fondos Salón de Bicicletas Estáticas Escuela Marcelino Rodríguez Román,,,Running,5K,5,5K,143,43,100,Hybrid (in-person + virtual),False,True,False,Eventix Sports,RaceResult,RaceResult,True
 MC-2026-11-30-624838,2026-11-30,2026,11,Noche de Reyes - 5k Virtual,Virtual,,Running,,,,,,,Virtual,True,True,False,MiCarreraPR,MiCarreraPR archive,MiCarreraPR,False
 MC-2026-11-30-497660,2026-11-30,2026,11,Ruta Boricua: La Parranda - Hatillo,Virtual,,Running,,,,,,,Virtual,True,True,False,MiCarreraPR,MiCarreraPR archive,MiCarreraPR,False
 MC-2026-11-30-618684,2026-11-30,2026,11,Ruta Boricua: La Parranda - Santa Isabel,Virtual,,Running,,,,,,,Virtual,True,True,False,MiCarreraPR,MiCarreraPR archive,MiCarreraPR,False

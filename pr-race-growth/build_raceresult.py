@@ -46,7 +46,7 @@ def norm_timer(t):
     t = re.sub(r"^www\.", "", t)
     t = re.split(r"[/,\s]", t)[0]
     names = {"tiempodellegada.com": "Tiempodellegada", "miresultadoonline.com": "MiResultadoOnline", "mioresultadoonline.com": "MiResultadoOnline",
-             "officialresultspr.com": "Official Results PR", "eventixsports.com": "Eventix Sports"}
+             "officialresultspr.com": "Official Results PR", "eventixsports.com": "Eventix Sports", "regiticket.com": "Regiticket"}
     return names.get(t, t or "Timer not named (RaceResult)")
 
 

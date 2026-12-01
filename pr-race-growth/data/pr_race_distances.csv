@@ -1848,10 +1848,6 @@ RX-317998,2024-11-17,La Epica Gravel Grinder Stage 2,Ponce,Cycling,Gravel Grinde
 RX-317998,2024-11-17,La Epica Gravel Grinder Stage 2,Ponce,Cycling,MTB Grinder,10000,Cycling,7,7,0,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-317998,2024-11-17,La Epica Gravel Grinder Stage 2,Ponce,Cycling,Petite MTB/Gravel,10000,Cycling,9,6,3,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-317903,2024-11-15,La Epica Crit,,Cycling,,,Cycling,18,15,3,,,,False,False,MiResultadoOnline,RaceResult
-RX-317995,2024-11-17,Carritos de Palo,Guayama,Running,Bearings,,Unknown,55,50,5,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-317995,2024-11-17,Carritos de Palo,Guayama,Running,Madera,,Unknown,17,17,0,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-317995,2024-11-17,Carritos de Palo,Guayama,Running,Ninos Madera,,Kids/<1.5K,2,2,0,,,,False,False,Timer not named (RaceResult),RaceResult
-RX-317995,2024-11-17,Carritos de Palo,Guayama,Running,Ninos Bearings,,Kids/<1.5K,2,2,0,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-318226,2024-11-20,Carrera del Pavo Josefita 2024,San Juan,Running,1ero Alba Ninas,,Kids/<1.5K,9,0,9,,,,False,False,Official Results PR,RaceResult
 RX-318226,2024-11-20,Carrera del Pavo Josefita 2024,San Juan,Running,1ero Alba Ninos,,Kids/<1.5K,10,10,0,,,,False,False,Official Results PR,RaceResult
 RX-318226,2024-11-20,Carrera del Pavo Josefita 2024,San Juan,Running,1ero Marieli Ninas,,Kids/<1.5K,12,0,12,,,,False,False,Official Results PR,RaceResult
@@ -2035,6 +2031,22 @@ RX-330336,2025-03-09,Master Cycling Tour Guanica,Humacao,Cycling,OPEN,,Cycling,2
 RX-330336,2025-03-09,Master Cycling Tour Guanica,Humacao,Cycling,Mujeres Master (all ages),,Cycling,21,0,21,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-330336,2025-03-09,Master Cycling Tour Guanica,Humacao,Cycling,Mujeres novatas,,Cycling,2,0,2,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-330336,2025-03-09,Master Cycling Tour Guanica,Humacao,Cycling,Hombres Novatos,,Cycling,30,30,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-331425,2025-03-16,Pepino MTB challenge,Salinas,Cycling,Nacional 19-34,,Cycling,15,14,1,,,,False,False,MiResultadoOnline,RaceResult
+RX-331425,2025-03-16,Pepino MTB challenge,Salinas,Cycling,Master 35-39,,Cycling,21,21,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-331425,2025-03-16,Pepino MTB challenge,Salinas,Cycling,Master 40-44,,Cycling,16,16,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-331425,2025-03-16,Pepino MTB challenge,Salinas,Cycling,Master 45-49,,Cycling,18,18,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-331425,2025-03-16,Pepino MTB challenge,Salinas,Cycling,Master 50-54,,Cycling,19,19,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-331425,2025-03-16,Pepino MTB challenge,Salinas,Cycling,Master 55+,,Cycling,7,7,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-331425,2025-03-16,Pepino MTB challenge,Salinas,Cycling,Cadete 15-16,,Cycling,8,8,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-331425,2025-03-16,Pepino MTB challenge,Salinas,Cycling,12-14,,Cycling,3,3,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-331425,2025-03-16,Pepino MTB challenge,Salinas,Cycling,Aficionados,,Cycling,34,,,,,,False,False,MiResultadoOnline,RaceResult
+RX-331425,2025-03-16,Pepino MTB challenge,Salinas,Cycling,Feminas 12-14,,Cycling,3,0,3,,,,False,False,MiResultadoOnline,RaceResult
+RX-331425,2025-03-16,Pepino MTB challenge,Salinas,Cycling,Damas Open Nacional,,Cycling,5,0,5,,,,False,False,MiResultadoOnline,RaceResult
+RX-331425,2025-03-16,Pepino MTB challenge,Salinas,Cycling,Damas Aficionadas,,Cycling,7,0,7,,,,False,False,MiResultadoOnline,RaceResult
+RX-331425,2025-03-16,Pepino MTB challenge,Salinas,Cycling,Elite Men,,Cycling,4,4,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-331425,2025-03-16,Pepino MTB challenge,Salinas,Cycling,Elite Women,,Cycling,1,0,1,,,,False,False,MiResultadoOnline,RaceResult
+RX-331425,2025-03-16,Pepino MTB challenge,Salinas,Cycling,Junior Men,,Cycling,3,3,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-331425,2025-03-16,Pepino MTB challenge,Salinas,Cycling,Feminas 15-18,,Cycling,4,0,4,,,,False,False,MiResultadoOnline,RaceResult
 RX-332384,2025-06-21,Boquerun Challenge 5k y 10km (clasificacion general),Cabo Rojo,Running,,5000,5K,433,210,223,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-332986,2025-07-13,5Km Por tu Riñon,Aibonito,Running,,5000,5K,90,38,52,,,,False,False,MiResultadoOnline,RaceResult
 RX-333534,2025-03-30,Beast OCR DAy2,Hormigueros,Obstacle/Fitness,WAVE1,,Obstacle/Fitness,91,42,49,,,,False,False,Timer not named (RaceResult),RaceResult
@@ -2043,6 +2055,22 @@ RX-333534,2025-03-30,Beast OCR DAy2,Hormigueros,Obstacle/Fitness,WAVE 3,,Obstacl
 RX-333534,2025-03-30,Beast OCR DAy2,Hormigueros,Obstacle/Fitness,WAVE 4,,Obstacle/Fitness,73,47,26,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-333534,2025-03-30,Beast OCR DAy2,Hormigueros,Obstacle/Fitness,WAVE 5,,Obstacle/Fitness,106,54,52,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-335586,2025-04-12,Raise the Roof 2025,San Juan,Running,,5000,5K,284,130,154,,,,False,False,MiResultadoOnline,RaceResult
+RX-335715,2025-04-13,Cerro Gordo MTB 2025,Vega Alta,Cycling,Nacional 19-34,,Cycling,16,16,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-335715,2025-04-13,Cerro Gordo MTB 2025,Vega Alta,Cycling,Master 35-39,,Cycling,18,18,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-335715,2025-04-13,Cerro Gordo MTB 2025,Vega Alta,Cycling,Master 40-44,,Cycling,14,14,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-335715,2025-04-13,Cerro Gordo MTB 2025,Vega Alta,Cycling,Master 45-49,,Cycling,19,19,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-335715,2025-04-13,Cerro Gordo MTB 2025,Vega Alta,Cycling,Master 50-54,,Cycling,22,22,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-335715,2025-04-13,Cerro Gordo MTB 2025,Vega Alta,Cycling,Master 55+,,Cycling,10,10,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-335715,2025-04-13,Cerro Gordo MTB 2025,Vega Alta,Cycling,Cadete 15-16,,Cycling,12,12,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-335715,2025-04-13,Cerro Gordo MTB 2025,Vega Alta,Cycling,12-14,,Cycling,3,3,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-335715,2025-04-13,Cerro Gordo MTB 2025,Vega Alta,Cycling,Aficionados,,Cycling,31,31,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-335715,2025-04-13,Cerro Gordo MTB 2025,Vega Alta,Cycling,Feminas 12-14,,Cycling,3,0,3,,,,False,False,MiResultadoOnline,RaceResult
+RX-335715,2025-04-13,Cerro Gordo MTB 2025,Vega Alta,Cycling,Damas Open Nacional,,Cycling,5,0,5,,,,False,False,MiResultadoOnline,RaceResult
+RX-335715,2025-04-13,Cerro Gordo MTB 2025,Vega Alta,Cycling,Damas Aficionadas,,Cycling,13,0,13,,,,False,False,MiResultadoOnline,RaceResult
+RX-335715,2025-04-13,Cerro Gordo MTB 2025,Vega Alta,Cycling,Elite Men,,Cycling,8,8,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-335715,2025-04-13,Cerro Gordo MTB 2025,Vega Alta,Cycling,Elite Women,,Cycling,4,0,4,,,,False,False,MiResultadoOnline,RaceResult
+RX-335715,2025-04-13,Cerro Gordo MTB 2025,Vega Alta,Cycling,Junior Men,,Cycling,4,4,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-335715,2025-04-13,Cerro Gordo MTB 2025,Vega Alta,Cycling,Feminas 15-18,,Cycling,6,0,6,,,,False,False,MiResultadoOnline,RaceResult
 RX-336742,2025-04-28,World Triathlon Development Cup 2025,Salinas,Triathlon,Elite Men,,Triathlon,20,20,0,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-336742,2025-04-28,World Triathlon Development Cup 2025,Salinas,Triathlon,Super Sprint,,Triathlon,8,8,0,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-336742,2025-04-28,World Triathlon Development Cup 2025,Salinas,Triathlon,Elite Women,,Triathlon,12,0,12,,,,False,False,Timer not named (RaceResult),RaceResult
@@ -2070,8 +2098,56 @@ RX-340011,2025-10-18,Triatlon y Duatlon Combate,Cabo Rojo,Triathlon,Tri Kids 14-
 RX-340011,2025-10-18,Triatlon y Duatlon Combate,Cabo Rojo,Triathlon,Sprint Distance Relay,,Triathlon,2,,,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-340011,2025-10-18,Triatlon y Duatlon Combate,Cabo Rojo,Triathlon,Tri Kids 4-5,,Triathlon,2,2,0,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-341662,2025-05-16,Ni una Mas 5km,Guayama,Running,,5000,5K,111,,,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-341801,2025-05-18,Guayacan Challenge,Ceiba,Cycling,Nacional 19-34,,Cycling,10,10,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-341801,2025-05-18,Guayacan Challenge,Ceiba,Cycling,Master 35-39,,Cycling,11,11,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-341801,2025-05-18,Guayacan Challenge,Ceiba,Cycling,Master 40-44,,Cycling,10,10,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-341801,2025-05-18,Guayacan Challenge,Ceiba,Cycling,Master 45-49,,Cycling,11,11,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-341801,2025-05-18,Guayacan Challenge,Ceiba,Cycling,Master 50-54,,Cycling,15,15,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-341801,2025-05-18,Guayacan Challenge,Ceiba,Cycling,Master 55+,,Cycling,5,5,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-341801,2025-05-18,Guayacan Challenge,Ceiba,Cycling,Cadete 15-16,,Cycling,8,8,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-341801,2025-05-18,Guayacan Challenge,Ceiba,Cycling,12-14,,Cycling,4,4,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-341801,2025-05-18,Guayacan Challenge,Ceiba,Cycling,Aficionados,,Cycling,19,19,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-341801,2025-05-18,Guayacan Challenge,Ceiba,Cycling,Feminas 12-14,,Cycling,3,0,3,,,,False,False,MiResultadoOnline,RaceResult
+RX-341801,2025-05-18,Guayacan Challenge,Ceiba,Cycling,Damas Open Nacional,,Cycling,4,0,4,,,,False,False,MiResultadoOnline,RaceResult
+RX-341801,2025-05-18,Guayacan Challenge,Ceiba,Cycling,Damas Aficionadas,,Cycling,9,0,9,,,,False,False,MiResultadoOnline,RaceResult
+RX-341801,2025-05-18,Guayacan Challenge,Ceiba,Cycling,Pueblo,,Cycling,27,25,2,,,,False,False,MiResultadoOnline,RaceResult
+RX-341801,2025-05-18,Guayacan Challenge,Ceiba,Cycling,Ebike,,Cycling,6,5,1,,,,False,False,MiResultadoOnline,RaceResult
+RX-341801,2025-05-18,Guayacan Challenge,Ceiba,Cycling,Elite Men,,Cycling,1,1,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-341801,2025-05-18,Guayacan Challenge,Ceiba,Cycling,Elite Women,,Cycling,2,0,2,,,,False,False,MiResultadoOnline,RaceResult
+RX-341801,2025-05-18,Guayacan Challenge,Ceiba,Cycling,Junior Men,,Cycling,3,3,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-341801,2025-05-18,Guayacan Challenge,Ceiba,Cycling,Feminas 15-18,,Cycling,3,0,3,,,,False,False,MiResultadoOnline,RaceResult
 RX-342855,2025-06-29,5km La Ruta de los Dioses,Añasco,Running,,5000,5K,351,202,149,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-343014,2025-05-25,MOUNTAIN BIKE DUO 2025,Cabo Rojo,Cycling,,,Cycling,312,224,12,,,,False,False,MiResultadoOnline,RaceResult
+RX-343032,2025-05-25,CLASICA DE CICLISMO COAMO,Humacao,Cycling,30-39,,Cycling,33,33,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-343032,2025-05-25,CLASICA DE CICLISMO COAMO,Humacao,Cycling,40-49,,Cycling,29,29,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-343032,2025-05-25,CLASICA DE CICLISMO COAMO,Humacao,Cycling,50-59,,Cycling,28,28,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-343032,2025-05-25,CLASICA DE CICLISMO COAMO,Humacao,Cycling,60-69,,Cycling,16,16,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-343032,2025-05-25,CLASICA DE CICLISMO COAMO,Humacao,Cycling,OPEN,,Cycling,14,14,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-343032,2025-05-25,CLASICA DE CICLISMO COAMO,Humacao,Cycling,Mujeres Master (all ages),,Cycling,17,0,17,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-343032,2025-05-25,CLASICA DE CICLISMO COAMO,Humacao,Cycling,Mujeres novatas,,Cycling,5,0,5,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-343032,2025-05-25,CLASICA DE CICLISMO COAMO,Humacao,Cycling,Hombres Novatos,,Cycling,20,20,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-343032,2025-05-25,CLASICA DE CICLISMO COAMO,Humacao,Cycling,fEMINAS OPEN,,Cycling,2,0,2,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-344327,2025-05-31,ENCHUMBATE 5KM,Naguabo,Running,,5000,5K,69,27,42,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-344344,2026-02-08,Copa ECEDAO MTB,Salinas,Cycling,Nacional 19-34,,Cycling,18,18,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-344344,2026-02-08,Copa ECEDAO MTB,Salinas,Cycling,Master 35-39,,Cycling,18,18,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-344344,2026-02-08,Copa ECEDAO MTB,Salinas,Cycling,Master 40-44,,Cycling,21,21,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-344344,2026-02-08,Copa ECEDAO MTB,Salinas,Cycling,Master 45-49,,Cycling,13,13,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-344344,2026-02-08,Copa ECEDAO MTB,Salinas,Cycling,Master 50-54,,Cycling,23,23,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-344344,2026-02-08,Copa ECEDAO MTB,Salinas,Cycling,Master 55+,,Cycling,12,12,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-344344,2026-02-08,Copa ECEDAO MTB,Salinas,Cycling,Cadete 15-16,,Cycling,7,7,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-344344,2026-02-08,Copa ECEDAO MTB,Salinas,Cycling,12-14,,Cycling,4,4,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-344344,2026-02-08,Copa ECEDAO MTB,Salinas,Cycling,Feminas 19-34,,Cycling,9,0,9,,,,False,False,MiResultadoOnline,RaceResult
+RX-344344,2026-02-08,Copa ECEDAO MTB,Salinas,Cycling,Feminas Cadetes,,Cycling,6,0,6,,,,False,False,MiResultadoOnline,RaceResult
+RX-344344,2026-02-08,Copa ECEDAO MTB,Salinas,Cycling,Feminas 35plus,,Cycling,11,0,11,,,,False,False,MiResultadoOnline,RaceResult
+RX-344344,2026-02-08,Copa ECEDAO MTB,Salinas,Cycling,Aficionados 35+,,Cycling,7,7,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-344344,2026-02-08,Copa ECEDAO MTB,Salinas,Cycling,Aficiónados 17-34,,Cycling,14,14,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-344344,2026-02-08,Copa ECEDAO MTB,Salinas,Cycling,Elite Men,,Cycling,10,10,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-344344,2026-02-08,Copa ECEDAO MTB,Salinas,Cycling,Elite Women,,Cycling,5,0,5,,,,False,False,MiResultadoOnline,RaceResult
+RX-344344,2026-02-08,Copa ECEDAO MTB,Salinas,Cycling,Junior Men,,Cycling,9,9,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-344344,2026-02-08,Copa ECEDAO MTB,Salinas,Cycling,Feminas 12-14,,Cycling,2,0,2,,,,False,False,MiResultadoOnline,RaceResult
+RX-344344,2026-02-08,Copa ECEDAO MTB,Salinas,Cycling,Feminas Junior,,Cycling,3,0,3,,,,False,False,MiResultadoOnline,RaceResult
+RX-344344,2026-02-08,Copa ECEDAO MTB,Salinas,Cycling,Masculino 60+,,Cycling,4,4,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-344344,2026-02-08,Copa ECEDAO MTB,Salinas,Cycling,pueblo,,Cycling,9,9,0,,,,False,False,MiResultadoOnline,RaceResult
 RX-344346,2025-06-01,5km Valores,San Juan,Running,5km,5000,5K,870,,,,,,False,False,MiResultadoOnline,RaceResult
 RX-344346,2025-06-01,5km Valores,San Juan,Running,SILLA DE RUEDAS,5000,5K,2,1,1,,,,False,False,MiResultadoOnline,RaceResult
 RX-344768,2025-06-29,Acuatlon FTPR,Guayama,Triathlon,10-11 M,11,Triathlon,3,3,0,,,,False,False,Official Results PR,RaceResult
@@ -2081,6 +2157,21 @@ RX-344768,2025-06-29,Acuatlon FTPR,Guayama,Triathlon,12-13 F,15,Triathlon,3,0,3,
 RX-344768,2025-06-29,Acuatlon FTPR,Guayama,Triathlon,14-15 M,15,Triathlon,4,4,0,,,,False,False,Official Results PR,RaceResult
 RX-344768,2025-06-29,Acuatlon FTPR,Guayama,Triathlon,14-15 F,15,Triathlon,3,0,3,,,,False,False,Official Results PR,RaceResult
 RX-344768,2025-06-29,Acuatlon FTPR,Guayama,Triathlon,6-7M,15,Triathlon,1,1,0,,,,False,False,Official Results PR,RaceResult
+RX-345069,2025-07-13,ISLENO MTB 2025,Salinas,Cycling,RUTA LARGA,,Cycling,409,372,37,,,,False,False,Official Results PR,RaceResult
+RX-345069,2025-07-13,ISLENO MTB 2025,Salinas,Cycling,RUTA CORTA,,Cycling,205,168,37,,,,False,False,Official Results PR,RaceResult
+RX-345069,2025-07-13,ISLENO MTB 2025,Salinas,Cycling,EBIKE,,Cycling,61,55,6,,,,False,False,Official Results PR,RaceResult
+RX-345069,2025-07-13,ISLENO MTB 2025,Salinas,Cycling,Gravel,,Cycling,6,6,0,,,,False,False,Official Results PR,RaceResult
+RX-345524,2025-06-08,San Antonio de Padua 2025,Guayama,Cycling,30-39,,Cycling,35,35,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-345524,2025-06-08,San Antonio de Padua 2025,Guayama,Cycling,40-49,,Cycling,36,36,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-345524,2025-06-08,San Antonio de Padua 2025,Guayama,Cycling,50-59,,Cycling,42,42,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-345524,2025-06-08,San Antonio de Padua 2025,Guayama,Cycling,60-69,,Cycling,15,15,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-345524,2025-06-08,San Antonio de Padua 2025,Guayama,Cycling,OPEN,,Cycling,36,36,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-345524,2025-06-08,San Antonio de Padua 2025,Guayama,Cycling,Mujeres Master (all ages),,Cycling,17,0,17,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-345524,2025-06-08,San Antonio de Padua 2025,Guayama,Cycling,Mujeres novatas,,Cycling,6,0,6,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-345524,2025-06-08,San Antonio de Padua 2025,Guayama,Cycling,Hombres Novatos,,Cycling,23,23,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-345524,2025-06-08,San Antonio de Padua 2025,Guayama,Cycling,fEMINAS OPEN,,Cycling,4,0,4,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-345524,2025-06-08,San Antonio de Padua 2025,Guayama,Cycling,13-16,,Cycling,6,2,4,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-345524,2025-06-08,San Antonio de Padua 2025,Guayama,Cycling,Pueblo,,Cycling,20,18,2,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-345848,2025-07-12,Extreme Tropical Fitness Hyrox Simulation,,Triathlon,Individual Beginner,,Triathlon,10,4,6,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-345848,2025-07-12,Extreme Tropical Fitness Hyrox Simulation,,Triathlon,Doubles Masculino,,Triathlon,20,20,0,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-345848,2025-07-12,Extreme Tropical Fitness Hyrox Simulation,,Triathlon,Individual,,Triathlon,16,11,5,,,,False,False,Timer not named (RaceResult),RaceResult
@@ -2119,6 +2210,32 @@ RX-348539,2025-08-10,Cierre de verano 2025,Aibonito,Running,12-13M,13,Kids/<1.5K
 RX-348539,2025-08-10,Cierre de verano 2025,Aibonito,Running,12-13F,5000,Kids/<1.5K,10,0,10,,,,False,False,MiResultadoOnline,RaceResult
 RX-348539,2025-08-10,Cierre de verano 2025,Aibonito,Running,14-15M,15,Kids/<1.5K,9,9,0,,,,False,False,MiResultadoOnline,RaceResult
 RX-348539,2025-08-10,Cierre de verano 2025,Aibonito,Running,14-15f,5000,Kids/<1.5K,3,0,3,,,,False,False,MiResultadoOnline,RaceResult
+RX-348619,2025-06-28,OceanMan Puerto Rico 2025,Vieques,Cycling,OceanMan Full,,Cycling,6,6,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-348619,2025-06-28,OceanMan Puerto Rico 2025,Vieques,Cycling,OceanMan Half,,Cycling,63,37,26,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-348619,2025-06-28,OceanMan Puerto Rico 2025,Vieques,Cycling,OceanMan Sprint,,Cycling,98,45,53,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-348619,2025-06-28,OceanMan Puerto Rico 2025,Vieques,Cycling,OceanKids,,Cycling,6,3,3,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-348619,2025-06-28,OceanMan Puerto Rico 2025,Vieques,Cycling,OceanMan Half inspiration,,Cycling,1,0,1,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-348619,2025-06-28,OceanMan Puerto Rico 2025,Vieques,Cycling,SPRINT inspiration,,Cycling,1,0,1,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-350124,2025-07-06,Campeonato Nacional XCO,Cidra,Cycling,Nacional 19-34,,Cycling,10,10,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-350124,2025-07-06,Campeonato Nacional XCO,Cidra,Cycling,Master 35-39,,Cycling,20,20,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-350124,2025-07-06,Campeonato Nacional XCO,Cidra,Cycling,Master 40-44,,Cycling,18,18,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-350124,2025-07-06,Campeonato Nacional XCO,Cidra,Cycling,Master 45-49,,Cycling,15,15,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-350124,2025-07-06,Campeonato Nacional XCO,Cidra,Cycling,Master 50-54,,Cycling,24,24,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-350124,2025-07-06,Campeonato Nacional XCO,Cidra,Cycling,Master 55+,,Cycling,11,11,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-350124,2025-07-06,Campeonato Nacional XCO,Cidra,Cycling,Cadete 15-16,,Cycling,7,7,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-350124,2025-07-06,Campeonato Nacional XCO,Cidra,Cycling,12-14,,Cycling,3,3,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-350124,2025-07-06,Campeonato Nacional XCO,Cidra,Cycling,Aficionados,,Cycling,19,19,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-350124,2025-07-06,Campeonato Nacional XCO,Cidra,Cycling,Feminas 12-14,,Cycling,3,0,3,,,,False,False,MiResultadoOnline,RaceResult
+RX-350124,2025-07-06,Campeonato Nacional XCO,Cidra,Cycling,Damas Open Nacional,,Cycling,4,0,4,,,,False,False,MiResultadoOnline,RaceResult
+RX-350124,2025-07-06,Campeonato Nacional XCO,Cidra,Cycling,Damas Aficionadas,,Cycling,9,0,9,,,,False,False,MiResultadoOnline,RaceResult
+RX-350124,2025-07-06,Campeonato Nacional XCO,Cidra,Cycling,Pueblo,,Cycling,12,11,1,,,,False,False,MiResultadoOnline,RaceResult
+RX-350124,2025-07-06,Campeonato Nacional XCO,Cidra,Cycling,Elite Men,,Cycling,7,7,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-350124,2025-07-06,Campeonato Nacional XCO,Cidra,Cycling,Elite Women,,Cycling,3,0,3,,,,False,False,MiResultadoOnline,RaceResult
+RX-350124,2025-07-06,Campeonato Nacional XCO,Cidra,Cycling,Junior Men,,Cycling,7,7,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-350124,2025-07-06,Campeonato Nacional XCO,Cidra,Cycling,Feminas 15-18,,Cycling,5,0,5,,,,False,False,MiResultadoOnline,RaceResult
+RX-350124,2025-07-06,Campeonato Nacional XCO,Cidra,Cycling,junior women,,Cycling,3,0,3,,,,False,False,MiResultadoOnline,RaceResult
+RX-351041,2025-07-12,Marlin Summer games,Ceiba,Cycling,MTB,,Cycling,18,13,5,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-351041,2025-07-12,Marlin Summer games,Ceiba,Cycling,MTB 12-14,,Cycling,2,2,0,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-351248,2025-09-07,5km Army National Guard,Salinas,Running,,5000,5K,290,153,137,,,,False,False,MiResultadoOnline,RaceResult
 RX-351295,2025-11-22,Maratón Sabanero,Cidra,Running,4-5,5000,Kids/<1.5K,7,5,2,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-351295,2025-11-22,Maratón Sabanero,Cidra,Running,6-7,5000,Kids/<1.5K,18,14,4,,,,False,False,Timer not named (RaceResult),RaceResult
@@ -2146,6 +2263,12 @@ RX-355496,2025-10-12,5km Paralimpico,Canóvanas,Running,5km Adaptado,5000,5K,3,3
 RX-355496,2025-10-12,5km Paralimpico,Canóvanas,Running,5km Silla de Ruedas,5000,5K,1,1,0,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-355496,2025-10-12,5km Paralimpico,Canóvanas,Running,Bicicletas,5000,5K,1,1,0,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-355499,2025-12-07,5km Clase Graduanda Maleia,Aguada,Running,,5000,5K,211,126,85,,,,False,False,MiResultadoOnline,RaceResult
+RX-356163,2025-08-17,Por Aguada fue,Aguada,Cycling,Feminas Open,,Cycling,7,0,7,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-356163,2025-08-17,Por Aguada fue,Aguada,Cycling,Hombres Cadetes,,Cycling,1,1,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-356163,2025-08-17,Por Aguada fue,Aguada,Cycling,Hombres Open,,Cycling,24,24,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-356163,2025-08-17,Por Aguada fue,Aguada,Cycling,Hombres 50-59,,Cycling,6,6,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-356163,2025-08-17,Por Aguada fue,Aguada,Cycling,Hombres 60-69,,Cycling,4,4,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-356163,2025-08-17,Por Aguada fue,Aguada,Cycling,Pueblo,,Cycling,14,14,0,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-356380,2025-08-24,5K Fest Con Run 2025,Ponce,Running,,5000,5K,266,131,135,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-357012,2025-11-23,Campeonato Nacional de PR Sprint,Toa Baja,Triathlon,Sprint Distance,,Triathlon,39,39,0,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-357012,2025-11-23,Campeonato Nacional de PR Sprint,Toa Baja,Triathlon,Sprint Distance FEMALE,,Triathlon,16,0,16,,,,False,False,Timer not named (RaceResult),RaceResult
@@ -2175,6 +2298,15 @@ RX-359417,2026-04-18,XTERRA Puerto Rico 2026,Cabo Rojo,Triathlon,XTERRA Ebike Ra
 RX-359472,2025-10-05,5km Corre en Plazuela,Barceloneta,Running,,5000,5K,536,212,324,,,,False,False,MiResultadoOnline,RaceResult
 RX-359755,2025-09-13,Urban Run - De Aquí Pal' Mundo,San Juan,Running,5K Race,5000,5K,390,155,235,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-359755,2025-09-13,Urban Run - De Aquí Pal' Mundo,San Juan,Running,5k Silla de Ruedas,5000,5K,1,1,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-360078,2025-09-07,Master Cycling Tour Guaynabo,Guaynabo,Cycling,30-39,,Cycling,19,19,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-360078,2025-09-07,Master Cycling Tour Guaynabo,Guaynabo,Cycling,40-49,,Cycling,22,22,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-360078,2025-09-07,Master Cycling Tour Guaynabo,Guaynabo,Cycling,50-59,,Cycling,17,17,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-360078,2025-09-07,Master Cycling Tour Guaynabo,Guaynabo,Cycling,60-69,,Cycling,14,14,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-360078,2025-09-07,Master Cycling Tour Guaynabo,Guaynabo,Cycling,OPEN,,Cycling,4,4,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-360078,2025-09-07,Master Cycling Tour Guaynabo,Guaynabo,Cycling,Mujeres Master (all ages),,Cycling,12,0,12,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-360078,2025-09-07,Master Cycling Tour Guaynabo,Guaynabo,Cycling,Mujeres novatas,,Cycling,2,0,2,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-360078,2025-09-07,Master Cycling Tour Guaynabo,Guaynabo,Cycling,Hombres Novatos,,Cycling,15,15,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-360078,2025-09-07,Master Cycling Tour Guaynabo,Guaynabo,Cycling,fEMINAS OPEN,,Cycling,3,0,3,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-360431,2025-10-25,5km a favor de la vida,Florida,Running,,5000,5K,122,67,55,,,,False,False,MiResultadoOnline,RaceResult
 RX-360618,2025-12-21,Navi Run 5k - Radians School,Cayey,Running,,5000,5K,261,124,137,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-361416,2025-11-02,5km Festival de la Langosta,Cabo Rojo,Running,,5000,5K,357,193,164,,,,False,False,MiResultadoOnline,RaceResult
@@ -2202,6 +2334,12 @@ RX-366429,2025-10-11,PRHSAA Cross Country 2025 Stage 2,San Juan,Running,GIRLS VA
 RX-366429,2025-10-11,PRHSAA Cross Country 2025 Stage 2,San Juan,Running,BOYS VARSITY,5000,5K,61,61,0,,,,False,False,MiResultadoOnline,RaceResult
 RX-366626,2026-01-10,11ma edición 5km Correlo o Caminalo BG. Victor Torres,Guayama,Running,5km entrada general,5000,5K,87,54,33,,,,False,False,Official Results PR,RaceResult
 RX-366626,2026-01-10,11ma edición 5km Correlo o Caminalo BG. Victor Torres,Guayama,Running,Caminantes,5000,5K,21,8,13,,,,False,False,Official Results PR,RaceResult
+RX-366971,2025-10-12,Campeonato Nacional XCM 2025,Salinas,Cycling,EBIKE RUTA LARGA,,Cycling,12,9,3,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-366971,2025-10-12,Campeonato Nacional XCM 2025,Salinas,Cycling,EBIKE RUTA CORTA,,Cycling,3,2,1,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-366971,2025-10-12,Campeonato Nacional XCM 2025,Salinas,Cycling,HOMBRES RUTA LARGA,,Cycling,105,105,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-366971,2025-10-12,Campeonato Nacional XCM 2025,Salinas,Cycling,MUJERES RUTA LARGA,,Cycling,11,0,11,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-366971,2025-10-12,Campeonato Nacional XCM 2025,Salinas,Cycling,MUJERES RUTA CORTA,,Cycling,5,0,5,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-366971,2025-10-12,Campeonato Nacional XCM 2025,Salinas,Cycling,HOMBRES RUTA CORTA,,Cycling,46,46,0,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-367332,2025-10-26,5k Yaucoop,Yauco,Running,,5000,5K,148,,,,,,False,False,Tiempodellegada,RaceResult
 RX-367547,2025-10-18,5k Robinson School,San Juan,Running,,5000,5K,159,,,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-368049,2025-10-19,5k Carmela,Las Piedras,Running,,5000,5K,295,147,145,,,,False,False,Tiempodellegada,RaceResult
@@ -2222,6 +2360,8 @@ RX-370202,2025-11-01,PRHSAA CROSS COUNTRY FINAL,San Juan,Running,GIRLS VARSITY,5
 RX-370202,2025-11-01,PRHSAA CROSS COUNTRY FINAL,San Juan,Running,BOYS VARSITY,5000,5K,60,60,0,,,,False,False,MiResultadoOnline,RaceResult
 RX-370409,2025-11-03,BAXTER 5km,Guayama,Running,,5000,5K,51,23,28,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-370610,2026-01-11,42K Toa Baja Maratón,Toa Baja,Running,,42000,Marathon (42K),404,292,112,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-370610,2026-01-11,42K Toa Baja Maratón,Toa Baja,Running,Relevo 2 participantes,42000,Marathon (42K),90,,,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-370610,2026-01-11,42K Toa Baja Maratón,Toa Baja,Running,Relevo 8 participantes,42000,Marathon (42K),53,,,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-370617,2025-12-14,Maratón La Guadalupe,Ponce,Running,,42195,Marathon (42K),153,122,31,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-370791,2025-12-07,La Milla Llanera TO,Toa Baja,Running,,1609,<5K,327,198,129,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-370810,2025-11-24,Doctor's Center - Carrera del Pavo,Carolina,Running,,,Unknown,76,,,,,,False,False,Tiempodellegada,RaceResult
@@ -2267,11 +2407,19 @@ RX-373429,2025-12-07,5k de ESCAPE – Parranda Run por la Niñez,Caguas,Running,
 RX-373472,2025-12-06,6to Festival deportivio Pedreño 8km,Las Piedras,Running,,8000,6–9K,102,53,49,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-373508,2026-01-31,Aurora Fun Run 5km,Canóvanas,Running,,5000,5K,224,,,,,,False,False,MiResultadoOnline,RaceResult
 RX-374074,2026-02-21,4ta Edicion Irialex 5km,Añasco,Running,,5000,5K,396,178,218,,,,False,False,MiResultadoOnline,RaceResult
+RX-374105,2025-11-30,Clasico ciclismo San Bernardino 2025,Ponce,Cycling,40-49M,49,Cycling,19,19,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-374105,2025-11-30,Clasico ciclismo San Bernardino 2025,Ponce,Cycling,,59,Cycling,69,66,3,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-374105,2025-11-30,Clasico ciclismo San Bernardino 2025,Ponce,Cycling,50-59M,59,Cycling,30,30,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-374105,2025-11-30,Clasico ciclismo San Bernardino 2025,Ponce,Cycling,Open F,59,Cycling,2,0,2,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-374105,2025-11-30,Clasico ciclismo San Bernardino 2025,Ponce,Cycling,30-39M,39,Cycling,17,17,0,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-374274,2026-04-12,5km MASIS School,Añasco,Running,,5000,5K,448,199,249,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-374475,2025-12-13,DEKA MILE & DEKA STRONG Roadshow: Dr. Spartan Olymfit at Coliseit,Juncos,Obstacle/Fitness,DEKA MILE Roadshow: Dr.Spartan OlymFit World,1609,Obstacle/Fitness,8,,,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-374475,2025-12-13,DEKA MILE & DEKA STRONG Roadshow: Dr. Spartan Olymfit at Coliseit,Juncos,Obstacle/Fitness,DEKA STRONG Roadshow: Dr.Spartan OlymFit World,1609,Obstacle/Fitness,6,5,1,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-374809,2025-12-07,Relevo Navideño de Ciclismo,Aibonito,Triathlon,,,Triathlon,1,1,0,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-374953,2025-12-06,5.7km Enchumbate,Naguabo,Running,,7000,6–9K,17,3,14,,,,False,False,MiResultadoOnline,RaceResult
+RX-375068,2025-12-07,Releveo de Ciclismo Navideño,,Cycling,Hombre,,Cycling,23,23,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-375068,2025-12-07,Releveo de Ciclismo Navideño,,Cycling,Mujer,,Cycling,6,0,6,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-375068,2025-12-07,Releveo de Ciclismo Navideño,,Cycling,MTB,,Cycling,5,5,0,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-375260,2026-02-22,2nda edicion 5km Familiar Josefita Monserrate de Selles,San Juan,Running,5km,5000,5K,127,,,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-375260,2026-02-22,2nda edicion 5km Familiar Josefita Monserrate de Selles,San Juan,Running,3km run/walk,3000,<5K,135,60,75,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-375262,2026-03-07,Glow Fun Run 5km Guayama,Guayama,Running,,5000,5K,664,238,426,,,,False,False,MiResultadoOnline,RaceResult
@@ -2291,6 +2439,10 @@ RX-379267,2026-02-08,10k Virgen de la Candelaria,Mayagüez,Running,,10000,10K,66
 RX-379425,2026-02-14,5k PHSU En Carrera,San Juan,Running,,5000,5K,293,137,156,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-379427,2026-06-07,Run For Joy,San Juan,Running,,5000,5K,641,216,425,,,,False,False,Tiempodellegada,RaceResult
 RX-380022,2026-01-25,5k de Amor Peludo,Vega Baja,Running,,5000,5K,194,68,126,,,,False,False,Tiempodellegada,RaceResult
+RX-380325,2026-01-24,Las 100 de la Parguera MTB 2026 ( Challenge),Lajas,Cycling,MTB,,Cycling,320,286,34,,,,False,False,MiResultadoOnline,RaceResult
+RX-380325,2026-01-24,Las 100 de la Parguera MTB 2026 ( Challenge),Lajas,Cycling,Ebike,,Cycling,50,41,9,,,,False,False,MiResultadoOnline,RaceResult
+RX-380325,2026-01-24,Las 100 de la Parguera MTB 2026 ( Challenge),Lajas,Cycling,Gravel,,Cycling,9,8,1,,,,False,False,MiResultadoOnline,RaceResult
+RX-380325,2026-01-24,Las 100 de la Parguera MTB 2026 ( Challenge),Lajas,Cycling,fat bike,,Cycling,1,1,0,,,,False,False,MiResultadoOnline,RaceResult
 RX-380532,2026-02-28,5km Atleticos de San Germán,San Germán,Running,,5000,5K,364,190,174,,,,False,False,MiResultadoOnline,RaceResult
 RX-380849,2026-05-31,2nda edicion 5km Island Fest,Caguas,Running,,5000,5K,244,125,119,,,,False,False,MiResultadoOnline,RaceResult
 RX-381189,2026-05-17,5km de Colores,Aibonito,Running,,5000,5K,227,87,140,,,,False,False,MiResultadoOnline,RaceResult
@@ -2310,15 +2462,54 @@ RX-383494,2026-05-17,5km Estuario,San Juan,Running,5km,5000,5K,1026,374,652,,,,F
 RX-383494,2026-05-17,5km Estuario,San Juan,Running,200m Kid's Run,200,Kids/<1.5K,16,9,7,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-383571,2026-02-15,PUR Running League: 5k Mayagüez,Mayagüez,Running,Female,5000,5K,153,0,153,,,,False,False,Eventix Sports,RaceResult
 RX-383571,2026-02-15,PUR Running League: 5k Mayagüez,Mayagüez,Running,Male,5000,5K,230,230,0,,,,False,False,Eventix Sports,RaceResult
+RX-383650,2026-02-15,Master Cycling Tour Puerto Rico - Mayaguez,Mayagüez,Cycling,Hombres aficionados 30+,,Cycling,32,32,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-383650,2026-02-15,Master Cycling Tour Puerto Rico - Mayaguez,Mayagüez,Cycling,Hombres 50-59,,Cycling,37,37,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-383650,2026-02-15,Master Cycling Tour Puerto Rico - Mayaguez,Mayagüez,Cycling,Hombres 30-39,,Cycling,26,26,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-383650,2026-02-15,Master Cycling Tour Puerto Rico - Mayaguez,Mayagüez,Cycling,Hombres 40-49,,Cycling,38,38,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-383650,2026-02-15,Master Cycling Tour Puerto Rico - Mayaguez,Mayagüez,Cycling,Hombres 60+,,Cycling,18,18,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-383650,2026-02-15,Master Cycling Tour Puerto Rico - Mayaguez,Mayagüez,Cycling,FEMINAS (TODOS LOS GRUPOS),,Cycling,19,0,19,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-383650,2026-02-15,Master Cycling Tour Puerto Rico - Mayaguez,Mayagüez,Cycling,HOMBRES 17+,,Cycling,28,28,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-383650,2026-02-15,Master Cycling Tour Puerto Rico - Mayaguez,Mayagüez,Cycling,FEMINAS AFICIONADAS 30+,,Cycling,5,0,5,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-384022,2026-06-14,5k San Antonio,Caguas,Running,,5000,5K,185,102,83,,,,False,False,Tiempodellegada,RaceResult
 RX-384215,2026-09-27,Nova 5K,Añasco,Running,,5000,5K,196,90,106,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-384380,2026-02-20,Tropical MTB Challenge Short Track 2026,Salinas,Cycling,ELITE MALE,,Cycling,87,87,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-384380,2026-02-20,Tropical MTB Challenge Short Track 2026,Salinas,Cycling,ELITE FEMALE,,Cycling,32,0,32,,,,False,False,MiResultadoOnline,RaceResult
+RX-384380,2026-02-20,Tropical MTB Challenge Short Track 2026,Salinas,Cycling,JUNIOR MEN,,Cycling,48,48,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-384380,2026-02-20,Tropical MTB Challenge Short Track 2026,Salinas,Cycling,JUNIOR WOMEN,,Cycling,18,0,18,,,,False,False,MiResultadoOnline,RaceResult
+RX-384515,2026-02-21,TROPICAL NACIONALES,Salinas,Cycling,Nacional 19-34,,Cycling,17,17,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-384515,2026-02-21,TROPICAL NACIONALES,Salinas,Cycling,Master 35-39,,Cycling,20,20,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-384515,2026-02-21,TROPICAL NACIONALES,Salinas,Cycling,Master 40-44,,Cycling,18,18,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-384515,2026-02-21,TROPICAL NACIONALES,Salinas,Cycling,Master 45-49,,Cycling,13,13,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-384515,2026-02-21,TROPICAL NACIONALES,Salinas,Cycling,Master 50-54,,Cycling,20,20,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-384515,2026-02-21,TROPICAL NACIONALES,Salinas,Cycling,Master 55+,,Cycling,6,6,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-384515,2026-02-21,TROPICAL NACIONALES,Salinas,Cycling,Cadete 15-16,,Cycling,1,1,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-384515,2026-02-21,TROPICAL NACIONALES,Salinas,Cycling,12-14,,Cycling,8,8,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-384515,2026-02-21,TROPICAL NACIONALES,Salinas,Cycling,Feminas 19-34,,Cycling,6,0,6,,,,False,False,MiResultadoOnline,RaceResult
+RX-384515,2026-02-21,TROPICAL NACIONALES,Salinas,Cycling,Feminas Cadetes,,Cycling,2,0,2,,,,False,False,MiResultadoOnline,RaceResult
+RX-384515,2026-02-21,TROPICAL NACIONALES,Salinas,Cycling,Feminas 35plus,,Cycling,8,0,8,,,,False,False,MiResultadoOnline,RaceResult
+RX-384515,2026-02-21,TROPICAL NACIONALES,Salinas,Cycling,Aficionados 35+,,Cycling,8,8,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-384515,2026-02-21,TROPICAL NACIONALES,Salinas,Cycling,Aficiónados 17-34,,Cycling,11,11,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-384515,2026-02-21,TROPICAL NACIONALES,Salinas,Cycling,Elite Men,,Cycling,5,,,,,,False,False,MiResultadoOnline,RaceResult
+RX-384515,2026-02-21,TROPICAL NACIONALES,Salinas,Cycling,Elite Women,,Cycling,1,0,1,,,,False,False,MiResultadoOnline,RaceResult
+RX-384515,2026-02-21,TROPICAL NACIONALES,Salinas,Cycling,Junior Men,,Cycling,34,,,,,,False,False,MiResultadoOnline,RaceResult
+RX-384515,2026-02-21,TROPICAL NACIONALES,Salinas,Cycling,Feminas 12-14,,Cycling,4,0,4,,,,False,False,MiResultadoOnline,RaceResult
+RX-384515,2026-02-21,TROPICAL NACIONALES,Salinas,Cycling,Masculino 60+,,Cycling,3,3,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-384515,2026-02-21,TROPICAL NACIONALES,Salinas,Cycling,pueblo,,Cycling,1,1,0,,,,False,False,MiResultadoOnline,RaceResult
 RX-384823,2026-03-08,World Triathlon Development Cup 2026,Toa Baja,Triathlon,Elite Men,,Triathlon,28,28,0,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-384823,2026-03-08,World Triathlon Development Cup 2026,Toa Baja,Triathlon,Super Sprint,,Triathlon,8,8,0,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-384823,2026-03-08,World Triathlon Development Cup 2026,Toa Baja,Triathlon,Elite Women,,Triathlon,16,0,16,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-384823,2026-03-08,World Triathlon Development Cup 2026,Toa Baja,Triathlon,SUPER SPRINT F,,Triathlon,8,0,8,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-384876,2026-04-19,5km Clase Aurora 2026,Aguada,Running,,5000,5K,161,96,65,,,,False,False,MiResultadoOnline,RaceResult
 RX-384902,2026-05-31,5k Santa Cruz,Bayamón,Running,,5000,5K,446,253,193,,,,False,False,Tiempodellegada,RaceResult
+RX-385217,2026-02-25,Continental Series Tropical MTB Challenge 2026 Eilte & U23,Salinas,Cycling,ELITE MALE,,Cycling,40,40,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-385217,2026-02-25,Continental Series Tropical MTB Challenge 2026 Eilte & U23,Salinas,Cycling,ELITE FEMALE,,Cycling,15,0,15,,,,False,False,MiResultadoOnline,RaceResult
+RX-385217,2026-02-25,Continental Series Tropical MTB Challenge 2026 Eilte & U23,Salinas,Cycling,U23 MEN,,Cycling,55,55,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-385217,2026-02-25,Continental Series Tropical MTB Challenge 2026 Eilte & U23,Salinas,Cycling,U23 WOMEN,,Cycling,24,0,24,,,,False,False,MiResultadoOnline,RaceResult
 RX-385588,2026-05-02,"Teodoro 10K ¡Córrelo, báilalo y vívelo!",San Juan,Running,,10000,10K,6654,3442,3212,,,,False,False,Tiempodellegada,RaceResult
+RX-385762,2026-03-01,PR MTB Cup 2026 XCO (Elite and Juniors),Rincón,Cycling,ELITE MALE,,Cycling,74,74,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-385762,2026-03-01,PR MTB Cup 2026 XCO (Elite and Juniors),Rincón,Cycling,ELITE FEMALE,,Cycling,32,0,32,,,,False,False,MiResultadoOnline,RaceResult
+RX-385762,2026-03-01,PR MTB Cup 2026 XCO (Elite and Juniors),Rincón,Cycling,JUNIOR MALE,,Cycling,66,66,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-385762,2026-03-01,PR MTB Cup 2026 XCO (Elite and Juniors),Rincón,Cycling,JUNIOR FEMALE,,Cycling,25,0,25,,,,False,False,MiResultadoOnline,RaceResult
 RX-385695,2026-05-03,5km Clase graduanda 113,Mayagüez,Running,,5000,5K,389,174,215,,,,False,False,MiResultadoOnline,RaceResult
 RX-385742,2026-03-08,PUR Running League: 5k Guanica,Guánica,Running,Female,5000,5K,139,0,139,,,,False,False,Eventix Sports,RaceResult
 RX-385742,2026-03-08,PUR Running League: 5k Guanica,Guánica,Running,Male,5000,5K,198,198,0,,,,False,False,Eventix Sports,RaceResult
@@ -2339,6 +2530,15 @@ RX-386795,2026-08-02,5km Cierre de Verano Aibonito,Aibonito,Running,14-15M,15,Ki
 RX-386795,2026-08-02,5km Cierre de Verano Aibonito,Aibonito,Running,14-15F,5000,Kids/<1.5K,5,0,5,,,,False,False,MiResultadoOnline,RaceResult
 RX-386907,2026-03-08,Women Run Wynwood 2026,San Juan,Running,,5000,5K,940,0,940,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-386926,2026-03-08,St. John 5km Run,San Juan,Running,,5000,5K,330,163,167,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-386940,2026-03-08,Master Cycling Tour Puerto Rico - Guanica,Guánica,Cycling,Hombres aficionados 30+,,Cycling,36,36,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-386940,2026-03-08,Master Cycling Tour Puerto Rico - Guanica,Guánica,Cycling,Hombres 50-59,,Cycling,39,39,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-386940,2026-03-08,Master Cycling Tour Puerto Rico - Guanica,Guánica,Cycling,Hombres 30-39,,Cycling,22,22,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-386940,2026-03-08,Master Cycling Tour Puerto Rico - Guanica,Guánica,Cycling,Hombres 40-49,,Cycling,34,34,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-386940,2026-03-08,Master Cycling Tour Puerto Rico - Guanica,Guánica,Cycling,Hombres 60+,,Cycling,19,19,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-386940,2026-03-08,Master Cycling Tour Puerto Rico - Guanica,Guánica,Cycling,FEMINAS (TODOS LOS GRUPOS),,Cycling,18,0,18,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-386940,2026-03-08,Master Cycling Tour Puerto Rico - Guanica,Guánica,Cycling,HOMBRES 17+,,Cycling,20,20,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-386940,2026-03-08,Master Cycling Tour Puerto Rico - Guanica,Guánica,Cycling,FEMINAS AFICIONADAS 30+,,Cycling,4,0,4,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-387042,2026-05-23,"Ocean Challenge @Boquerón, 5th Edition",Cabo Rojo,Paddle,,,Paddle,4,3,1,,,,False,False,Tiempodellegada,RaceResult
 RX-387922,2026-10-17,Triatlon y Duatlon Combate2026,Cabo Rojo,Triathlon,Sprint Distance,,Triathlon,193,148,45,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-387922,2026-10-17,Triatlon y Duatlon Combate2026,Cabo Rojo,Triathlon,Sprint Duathlon,,Triathlon,32,22,10,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-387922,2026-10-17,Triatlon y Duatlon Combate2026,Cabo Rojo,Triathlon,Tri Kids 6-7,,Triathlon,5,2,3,,,,False,False,Timer not named (RaceResult),RaceResult
@@ -2350,13 +2550,62 @@ RX-387922,2026-10-17,Triatlon y Duatlon Combate2026,Cabo Rojo,Triathlon,Sprint D
 RX-387922,2026-10-17,Triatlon y Duatlon Combate2026,Cabo Rojo,Triathlon,Tri Kids 4-5,,Triathlon,5,3,2,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-388329,2026-06-14,5km BEYOND,Dorado,Running,,5000,5K,155,,,,,,False,False,MiResultadoOnline,RaceResult
 RX-388800,2026-07-12,3era edicion 5km La Boca,Barceloneta,Running,,5000,5K,184,,,,,,False,False,MiResultadoOnline,RaceResult
+RX-389177,2026-03-21,Belicoso Cycling Challenge,Trujillo Alto,Cycling,Charlie,,Cycling,13,7,6,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-389177,2026-03-21,Belicoso Cycling Challenge,Trujillo Alto,Cycling,Bravo,,Cycling,12,10,2,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-389177,2026-03-21,Belicoso Cycling Challenge,Trujillo Alto,Cycling,Alpha,,Cycling,7,7,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-389177,2026-03-21,Belicoso Cycling Challenge,Trujillo Alto,Cycling,Extreme,,Cycling,9,9,0,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-389311,2026-05-31,5k ABX GAMMA,San Germán,Running,,5000,5K,204,124,80,,,,False,False,MiResultadoOnline,RaceResult
+RX-389872,2026-03-27,La Epica 2026,Ponce,Cycling,Men - MASTER OPEN (40+) Gravel Bike,,Cycling,36,36,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-389872,2026-03-27,La Epica 2026,Ponce,Cycling,Men - MASTER OPEN (40+) Mountain Bike,,Cycling,14,14,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-389872,2026-03-27,La Epica 2026,Ponce,Cycling,Men - OPEN (18+) Gravel Bike,,Cycling,24,24,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-389872,2026-03-27,La Epica 2026,Ponce,Cycling,Men - OPEN (18+) Mountain Bike,,Cycling,17,17,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-389872,2026-03-27,La Epica 2026,Ponce,Cycling,Men (13+) Gravel Bike / Gravel E-Bike,,Cycling,1,1,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-389872,2026-03-27,La Epica 2026,Ponce,Cycling,Men (13+) MTB Bike / MTB E-Bike,,Cycling,4,4,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-389872,2026-03-27,La Epica 2026,Ponce,Cycling,Women - MASTER OPEN (40+) Gravel Bike,,Cycling,3,0,3,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-389872,2026-03-27,La Epica 2026,Ponce,Cycling,Women - MASTER OPEN (40+) Mountain Bike,,Cycling,2,0,2,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-389872,2026-03-27,La Epica 2026,Ponce,Cycling,Women - OPEN (18+) Gravel Bike,,Cycling,7,0,7,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-389872,2026-03-27,La Epica 2026,Ponce,Cycling,Women (13+) Gravel Bike / Gravel E-Bike,,Cycling,2,0,2,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-389872,2026-03-27,La Epica 2026,Ponce,Cycling,Women - OPEN (18+) MTB Bike,,Cycling,1,0,1,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-390374,2026-05-09,Corriendo con nuestra juventud,Guaynabo,Running,,5000,5K,226,119,107,,,,False,False,MiResultadoOnline,RaceResult
 RX-390424,2026-03-29,Beast OCR 2026 Day 2,Hormigueros,Obstacle/Fitness,Wave 1,,Obstacle/Fitness,113,69,44,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-390424,2026-03-29,Beast OCR 2026 Day 2,Hormigueros,Obstacle/Fitness,wave 2,,Obstacle/Fitness,103,57,46,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-390424,2026-03-29,Beast OCR 2026 Day 2,Hormigueros,Obstacle/Fitness,Wave 3,,Obstacle/Fitness,108,48,60,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-390424,2026-03-29,Beast OCR 2026 Day 2,Hormigueros,Obstacle/Fitness,Wave 4,,Obstacle/Fitness,77,46,31,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-390424,2026-03-29,Beast OCR 2026 Day 2,Hormigueros,Obstacle/Fitness,Wave 5,,Obstacle/Fitness,88,44,44,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-390423,2026-03-29,Guayacan MTB 2026,Ceiba,Cycling,Nacional 19-34,,Cycling,10,10,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-390423,2026-03-29,Guayacan MTB 2026,Ceiba,Cycling,Master 35-39,,Cycling,13,13,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-390423,2026-03-29,Guayacan MTB 2026,Ceiba,Cycling,Master 40-44,,Cycling,15,15,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-390423,2026-03-29,Guayacan MTB 2026,Ceiba,Cycling,Master 45-49,,Cycling,15,15,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-390423,2026-03-29,Guayacan MTB 2026,Ceiba,Cycling,Master 50-54,,Cycling,23,,,,,,False,False,MiResultadoOnline,RaceResult
+RX-390423,2026-03-29,Guayacan MTB 2026,Ceiba,Cycling,Master 55+,,Cycling,8,8,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-390423,2026-03-29,Guayacan MTB 2026,Ceiba,Cycling,Cadete 15-16,,Cycling,4,4,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-390423,2026-03-29,Guayacan MTB 2026,Ceiba,Cycling,12-14,,Cycling,2,2,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-390423,2026-03-29,Guayacan MTB 2026,Ceiba,Cycling,Feminas 19-34,,Cycling,7,0,7,,,,False,False,MiResultadoOnline,RaceResult
+RX-390423,2026-03-29,Guayacan MTB 2026,Ceiba,Cycling,Feminas Cadetes,,Cycling,4,0,4,,,,False,False,MiResultadoOnline,RaceResult
+RX-390423,2026-03-29,Guayacan MTB 2026,Ceiba,Cycling,Feminas 35plus,,Cycling,8,0,8,,,,False,False,MiResultadoOnline,RaceResult
+RX-390423,2026-03-29,Guayacan MTB 2026,Ceiba,Cycling,Aficionados 35+,,Cycling,10,10,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-390423,2026-03-29,Guayacan MTB 2026,Ceiba,Cycling,Aficiónados 17-34,,Cycling,12,12,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-390423,2026-03-29,Guayacan MTB 2026,Ceiba,Cycling,Elite Men,,Cycling,3,3,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-390423,2026-03-29,Guayacan MTB 2026,Ceiba,Cycling,Elite Women,,Cycling,2,0,2,,,,False,False,MiResultadoOnline,RaceResult
+RX-390423,2026-03-29,Guayacan MTB 2026,Ceiba,Cycling,Junior Men,,Cycling,6,6,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-390423,2026-03-29,Guayacan MTB 2026,Ceiba,Cycling,Feminas 12-14,,Cycling,2,0,2,,,,False,False,MiResultadoOnline,RaceResult
+RX-390423,2026-03-29,Guayacan MTB 2026,Ceiba,Cycling,Feminas Junior,,Cycling,3,0,3,,,,False,False,MiResultadoOnline,RaceResult
+RX-390423,2026-03-29,Guayacan MTB 2026,Ceiba,Cycling,Masculino 60+,,Cycling,5,5,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-390423,2026-03-29,Guayacan MTB 2026,Ceiba,Cycling,pueblo,,Cycling,8,7,1,,,,False,False,MiResultadoOnline,RaceResult
+RX-390425,2026-03-29,GranPrix Guayama,Guayama,Cycling,Feminas 30-39,,Cycling,2,0,2,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-390425,2026-03-29,GranPrix Guayama,Guayama,Cycling,,,Cycling,120,104,16,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-390425,2026-03-29,GranPrix Guayama,Guayama,Cycling,Feminas 40-49,,Cycling,3,0,3,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-390425,2026-03-29,GranPrix Guayama,Guayama,Cycling,Feminas 50-59,,Cycling,1,0,1,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-390425,2026-03-29,GranPrix Guayama,Guayama,Cycling,Feminas 60+,,Cycling,2,0,2,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-390425,2026-03-29,GranPrix Guayama,Guayama,Cycling,Feminas Novatas 17+,,Cycling,3,0,3,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-390425,2026-03-29,GranPrix Guayama,Guayama,Cycling,Hombres cadetes,,Cycling,2,2,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-390425,2026-03-29,GranPrix Guayama,Guayama,Cycling,Feminas OPen 17+,,Cycling,5,0,5,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-390425,2026-03-29,GranPrix Guayama,Guayama,Cycling,Hombres 30-39,,Cycling,14,14,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-390425,2026-03-29,GranPrix Guayama,Guayama,Cycling,Hombres 40-49,,Cycling,26,26,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-390425,2026-03-29,GranPrix Guayama,Guayama,Cycling,Hombres 50-59,,Cycling,24,24,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-390425,2026-03-29,GranPrix Guayama,Guayama,Cycling,Hombres 60+,,Cycling,8,8,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-390425,2026-03-29,GranPrix Guayama,Guayama,Cycling,Hombres Open,,Cycling,12,12,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-390425,2026-03-29,GranPrix Guayama,Guayama,Cycling,Hombres Novatos,,Cycling,17,17,0,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-390615,2026-05-03,5km Festival del Huerto Casero,Gurabo,Running,,5000,5K,384,190,194,,,,False,False,MiResultadoOnline,RaceResult
 RX-390911,2026-09-13,8km Internacional del Guayabo,Aguas Buenas,Running,,8000,6–9K,214,108,106,,,,False,False,MiResultadoOnline,RaceResult
 RX-391632,2026-04-26,5Km JEREXIUM,Lares,Running,,5000,5K,61,41,20,,,,False,False,MiResultadoOnline,RaceResult
@@ -2367,6 +2616,15 @@ RX-392383,2026-07-19,5km PR National Guard,Toa Baja,Running,,5000,5K,339,188,151
 RX-392604,2026-06-28,2nda edicion 5km La Ruta de los Dioses,Añasco,Running,,5000,5K,231,129,102,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-392830,2026-04-12,PUR Running League: 5k Lajas,Lajas,Running,Female,5000,5K,245,0,245,,,,False,False,Eventix Sports,RaceResult
 RX-392830,2026-04-12,PUR Running League: 5k Lajas,Lajas,Running,Male,5000,5K,266,266,0,,,,False,False,Eventix Sports,RaceResult
+RX-392943,2026-04-12,Master Cycling Tour Puerto Rico - Lajas,Lajas,Cycling,Hombres aficionados 30+,,Cycling,35,35,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-392943,2026-04-12,Master Cycling Tour Puerto Rico - Lajas,Lajas,Cycling,Hombres 50-59,,Cycling,39,39,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-392943,2026-04-12,Master Cycling Tour Puerto Rico - Lajas,Lajas,Cycling,Hombres 30-39,,Cycling,19,19,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-392943,2026-04-12,Master Cycling Tour Puerto Rico - Lajas,Lajas,Cycling,Hombres 40-49,,Cycling,31,31,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-392943,2026-04-12,Master Cycling Tour Puerto Rico - Lajas,Lajas,Cycling,Hombres 60+,,Cycling,16,16,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-392943,2026-04-12,Master Cycling Tour Puerto Rico - Lajas,Lajas,Cycling,FEMINAS (TODOS LOS GRUPOS),,Cycling,13,0,13,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-392943,2026-04-12,Master Cycling Tour Puerto Rico - Lajas,Lajas,Cycling,HOMBRES 17+,,Cycling,23,23,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-392943,2026-04-12,Master Cycling Tour Puerto Rico - Lajas,Lajas,Cycling,FEMINAS AFICIONADAS 30+,,Cycling,4,0,4,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-392943,2026-04-12,Master Cycling Tour Puerto Rico - Lajas,Lajas,Cycling,Feminas Open 17+,,Cycling,6,0,6,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-393228,2026-05-09,"5km Aurora ""We are ready""",Canóvanas,Running,,5000,5K,47,24,23,,,,False,False,MiResultadoOnline,RaceResult
 RX-393752,2026-07-18,Maraton del Carmen 5km,Cidra,Running,5km,5000,5K,470,200,270,,,,False,False,MiResultadoOnline,RaceResult
 RX-393752,2026-07-18,Maraton del Carmen 5km,Cidra,Running,4-5,5000,Kids/<1.5K,7,6,1,,,,False,False,MiResultadoOnline,RaceResult
@@ -2395,7 +2653,34 @@ RX-395844,2026-04-26,5km Kairo,Bayamón,Running,,5000,5K,81,36,45,,,,False,False
 RX-395845,2026-04-26,TECHOS PA MI GENTE 2026,San Juan,Running,,5000,5K,260,115,145,,,,False,False,MiResultadoOnline,RaceResult
 RX-396124,2026-08-09,SUNRISE COFFEE RUN 5KM SAN GERMAN,San Germán,Running,,5000,5K,541,210,331,,,,False,False,MiResultadoOnline,RaceResult
 RX-396398,2026-08-01,5km Corre con Proposito 2nda Ed.,Añasco,Running,,5000,5K,233,129,104,,,,False,False,MiResultadoOnline,RaceResult
+RX-396808,2026-08-16,QOY & KOY,Naguabo,Cycling,Ruta,,Cycling,117,101,16,,,,False,False,Eventix Sports,RaceResult
+RX-396808,2026-08-16,QOY & KOY,Naguabo,Cycling,MTB,,Cycling,116,91,25,,,,False,False,Eventix Sports,RaceResult
+RX-396808,2026-08-16,QOY & KOY,Naguabo,Cycling,EBike,,Cycling,34,24,10,,,,False,False,Eventix Sports,RaceResult
+RX-396808,2026-08-16,QOY & KOY,Naguabo,Cycling,Adaptive,,Cycling,8,6,2,,,,False,False,Eventix Sports,RaceResult
 RX-397094,2026-05-02,5km Paradisiaco 2026,Lajas,Running,,5000,5K,855,,,,,,False,False,MiResultadoOnline,RaceResult
+RX-397202,2026-05-03,MOUNTAIN BIKE DUO 2026,Cabo Rojo,Cycling,F 59,,Cycling,3,0,3,,,,False,False,MiResultadoOnline,RaceResult
+RX-397202,2026-05-03,MOUNTAIN BIKE DUO 2026,Cabo Rojo,Cycling,F 100-119,,Cycling,3,0,3,,,,False,False,MiResultadoOnline,RaceResult
+RX-397202,2026-05-03,MOUNTAIN BIKE DUO 2026,Cabo Rojo,Cycling,F 60-79,,Cycling,5,0,5,,,,False,False,MiResultadoOnline,RaceResult
+RX-397202,2026-05-03,MOUNTAIN BIKE DUO 2026,Cabo Rojo,Cycling,F 80-99,,Cycling,4,0,4,,,,False,False,MiResultadoOnline,RaceResult
+RX-397202,2026-05-03,MOUNTAIN BIKE DUO 2026,Cabo Rojo,Cycling,Mixto 60 -79,,Cycling,10,,,,,,False,False,MiResultadoOnline,RaceResult
+RX-397202,2026-05-03,MOUNTAIN BIKE DUO 2026,Cabo Rojo,Cycling,Mixto 80-99,,Cycling,14,,,,,,False,False,MiResultadoOnline,RaceResult
+RX-397202,2026-05-03,MOUNTAIN BIKE DUO 2026,Cabo Rojo,Cycling,Mixto 100+,,Cycling,13,,,,,,False,False,MiResultadoOnline,RaceResult
+RX-397202,2026-05-03,MOUNTAIN BIKE DUO 2026,Cabo Rojo,Cycling,P H 16-29,,Cycling,4,,,,,,False,False,MiResultadoOnline,RaceResult
+RX-397202,2026-05-03,MOUNTAIN BIKE DUO 2026,Cabo Rojo,Cycling,P H 30+,,Cycling,2,,,,,,False,False,MiResultadoOnline,RaceResult
+RX-397202,2026-05-03,MOUNTAIN BIKE DUO 2026,Cabo Rojo,Cycling,P H-15,,Cycling,5,,,,,,False,False,MiResultadoOnline,RaceResult
+RX-397202,2026-05-03,MOUNTAIN BIKE DUO 2026,Cabo Rojo,Cycling,Hermanos,,Cycling,9,,,,,,False,False,MiResultadoOnline,RaceResult
+RX-397202,2026-05-03,MOUNTAIN BIKE DUO 2026,Cabo Rojo,Cycling,H -59,,Cycling,13,,,,,,False,False,MiResultadoOnline,RaceResult
+RX-397202,2026-05-03,MOUNTAIN BIKE DUO 2026,Cabo Rojo,Cycling,H 60-79,,Cycling,41,,,,,,False,False,MiResultadoOnline,RaceResult
+RX-397202,2026-05-03,MOUNTAIN BIKE DUO 2026,Cabo Rojo,Cycling,H 80-99,,Cycling,62,,,,,,False,False,MiResultadoOnline,RaceResult
+RX-397202,2026-05-03,MOUNTAIN BIKE DUO 2026,Cabo Rojo,Cycling,H 100-119,,Cycling,52,,,,,,False,False,MiResultadoOnline,RaceResult
+RX-397202,2026-05-03,MOUNTAIN BIKE DUO 2026,Cabo Rojo,Cycling,H 120-139,,Cycling,5,,,,,,False,False,MiResultadoOnline,RaceResult
+RX-397202,2026-05-03,MOUNTAIN BIKE DUO 2026,Cabo Rojo,Cycling,H 140+,,Cycling,1,,,,,,False,False,MiResultadoOnline,RaceResult
+RX-397202,2026-05-03,MOUNTAIN BIKE DUO 2026,Cabo Rojo,Cycling,E-Bike,,Cycling,36,,,,,,False,False,MiResultadoOnline,RaceResult
+RX-397202,2026-05-03,MOUNTAIN BIKE DUO 2026,Cabo Rojo,Cycling,Ebike Mixto,,Cycling,16,,,,,,False,False,MiResultadoOnline,RaceResult
+RX-397202,2026-05-03,MOUNTAIN BIKE DUO 2026,Cabo Rojo,Cycling,Paralimpico,,Cycling,1,,,,,,False,False,MiResultadoOnline,RaceResult
+RX-397202,2026-05-03,MOUNTAIN BIKE DUO 2026,Cabo Rojo,Cycling,Mixto -59,,Cycling,4,,,,,,False,False,MiResultadoOnline,RaceResult
+RX-397202,2026-05-03,MOUNTAIN BIKE DUO 2026,Cabo Rojo,Cycling,P HIja,,Cycling,1,,,,,,False,False,MiResultadoOnline,RaceResult
+RX-397202,2026-05-03,MOUNTAIN BIKE DUO 2026,Cabo Rojo,Cycling,HERMANOS MIXTO,,Cycling,1,,,,,,False,False,MiResultadoOnline,RaceResult
 RX-398079,2026-06-28,6km RespirARTE,San Germán,Running,6km,6000,6–9K,162,70,92,,,,False,False,MiResultadoOnline,RaceResult
 RX-398079,2026-06-28,6km RespirARTE,San Germán,Running,Artista solidario,6000,6–9K,2,0,2,,,,False,False,MiResultadoOnline,RaceResult
 RX-398081,2026-05-31,Acuatlon Festival Mar y Arenas,Guayama,Triathlon,8-9 M,13,Triathlon,1,1,0,,,,False,False,Official Results PR,RaceResult
@@ -2409,6 +2694,18 @@ RX-398311,2026-09-20,Danz Dynamite 5k,Cidra,Running,,5000,5K,96,48,48,,,,False,F
 RX-398524,2026-05-31,5k San Fernando de la Carolina,Carolina,Running,,5000,5K,500,238,262,,,,False,False,Tiempodellegada,RaceResult
 RX-398553,2026-06-27,10km San Juan Bautista,Maricao,Running,,10000,10K,199,,,,,,False,False,MiResultadoOnline,RaceResult
 RX-398655,2026-07-12,Dance and Run 5km,Guayama,Running,,5000,5K,427,167,260,,,,False,False,MiResultadoOnline,RaceResult
+RX-399049,2026-06-14,San Antonio de Padua 2026,Guayama,Cycling,30-39,16,Cycling,28,28,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-399049,2026-06-14,San Antonio de Padua 2026,Guayama,Cycling,40-49,16,Cycling,34,34,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-399049,2026-06-14,San Antonio de Padua 2026,Guayama,Cycling,50-59,16,Cycling,39,39,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-399049,2026-06-14,San Antonio de Padua 2026,Guayama,Cycling,60-65,16,Cycling,7,7,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-399049,2026-06-14,San Antonio de Padua 2026,Guayama,Cycling,OPEN,16,Cycling,36,36,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-399049,2026-06-14,San Antonio de Padua 2026,Guayama,Cycling,Mujeres Master (all ages),16,Cycling,8,0,8,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-399049,2026-06-14,San Antonio de Padua 2026,Guayama,Cycling,FEMINAS OPEN,16,Cycling,11,0,11,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-399049,2026-06-14,San Antonio de Padua 2026,Guayama,Cycling,13-16M,16,Cycling,3,3,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-399049,2026-06-14,San Antonio de Padua 2026,Guayama,Cycling,Pueblo,16,Cycling,23,19,4,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-399049,2026-06-14,San Antonio de Padua 2026,Guayama,Cycling,13-16F,16,Cycling,1,0,1,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-399049,2026-06-14,San Antonio de Padua 2026,Guayama,Cycling,66+,16,Cycling,7,7,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-399049,2026-06-14,San Antonio de Padua 2026,Guayama,Cycling,Novato,16,Cycling,27,27,0,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-399051,2026-08-22,5km The Rock Pasos de Fe,San Germán,Running,,5000,5K,244,123,121,,,,False,False,MiResultadoOnline,RaceResult
 RX-399334,2026-09-12,Humacao 5km Fest,Humacao,Running,,5000,5K,255,100,155,,,,False,False,MiResultadoOnline,RaceResult
 RX-399335,2026-08-09,5km Monticello,Cidra,Running,,5000,5K,142,70,72,,,,False,False,MiResultadoOnline,RaceResult
@@ -2417,6 +2714,25 @@ RX-399820,2026-06-13,TRIATLON FESTIVAL ACUATICO RICKY AMON 2026,Toa Baja,Triathl
 RX-399820,2026-06-13,TRIATLON FESTIVAL ACUATICO RICKY AMON 2026,Toa Baja,Triathlon,12-13,,Triathlon,4,3,1,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-399820,2026-06-13,TRIATLON FESTIVAL ACUATICO RICKY AMON 2026,Toa Baja,Triathlon,14-15,,Triathlon,3,1,2,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-399820,2026-06-13,TRIATLON FESTIVAL ACUATICO RICKY AMON 2026,Toa Baja,Triathlon,16 & UP,,Triathlon,31,22,9,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-401858,2026-05-24,Cerro gordo MTB 2026,Vega Alta,Cycling,Nacional 19-34,,Cycling,13,13,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-401858,2026-05-24,Cerro gordo MTB 2026,Vega Alta,Cycling,Master 35-39,,Cycling,13,13,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-401858,2026-05-24,Cerro gordo MTB 2026,Vega Alta,Cycling,Master 40-44,,Cycling,19,19,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-401858,2026-05-24,Cerro gordo MTB 2026,Vega Alta,Cycling,Master 45-49,,Cycling,12,12,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-401858,2026-05-24,Cerro gordo MTB 2026,Vega Alta,Cycling,Master 50-54,,Cycling,21,21,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-401858,2026-05-24,Cerro gordo MTB 2026,Vega Alta,Cycling,Master 55+,,Cycling,7,7,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-401858,2026-05-24,Cerro gordo MTB 2026,Vega Alta,Cycling,Cadete 15-16,,Cycling,6,6,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-401858,2026-05-24,Cerro gordo MTB 2026,Vega Alta,Cycling,12-14,,Cycling,4,4,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-401858,2026-05-24,Cerro gordo MTB 2026,Vega Alta,Cycling,Feminas 19-34,,Cycling,6,0,6,,,,False,False,MiResultadoOnline,RaceResult
+RX-401858,2026-05-24,Cerro gordo MTB 2026,Vega Alta,Cycling,Feminas Cadetes,,Cycling,6,0,6,,,,False,False,MiResultadoOnline,RaceResult
+RX-401858,2026-05-24,Cerro gordo MTB 2026,Vega Alta,Cycling,Feminas 35plus,,Cycling,7,0,7,,,,False,False,MiResultadoOnline,RaceResult
+RX-401858,2026-05-24,Cerro gordo MTB 2026,Vega Alta,Cycling,Aficionados 35+,,Cycling,10,10,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-401858,2026-05-24,Cerro gordo MTB 2026,Vega Alta,Cycling,Aficiónados 17-34,,Cycling,11,11,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-401858,2026-05-24,Cerro gordo MTB 2026,Vega Alta,Cycling,Elite Men,,Cycling,2,2,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-401858,2026-05-24,Cerro gordo MTB 2026,Vega Alta,Cycling,Junior Men,,Cycling,6,6,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-401858,2026-05-24,Cerro gordo MTB 2026,Vega Alta,Cycling,Feminas 12-14,,Cycling,2,0,2,,,,False,False,MiResultadoOnline,RaceResult
+RX-401858,2026-05-24,Cerro gordo MTB 2026,Vega Alta,Cycling,Feminas Junior,,Cycling,2,0,2,,,,False,False,MiResultadoOnline,RaceResult
+RX-401858,2026-05-24,Cerro gordo MTB 2026,Vega Alta,Cycling,Masculino 60+,,Cycling,2,2,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-401858,2026-05-24,Cerro gordo MTB 2026,Vega Alta,Cycling,pueblo,,Cycling,1,0,1,,,,False,False,MiResultadoOnline,RaceResult
 RX-402277,2026-07-18,5k Luis Muñoz Rivera,Barranquitas,Running,,5000,5K,420,234,186,,,,False,False,Tiempodellegada,RaceResult
 RX-402850,2026-05-31,Mar y Arena MTB,Guayama,Running,Endurance Ride,,Unknown,268,235,33,,,,False,False,MiResultadoOnline,RaceResult
 RX-402850,2026-05-31,Mar y Arena MTB,Guayama,Running,Ebike,,Unknown,5,4,1,,,,False,False,MiResultadoOnline,RaceResult
@@ -2425,6 +2741,34 @@ RX-403241,2026-08-08,5km Alfarero,Cabo Rojo,Running,,5000,5K,265,118,147,,,,Fals
 RX-403680,2026-08-16,5km Quisqueyano,San Juan,Running,5km,5000,5K,696,306,390,,,,False,False,MiResultadoOnline,RaceResult
 RX-403680,2026-08-16,5km Quisqueyano,San Juan,Running,Silla de ruedas,5000,5K,1,0,1,,,,False,False,MiResultadoOnline,RaceResult
 RX-403802,2026-06-20,America★PR · 5k Run,San Juan,Running,,5000,5K,669,296,373,,,,False,False,Tiempodellegada,RaceResult
+RX-404724,2026-06-07,Tropical MTB Challenge 2.0,Cidra,Cycling,Nacional 19-34,,Cycling,11,11,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-404724,2026-06-07,Tropical MTB Challenge 2.0,Cidra,Cycling,Master 35-39,,Cycling,13,13,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-404724,2026-06-07,Tropical MTB Challenge 2.0,Cidra,Cycling,Master 40-44,,Cycling,9,9,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-404724,2026-06-07,Tropical MTB Challenge 2.0,Cidra,Cycling,Master 45-49,,Cycling,12,12,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-404724,2026-06-07,Tropical MTB Challenge 2.0,Cidra,Cycling,Master 50-54,,Cycling,13,13,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-404724,2026-06-07,Tropical MTB Challenge 2.0,Cidra,Cycling,Master 55+,,Cycling,7,7,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-404724,2026-06-07,Tropical MTB Challenge 2.0,Cidra,Cycling,Cadete 15-16,,Cycling,6,6,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-404724,2026-06-07,Tropical MTB Challenge 2.0,Cidra,Cycling,12-14,,Cycling,2,2,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-404724,2026-06-07,Tropical MTB Challenge 2.0,Cidra,Cycling,Feminas 19-34,,Cycling,6,0,6,,,,False,False,MiResultadoOnline,RaceResult
+RX-404724,2026-06-07,Tropical MTB Challenge 2.0,Cidra,Cycling,Feminas Cadetes,,Cycling,3,0,3,,,,False,False,MiResultadoOnline,RaceResult
+RX-404724,2026-06-07,Tropical MTB Challenge 2.0,Cidra,Cycling,Feminas 35plus,,Cycling,4,0,4,,,,False,False,MiResultadoOnline,RaceResult
+RX-404724,2026-06-07,Tropical MTB Challenge 2.0,Cidra,Cycling,Aficionados 35+,,Cycling,6,6,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-404724,2026-06-07,Tropical MTB Challenge 2.0,Cidra,Cycling,Aficiónados 17-34,,Cycling,10,10,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-404724,2026-06-07,Tropical MTB Challenge 2.0,Cidra,Cycling,Elite Men,,Cycling,11,11,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-404724,2026-06-07,Tropical MTB Challenge 2.0,Cidra,Cycling,Elite Women,,Cycling,1,0,1,,,,False,False,MiResultadoOnline,RaceResult
+RX-404724,2026-06-07,Tropical MTB Challenge 2.0,Cidra,Cycling,Junior Men,,Cycling,8,8,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-404724,2026-06-07,Tropical MTB Challenge 2.0,Cidra,Cycling,Feminas 12-14,,Cycling,2,0,2,,,,False,False,MiResultadoOnline,RaceResult
+RX-404724,2026-06-07,Tropical MTB Challenge 2.0,Cidra,Cycling,Feminas Junior,,Cycling,4,0,4,,,,False,False,MiResultadoOnline,RaceResult
+RX-404724,2026-06-07,Tropical MTB Challenge 2.0,Cidra,Cycling,Masculino 60+,,Cycling,2,2,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-404727,2026-06-07,Master Cycling Tour Puerto Rico - Peñuelas,Lajas,Cycling,Hombres aficionados 30+,,Cycling,24,24,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-404727,2026-06-07,Master Cycling Tour Puerto Rico - Peñuelas,Lajas,Cycling,Hombres 50-59,,Cycling,31,31,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-404727,2026-06-07,Master Cycling Tour Puerto Rico - Peñuelas,Lajas,Cycling,Hombres 30-39,,Cycling,13,13,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-404727,2026-06-07,Master Cycling Tour Puerto Rico - Peñuelas,Lajas,Cycling,Hombres 40-49,,Cycling,23,23,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-404727,2026-06-07,Master Cycling Tour Puerto Rico - Peñuelas,Lajas,Cycling,Hombres 60+,,Cycling,14,14,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-404727,2026-06-07,Master Cycling Tour Puerto Rico - Peñuelas,Lajas,Cycling,FEMINAS (TODOS LOS GRUPOS),,Cycling,13,0,13,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-404727,2026-06-07,Master Cycling Tour Puerto Rico - Peñuelas,Lajas,Cycling,HOMBRES 17+,,Cycling,8,8,0,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-404727,2026-06-07,Master Cycling Tour Puerto Rico - Peñuelas,Lajas,Cycling,FEMINAS AFICIONADAS 30+,,Cycling,5,0,5,,,,False,False,Timer not named (RaceResult),RaceResult
+RX-404727,2026-06-07,Master Cycling Tour Puerto Rico - Peñuelas,Lajas,Cycling,Feminas Open 17+,,Cycling,4,0,4,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-405586,2026-10-11,5k Cabo Rojo Coop,Cabo Rojo,Running,,5000,5K,1091,560,531,,,,False,False,Tiempodellegada,RaceResult
 RX-407054,2026-09-27,Moca Volley 5km Run,Moca,Running,,5000,5K,143,65,78,,,,False,False,MiResultadoOnline,RaceResult
 RX-407577,2026-06-20,5km El Faro,Utuado,Running,,5000,5K,183,119,64,,,,False,False,MiResultadoOnline,RaceResult
@@ -2452,10 +2796,30 @@ RX-410648,2026-11-21,23ra edició 5k Maratón Sabanero,Cidra,Running,Infantil 10
 RX-410648,2026-11-21,23ra edició 5k Maratón Sabanero,Cidra,Running,Infantil 12-13F,5000,Kids/<1.5K,3,0,3,,,,False,False,MiResultadoOnline,RaceResult
 RX-410648,2026-11-21,23ra edició 5k Maratón Sabanero,Cidra,Running,Infantil 14-15F,5000,Kids/<1.5K,1,0,1,,,,False,False,MiResultadoOnline,RaceResult
 RX-410725,2026-11-08,5k Yaucoop,Yauco,Running,,5000,5K,548,319,229,,,,False,False,Tiempodellegada,RaceResult
+RX-411047,2026-07-12,24 Clasico MTB Florida,Cidra,Cycling,Nacional 19-34,,Cycling,12,12,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-411047,2026-07-12,24 Clasico MTB Florida,Cidra,Cycling,Master 35-39,,Cycling,9,9,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-411047,2026-07-12,24 Clasico MTB Florida,Cidra,Cycling,Master 40-44,,Cycling,13,13,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-411047,2026-07-12,24 Clasico MTB Florida,Cidra,Cycling,Master 45-49,,Cycling,10,10,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-411047,2026-07-12,24 Clasico MTB Florida,Cidra,Cycling,Master 50-54,,Cycling,12,12,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-411047,2026-07-12,24 Clasico MTB Florida,Cidra,Cycling,Master 55+,,Cycling,8,8,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-411047,2026-07-12,24 Clasico MTB Florida,Cidra,Cycling,Cadete 15-16,,Cycling,2,2,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-411047,2026-07-12,24 Clasico MTB Florida,Cidra,Cycling,12-14 Maculino,,Cycling,2,2,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-411047,2026-07-12,24 Clasico MTB Florida,Cidra,Cycling,Feminas 19-34,,Cycling,5,0,5,,,,False,False,MiResultadoOnline,RaceResult
+RX-411047,2026-07-12,24 Clasico MTB Florida,Cidra,Cycling,Feminas Cadetes,,Cycling,1,0,1,,,,False,False,MiResultadoOnline,RaceResult
+RX-411047,2026-07-12,24 Clasico MTB Florida,Cidra,Cycling,Feminas 35plus,,Cycling,4,0,4,,,,False,False,MiResultadoOnline,RaceResult
+RX-411047,2026-07-12,24 Clasico MTB Florida,Cidra,Cycling,Aficionados 35+,,Cycling,9,9,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-411047,2026-07-12,24 Clasico MTB Florida,Cidra,Cycling,Aficiónados 17-34,,Cycling,6,6,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-411047,2026-07-12,24 Clasico MTB Florida,Cidra,Cycling,Elite Men,,Cycling,2,2,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-411047,2026-07-12,24 Clasico MTB Florida,Cidra,Cycling,Junior Men,,Cycling,4,4,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-411047,2026-07-12,24 Clasico MTB Florida,Cidra,Cycling,Feminas 12-14,,Cycling,1,0,1,,,,False,False,MiResultadoOnline,RaceResult
+RX-411047,2026-07-12,24 Clasico MTB Florida,Cidra,Cycling,Feminas Junior,,Cycling,2,0,2,,,,False,False,MiResultadoOnline,RaceResult
+RX-411047,2026-07-12,24 Clasico MTB Florida,Cidra,Cycling,Masculino 60+,,Cycling,4,4,0,,,,False,False,MiResultadoOnline,RaceResult
 RX-411086,2026-07-18,Pepino Challenge 5k Campo Traviesa,San Sebastián,Running,Female,5000,5K,69,0,69,,,,True,False,Eventix Sports,RaceResult
 RX-411086,2026-07-18,Pepino Challenge 5k Campo Traviesa,San Sebastián,Running,Male,5000,5K,95,95,0,,,,True,False,Eventix Sports,RaceResult
+RX-411087,2026-09-26,Marlin Summer Games 2026 – Circuito XCO Mountain Bike,Ceiba,Cycling,,,Cycling,21,17,4,,,,False,False,Eventix Sports,RaceResult
 RX-411337,2026-11-01,5km Ruta Saludable,Patillas,Running,,5000,5K,195,97,98,,,,False,False,MiResultadoOnline,RaceResult
 RX-411948,2026-07-17,Puerto Rico Icon Challenge10km,,Running,,10000,10K,634,173,461,,,,False,False,MiResultadoOnline,RaceResult
+RX-412146,2026-07-19,Campeonato Nacional XCO PR,San Sebastián,Cycling,,,Cycling,450,,,,,,False,False,MiResultadoOnline,RaceResult
 RX-412360,2026-08-15,D'Lab HYROX Training Club 4th edition,,Triathlon,,,Triathlon,41,41,0,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-412525,2026-11-08,5km Paralimpico,Canóvanas,Running,5km,5000,5K,185,89,96,,,,False,False,MiResultadoOnline,RaceResult
 RX-412525,2026-11-08,5km Paralimpico,Canóvanas,Running,Patines,5000,5K,10,4,6,,,,False,False,MiResultadoOnline,RaceResult
@@ -2464,6 +2828,11 @@ RX-412525,2026-11-08,5km Paralimpico,Canóvanas,Running,Ciclistas,5000,5K,5,4,1,
 RX-412525,2026-11-08,5km Paralimpico,Canóvanas,Running,Cat adaptada,5000,5K,11,6,5,,,,False,False,MiResultadoOnline,RaceResult
 RX-412805,2026-07-23,Puerto Rico Icon Challenge(3 eventos),,Running,,5000,5K,652,179,473,,,,False,False,MiResultadoOnline,RaceResult
 RX-412902,2026-11-01,5km Trail Run Hacienda La Esperanza,Manatí,Running,,5000,5K,143,78,65,,,,True,False,MiResultadoOnline,RaceResult
+RX-413442,2026-08-02,ISLENO MTB 2026,Salinas,Cycling,RUTA LARGA,,Cycling,404,,,,,,False,False,Official Results PR,RaceResult
+RX-413442,2026-08-02,ISLENO MTB 2026,Salinas,Cycling,RUTA CORTA,,Cycling,211,172,39,,,,False,False,Official Results PR,RaceResult
+RX-413442,2026-08-02,ISLENO MTB 2026,Salinas,Cycling,EBIKE,,Cycling,76,64,12,,,,False,False,Official Results PR,RaceResult
+RX-413442,2026-08-02,ISLENO MTB 2026,Salinas,Cycling,Gravel,,Cycling,11,11,0,,,,False,False,Official Results PR,RaceResult
+RX-413442,2026-08-02,ISLENO MTB 2026,Salinas,Cycling,Paralimpico,,Cycling,1,1,0,,,,False,False,Official Results PR,RaceResult
 RX-413961,2026-10-04,Hacienda Madrigal Trail Running,Cidra,Running,,,Unknown,94,,,,,,True,False,Eventix Sports,RaceResult
 RX-414511,2026-08-15,Sunset 5K Melody Fest,Bayamón,Running,,5000,5K,355,150,205,,,,False,False,Tiempodellegada,RaceResult
 RX-414887,2026-09-12,Lobos 5km Virtual race,,Running,,5000,5K,23,9,14,,,,False,True,MiResultadoOnline,RaceResult
@@ -2522,12 +2891,20 @@ RX-426123,2026-11-15,2nda edicion 5km Langosta,Cabo Rojo,Running,,5000,5K,258,13
 RX-427207,2026-10-01,2nda PR Icon Challenge,,Running,Icon Challenge (3 eventos),5000,5K,117,40,77,,,,False,False,MiResultadoOnline,RaceResult
 RX-427207,2026-10-01,2nda PR Icon Challenge,,Running,1 solo evento,5000,5K,2,1,1,,,,False,False,MiResultadoOnline,RaceResult
 RX-427207,2026-10-01,2nda PR Icon Challenge,,Running,2 eventos,5000,5K,1,0,1,,,,False,False,MiResultadoOnline,RaceResult
+RX-427840,2026-10-04,Ciclismo Utuado,Utuado,Cycling,Aficiónados 17+,,Cycling,27,27,0,,,,False,False,Official Results PR,RaceResult
+RX-427840,2026-10-04,Ciclismo Utuado,Utuado,Cycling,Open 17+,,Cycling,21,21,0,,,,False,False,Official Results PR,RaceResult
+RX-427840,2026-10-04,Ciclismo Utuado,Utuado,Cycling,Master 50+,,Cycling,21,21,0,,,,False,False,Official Results PR,RaceResult
+RX-427840,2026-10-04,Ciclismo Utuado,Utuado,Cycling,Open F 17+,,Cycling,4,0,4,,,,False,False,Official Results PR,RaceResult
+RX-427840,2026-10-04,Ciclismo Utuado,Utuado,Cycling,Aficionada F 17+,,Cycling,2,0,2,,,,False,False,Official Results PR,RaceResult
 RX-428808,2026-10-10,Ciclo Vida Tour 5k,Naguabo,Running,Female,5000,5K,55,0,55,,,,False,False,Eventix Sports,RaceResult
 RX-428808,2026-10-10,Ciclo Vida Tour 5k,Naguabo,Running,Male,5000,5K,41,41,0,,,,False,False,Eventix Sports,RaceResult
 RX-429329,2026-10-24,5K PRO FONDO STARLINGS – CLASS OF 2027,Guayama,Running,Female,5000,5K,139,0,139,,,,False,False,Eventix Sports,RaceResult
 RX-429329,2026-10-24,5K PRO FONDO STARLINGS – CLASS OF 2027,Guayama,Running,Male,5000,5K,128,128,0,,,,False,False,Eventix Sports,RaceResult
 RX-429351,2026-11-10,Regiticket x GGO Runner,,Running,,,Unknown,22,16,6,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-429655,2026-10-12,5km Baxter,,Running,,5000,5K,42,24,18,,,,False,False,MiResultadoOnline,RaceResult
+RX-430358,2026-10-18,The Beast MTB Marathon,Manatí,Cycling,MTB,42195,Cycling,180,168,12,,,,False,False,MiResultadoOnline,RaceResult
+RX-430358,2026-10-18,The Beast MTB Marathon,Manatí,Cycling,Ebike,42195,Cycling,45,41,4,,,,False,False,MiResultadoOnline,RaceResult
+RX-430358,2026-10-18,The Beast MTB Marathon,Manatí,Cycling,Gravel/Cyclo Cross,42195,Cycling,5,5,0,,,,False,False,MiResultadoOnline,RaceResult
 RX-430391,2026-11-07,Iron Bear 2026,Dorado,Running,,5000,5K,299,,,,,,False,False,Tiempodellegada,RaceResult
 RX-430591,2026-10-17,5k Robinson School,San Juan,Running,,5000,5K,153,79,74,,,,False,False,Tiempodellegada,RaceResult
 RX-430642,2026-10-16,Campotraviesa LAMEPI,San Juan,Running,,1609,<5K,15,0,15,,,,False,False,Tiempodellegada,RaceResult
@@ -2536,6 +2913,7 @@ RX-430730,2026-10-17,PRHSAA Cross Country 2026 Stage 2,San Juan,Running,Boys You
 RX-430730,2026-10-17,PRHSAA Cross Country 2026 Stage 2,San Juan,Running,BOYS JV,5000,5K,59,59,0,,,,False,False,MiResultadoOnline,RaceResult
 RX-430730,2026-10-17,PRHSAA Cross Country 2026 Stage 2,San Juan,Running,GIRLS VARSITY,5000,5K,80,0,80,,,,False,False,MiResultadoOnline,RaceResult
 RX-430730,2026-10-17,PRHSAA Cross Country 2026 Stage 2,San Juan,Running,BOYS VARSITY,5000,5K,51,51,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-431652,2026-10-23,Critérium de Rosa,Ponce,Cycling,,,Cycling,2,,,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-431666,2026-10-24,Duatlón de Rosa - Segunda Edición,Ponce,Duathlon,,,Duathlon,32,29,3,,,,False,False,Tiempodellegada,RaceResult
 RX-431831,2026-10-24,5km Corre por la Memoria,Bayamón,Running,,5000,5K,260,81,179,,,,False,False,MiResultadoOnline,RaceResult
 RX-431896,2026-10-24,Hombre Reales Visten de Rosa - Trail vs Road 5K,Ponce,Running,,5000,5K,194,101,92,,,,True,False,Tiempodellegada,RaceResult
@@ -2589,6 +2967,20 @@ RX-435473,2026-11-13,Carrera del Pavo Josefita 2026,San Juan,Running,6to Sarah N
 RX-435557,2026-11-13,Ldc Camina y Corre contra la diabetes 2026,Carolina,Running,5km Corredroes,5000,5K,59,43,16,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-435557,2026-11-13,Ldc Camina y Corre contra la diabetes 2026,Carolina,Running,3km Caminantes,3000,<5K,30,13,17,,,,False,False,Timer not named (RaceResult),RaceResult
 RX-435695,2026-11-15,5k Colon Run,Vega Alta,Running,,5000,5K,343,160,183,,,,False,False,Tiempodellegada,RaceResult
+RX-435887,2026-11-15,Gran Fondo Cycling Challenge,,Cycling,Road,,Cycling,88,,,,,,False,False,MiResultadoOnline,RaceResult
+RX-435887,2026-11-15,Gran Fondo Cycling Challenge,,Cycling,Ebike,,Cycling,1,1,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-436515,2026-11-22,Clasico ciclismo San Bernardino Mass 2026,Ponce,Cycling,30-39M,39,Cycling,24,24,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-436515,2026-11-22,Clasico ciclismo San Bernardino Mass 2026,Ponce,Cycling,40-49M,49,Cycling,29,29,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-436515,2026-11-22,Clasico ciclismo San Bernardino Mass 2026,Ponce,Cycling,50-59M,59,Cycling,34,34,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-436515,2026-11-22,Clasico ciclismo San Bernardino Mass 2026,Ponce,Cycling,60-69M,69,Cycling,9,9,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-436515,2026-11-22,Clasico ciclismo San Bernardino Mass 2026,Ponce,Cycling,15-16M,16,Cycling,4,4,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-436515,2026-11-22,Clasico ciclismo San Bernardino Mass 2026,Ponce,Cycling,15-16F,59,Cycling,1,0,1,,,,False,False,MiResultadoOnline,RaceResult
+RX-436515,2026-11-22,Clasico ciclismo San Bernardino Mass 2026,Ponce,Cycling,30-39F,59,Cycling,2,0,2,,,,False,False,MiResultadoOnline,RaceResult
+RX-436515,2026-11-22,Clasico ciclismo San Bernardino Mass 2026,Ponce,Cycling,40-49F,59,Cycling,5,0,5,,,,False,False,MiResultadoOnline,RaceResult
+RX-436515,2026-11-22,Clasico ciclismo San Bernardino Mass 2026,Ponce,Cycling,50+F,59,Cycling,1,0,1,,,,False,False,MiResultadoOnline,RaceResult
+RX-436515,2026-11-22,Clasico ciclismo San Bernardino Mass 2026,Ponce,Cycling,PUEBLO M,59,Cycling,21,21,0,,,,False,False,MiResultadoOnline,RaceResult
+RX-436515,2026-11-22,Clasico ciclismo San Bernardino Mass 2026,Ponce,Cycling,Pueblo F,59,Cycling,3,0,3,,,,False,False,MiResultadoOnline,RaceResult
+RX-436515,2026-11-22,Clasico ciclismo San Bernardino Mass 2026,Ponce,Cycling,Elite Feminas,59,Cycling,7,0,7,,,,False,False,MiResultadoOnline,RaceResult
 RX-436886,2026-11-23,Carrera del Pavo 2026- Doctor Center Hospital,Carolina,Running,,,Unknown,46,,,,,,False,False,Tiempodellegada,RaceResult
 RX-437286,2026-11-24,Run to Tokio 5km Virtual,,Running,,5000,5K,30,2,28,,,,False,True,MiResultadoOnline,RaceResult
 RX-437755,2026-11-26,Thanksgiving Hyrox,Guaynabo,Triathlon,Open Individual,,Triathlon,17,9,8,,,,False,False,MiResultadoOnline,RaceResult

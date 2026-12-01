@@ -46,11 +46,13 @@ def norm_timer(t):
     t = re.sub(r"^www\.", "", t)
     t = re.split(r"[/,\s]", t)[0]
     names = {"tiempodellegada.com": "Tiempodellegada", "miresultadoonline.com": "MiResultadoOnline", "mioresultadoonline.com": "MiResultadoOnline",
-             "officialresultspr.com": "Official Results PR", "eventixsports.com": "Eventix Sports", "regiticket.com": "Regiticket"}
+             "officialresultspr.com": "Official Results PR", "eventixsports.com": "Eventix Sports", "regiticket.com": "Regiticket", "official-results.com": "Official Results PR"}
     return names.get(t, t or "Timer not named (RaceResult)")
 
 
 AGE_VAL = re.compile(r"^\s*(infantil\s*)?\d{1,2}\s*[-–/]\s*\d{1,2}\s*(m|f|años|anos|masculino|femenino|ninos|ninas|niños|niñas)?\s*$", re.I)
+# result lists the crawl's base request missed (checked by hand on the event's results page); relay teams count as one finish
+EXTRA_LISTS = {"370610": {"Relevo 2 participantes": 90, "Relevo 8 participantes": 53}}  # 42K Toa Baja Maraton 2026
 # events named "Maraton ..." that are really 5Ks (checked against their own labeled 5K lists)
 FIVE_K_MARATON = re.compile(r"maraton del pavo aibonito|race for the cure", re.I)
 
@@ -60,6 +62,8 @@ def main():
     rows, events_no_results = [], []
     for r in recs:
         name = " ".join((r.get("name") or "").split())
+        if r.get("type") == "Sled Dog":
+            continue  # soapbox races (Carritos de Palo) listed as sled dog: not endurance
         if SKIP_EVENT.search(name) or r.get("status") != "ok":
             continue
         timer = norm_timer(r.get("timer"))
@@ -70,6 +74,7 @@ def main():
         trail = r.get("type") == "Trail Running" or is_trail(name)
         muni = municipio(r.get("loc"), name)
         per = {k: v for k, v in (r.get("counts") or {}).items() if v}
+        per.update(EXTRA_LISTS.get(str(r.get("id")), {}))
         if not per:
             continue  # results page exists but no finishers published
         dlist = [x for x in (r.get("dist") or "").split(",") if x.strip()]

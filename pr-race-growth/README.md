@@ -59,7 +59,7 @@ An event is one real-world race day or weekend. A multi-day weekend (e.g. Lola C
 
 ## Status
 
-RaceResult running and multisport events are complete through November 2026. Its cycling and mountain-bike events are still being added.
+Complete: every Puerto Rico event on RaceResult from 2023 through November 2026 is included (crawl finished Dec 1, 2026). The first Toa Baja Maratón (Jan 12, 2025) is missing because its results are not on any of the sources.
 
 ## Rebuild
 

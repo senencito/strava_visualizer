@@ -1,0 +1,344 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Public+Sans:wght@400;500;600&display=swap">
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<script>/*RUNTIME*/</script>
+<style>
+  #dash-root { --dash-gutter: 0; color: #0E1F16; }
+  /* spacing and type scale the Claude runtime normally provides */
+  .prr { --cds-gap-xs: 4px; --cds-gap-sm: 8px; --cds-gap-md: 16px; --cds-gap-xl: 32px;
+    --cds-pad-xs: 4px; --cds-pad-sm: 8px; --cds-pad-md: 12px; --cds-pad-lg: 16px; --cds-pad-xl: 24px; --cds-radius: 10px;
+    --cds-font-size-caption: 13px; --cds-font-size-body: 15px; --cds-font-size-heading: 18px; --cds-font-size-title: 30px;
+    --cds-font-weight-medium: 600; --cds-shadow-popover: 0 8px 24px rgba(0,0,0,.18); }
+  .prr, .prr * { box-sizing: border-box; }
+  .prr h1, .prr h2, .prr p { letter-spacing: normal; text-transform: none; }
+  .prr .dash-select { font: inherit; font-size: var(--cds-font-size-caption); color: var(--color-fg); background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 7px 10px; }
+  .prr .dash-skeleton { opacity: .5; }
+  .prr { display: flex; flex-direction: column; gap: var(--cds-gap-xl); font-family: var(--prr-body); color: var(--color-fg); }
+  .prr { --prr-display: 'Oswald', 'Arial Narrow', sans-serif; --prr-body: 'Public Sans', 'Helvetica Neue', Arial, sans-serif;
+    --color-fg: #0E1F16; --color-fg-muted: #56685D; --color-bg: #F5F8F2; --color-panel: #FFFFFF; --color-border-line: #D9E4D7; --color-ok: #007200; --color-bad: #B42318;
+    --cds-text-secondary: #56685D; --cds-chart-grid: rgba(14,31,22,.09); --cds-chart-axis: rgba(14,31,22,.28); --cds-chart-reference: rgba(14,31,22,.35);
+    --cds-surface-popover: #FFFFFF; --cds-border: #D9E4D7; color-scheme: light;
+    background: var(--color-bg); padding: var(--cds-pad-xl, 24px) var(--cds-pad-lg, 16px); min-height: 100vh; box-sizing: border-box; }
+  .prr.prr-dark { --color-fg: #E6F1E4; --color-fg-muted: #93A99A; --color-bg: #08120C; --color-panel: #0F1D14; --color-border-line: #23382A; --color-ok: #70E000; --color-bad: #FF8A80;
+    --cds-text-secondary: #93A99A; --cds-chart-grid: rgba(230,241,228,.10); --cds-chart-axis: rgba(230,241,228,.28); --cds-chart-reference: rgba(230,241,228,.4);
+    --cds-surface-popover: #0F1D14; --cds-border: #23382A; color-scheme: dark; }
+  .prr-top { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: var(--cds-gap-md); }
+  .prr-seg { display: inline-flex; border: 1px solid var(--color-border-line); border-radius: 8px; overflow: hidden; flex: none; }
+  .prr-mode { font: inherit; font-size: var(--cds-font-size-caption); font-weight: 500; color: var(--color-fg-muted); background: var(--color-panel); border: 0; padding: 9px 16px; min-height: 40px; cursor: pointer; }
+  .prr-mode + .prr-mode { border-left: 1px solid var(--color-border-line); }
+  .prr-mode[aria-pressed="true"] { background: var(--prr-primary); color: #FFFFFF; }
+  .prr.prr-dark .prr-mode[aria-pressed="true"] { color: #08120C; }
+  .prr-view { margin-bottom: var(--cds-gap-md); }
+  .prr-vbtn { font: inherit; font-size: var(--cds-font-size-caption); font-weight: 500; color: var(--color-fg-muted); background: var(--color-panel); border: 0; padding: 8px 14px; min-height: 36px; cursor: pointer; }
+  .prr-vbtn + .prr-vbtn { border-left: 1px solid var(--color-border-line); }
+  .prr-vbtn[aria-pressed="true"] { background: var(--prr-primary); color: #FFFFFF; }
+  .prr.prr-dark .prr-vbtn[aria-pressed="true"] { color: #08120C; }
+  .prr-vbtn:focus-visible { outline: 2px solid var(--prr-primary); outline-offset: 2px; }
+  .prr-mode:focus-visible { outline: 2px solid var(--prr-primary); outline-offset: 2px; }
+  .prr { --prr-c1: #004B23; --prr-c2: #38B000; --prr-c3: #9EF01A; --prr-c4: #007200; --prr-c5: #70E000; --prr-c6: #CCFF33; --prr-c7: #006400; --prr-c8: #56685D; --prr-c9: #93A99A; --prr-c10: #2F4A3A; --prr-c11: #B7C9B3; --prr-c12: #D9E4D7; --prr-primary: #008000; --prr-y2023: #93A99A; --prr-y2024: #38B000; --prr-y2025: #007200; --prr-y2026: var(--prr-hl); --prr-hl: #F72585; --prr-hl-text: #C2185B; --prr-hl-tint: #FDE2EF;
+    --prr-s1: #004B23; --prr-s2: #007200; --prr-s3: #38B000; --prr-s4: #70E000; --prr-s5: #9EF01A; --prr-s6: #CCFF33; --prr-s7: #93A99A; --prr-s8: #B7C9B3; }
+  .prr-table tr.prr-hl-row td { background: var(--prr-hl-tint); }
+  .prr-table tr.prr-hl-row td:last-child { color: var(--prr-hl-text); font-weight: 600; }
+  .prr .prr-fact-n { color: var(--prr-hl-text); }
+  .prr.prr-dark { --prr-c1: #CCFF33; --prr-c2: #38B000; --prr-c3: #006400; --prr-c4: #9EF01A; --prr-c5: #70E000; --prr-c6: #007200; --prr-c7: #93A99A; --prr-c8: #56685D; --prr-c9: #B7C9B3; --prr-c10: #3E5446; --prr-c11: #D9E4D7; --prr-c12: #2F4A3A; --prr-primary: #70E000; --prr-y2023: #56685D; --prr-y2024: #38B000; --prr-y2025: #70E000; --prr-y2026: var(--prr-hl); --prr-hl: #FF6FB0; --prr-hl-text: #FF6FB0; --prr-hl-tint: rgba(255,111,176,.14);
+    --prr-s1: #006400; --prr-s2: #008000; --prr-s3: #38B000; --prr-s4: #70E000; --prr-s5: #9EF01A; --prr-s6: #CCFF33; --prr-s7: #93A99A; --prr-s8: #B7C9B3; }
+  .prr-title { font-family: var(--prr-display); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; color: var(--color-fg); }
+  .prr-lede { font-size: var(--cds-font-size-body); color: var(--color-fg-muted); margin: var(--cds-gap-sm) 0 0; max-width: 70ch; line-height: 1.5; }
+  .prr-lede b { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; }
+  .prr-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: var(--cds-gap-md); }
+  .prr-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
+  .prr-k { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-xs); }
+  .prr-v { font-family: var(--prr-display); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; margin: 0; }
+  .prr-d { font-size: var(--cds-font-size-caption); margin: var(--cds-gap-xs) 0 0; color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
+  .prr-up { color: var(--color-ok); font-weight: var(--cds-font-weight-medium); }
+  .prr-down { color: var(--color-bad); font-weight: var(--cds-font-weight-medium); }
+  .prr-grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--cds-gap-md); }
+  .prr-h2 { font-family: var(--prr-body); font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); color: #38B000; }
+  .prr.prr-dark .prr-h2 { color: #70E000; }
+  .prr-sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-md); line-height: 1.45; }
+  .prr-chart { position: relative; min-height: 280px; }
+  .prr-chart svg { display: block; width: 100%; overflow: visible; }
+  .prr-chart .tick text, .prr-axis text, text.prr-axis { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); font-family: var(--prr-body); }
+  .prr-chart .domain { stroke: var(--cds-chart-axis); }
+  .prr-chart .tick line { stroke: var(--cds-chart-grid); }
+  .prr-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm) var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: var(--cds-gap-sm); }
+  .prr-legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .prr-legend i { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+  .prr-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-sm) var(--cds-pad-md); font-size: var(--cds-font-size-caption); white-space: nowrap; z-index: 2; font-variant-numeric: tabular-nums; color: var(--color-fg); }
+  .prr-tip b { font-weight: var(--cds-font-weight-medium); }
+  .prr-err { color: var(--color-bad); font-size: var(--cds-font-size-caption); }
+  .prr-tablewrap { overflow-x: auto; }
+  .prr-table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+  .prr-table th { text-align: left; color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); padding: 6px 8px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+  .prr-table td { padding: 6px 8px; border-bottom: 1px solid var(--color-border-line); color: var(--color-fg); }
+  .prr-table td.n, .prr-table th.n { text-align: right; }
+  .prr-controls { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); align-items: center; margin-bottom: var(--cds-gap-md); }
+  .prr-notes summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
+  .prr-notes { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); line-height: 1.55; }
+  .prr-notes li { margin-bottom: 6px; }
+  .prr-filters { padding: var(--cds-pad-md) var(--cds-pad-lg); }
+  .prr-fbar { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); align-items: flex-end; }
+  .prr-flab { display: flex; flex-direction: column; gap: 4px; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); min-width: 160px; flex: 1 1 160px; }
+  .prr-btn { font: inherit; font-size: var(--cds-font-size-caption); color: var(--color-fg); background-color: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 7px 14px; cursor: pointer; }
+  .prr-btn:hover { border-color: var(--color-fg-muted); }
+  .prr-range { margin-top: var(--cds-gap-md); }
+  .prr-range-head { display: flex; justify-content: space-between; gap: var(--cds-gap-sm); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .prr-range-head b { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; }
+  .prr-range-track { position: relative; height: 28px; margin: 4px 9px 0; }
+  .prr-range-track::before { content: ''; position: absolute; left: 0; right: 0; top: 12px; height: 4px; border-radius: 2px; background: var(--color-border-line); }
+  .prr-range-fill { position: absolute; top: 12px; height: 4px; border-radius: 2px; background: var(--prr-primary); left: 0; right: 0; }
+  .prr-range-in { position: absolute; left: -9px; width: calc(100% + 18px); top: 0; height: 28px; margin: 0; background: none; pointer-events: none; -webkit-appearance: none; appearance: none; }
+  .prr-range-in::-webkit-slider-runnable-track { background: none; height: 28px; }
+  .prr-range-in::-moz-range-track { background: none; }
+  .prr-range-in::-webkit-slider-thumb { -webkit-appearance: none; pointer-events: auto; width: 18px; height: 18px; margin-top: 5px; border-radius: 50%; background: var(--color-bg); border: 2px solid var(--color-fg); cursor: grab; }
+  .prr-range-in::-moz-range-thumb { pointer-events: auto; width: 14px; height: 14px; border-radius: 50%; background: var(--color-bg); border: 2px solid var(--color-fg); cursor: grab; }
+  .prr-range-in:focus-visible::-webkit-slider-thumb { outline: 2px solid var(--color-fg); outline-offset: 2px; }
+  .prr-range-ticks { position: relative; height: 14px; margin: 0 9px; font-size: 11px; color: var(--color-fg-muted); }
+  .prr-range-ticks span { position: absolute; top: 0; }
+  .prr-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--cds-gap-md); }
+  .prr-fact { border-left: 3px solid var(--color-border-line); padding: var(--cds-pad-xs) 0 var(--cds-pad-xs) var(--cds-pad-md); min-width: 0; }
+  .prr-fact-n { font-family: var(--prr-display); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; margin: 0; }
+  .prr-fact-t { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 4px 0 0; line-height: 1.45; }
+  .prr-fact-t b, .prr-sub b { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+  .prr-ms { position: relative; }
+  .prr-ms-inline { min-width: 170px; }
+  .prr-ms-inline .prr-ms-menu { max-height: 320px; overflow-y: auto; }
+  .prr-ms > summary { list-style: none; cursor: pointer; display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--color-fg); font-size: var(--cds-font-size-caption); }
+  .prr-ms > summary::-webkit-details-marker { display: none; }
+  .prr-ms-menu { position: absolute; top: calc(100% + 4px); left: 0; min-width: 100%; z-index: 5; display: flex; flex-direction: column; gap: 2px; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-sm); }
+  .prr-ms-menu label { display: flex; align-items: center; gap: 8px; padding: 5px 8px; border-radius: var(--cds-radius); color: var(--color-fg); font-size: var(--cds-font-size-caption); white-space: nowrap; cursor: pointer; }
+  .prr-ms-menu label:hover { background: var(--color-panel); }
+  .prr-fcount { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-sm) 0 0; }
+  .prr-search { width: 100%; box-sizing: border-box; font: inherit; font-size: var(--cds-font-size-body); color: var(--color-fg); background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 10px 14px; }
+  .prr-search:focus-visible { outline: 2px solid var(--prr-primary); outline-offset: 1px; }
+  .prr-results { margin-top: var(--cds-gap-md); display: flex; flex-direction: column; gap: var(--cds-gap-sm); }
+  .prr-hit { border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-md) var(--cds-pad-lg); display: grid; grid-template-columns: 1fr auto; gap: 4px var(--cds-gap-md); }
+  .prr-hit-name { font-weight: var(--cds-font-weight-medium); margin: 0; }
+  .prr-hit-meta, .prr-hit-dist { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0; grid-column: 1; line-height: 1.5; }
+  .prr-hit-dist b { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; }
+  .prr-hit-fin { grid-column: 2; grid-row: 1 / span 3; text-align: right; align-self: center; }
+  .prr-hit-fin .n { font-family: var(--prr-display); font-size: var(--cds-font-size-heading); font-variant-numeric: tabular-nums; margin: 0; }
+  .prr-hit-fin .l { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0; }
+  .prr-fcount b { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; }
+</style>
+
+<div id="dash-root">
+<div class="prr">
+  <header id="intro">
+    <div class="prr-top">
+      <h1 class="prr-title">Puerto Rico race growth, 2023–2026</h1>
+      <div class="prr-seg" role="group" aria-label="Color mode">
+        <button type="button" class="prr-mode" data-mode="light" aria-pressed="true">Light</button>
+        <button type="button" class="prr-mode" data-mode="dark" aria-pressed="false">Dark</button>
+      </div>
+    </div>
+    <p class="prr-lede">Timed endurance events in Puerto Rico went from <b data-draw="ev23" class="dash-skeleton">—</b> in 2023 to <b data-draw="ev25" class="dash-skeleton">—</b> in 2025, and 2026 already has <b data-draw="ev26" class="dash-skeleton">—</b> through November (<b data-draw="ytdpct" class="dash-skeleton">—</b> vs. the same months of 2025). Race finishes rose from <b data-draw="fin23" class="dash-skeleton">—</b> in 2023 to <b data-draw="fin25" class="dash-skeleton">—</b> in 2025.</p>
+  </header>
+
+  <section id="filters" class="prr-card prr-filters">
+    <div class="prr-fbar">
+      <div class="prr-flab">Race type
+        <details class="prr-ms" data-param="sport">
+          <summary class="dash-select"><span data-draw="ms_sport">—</span></summary>
+          <div class="prr-ms-menu" role="group" aria-label="Race type">
+            <label><input type="checkbox" value="Running"> Road running</label>
+            <label><input type="checkbox" value="Trail running"> Trail running</label>
+            <label><input type="checkbox" value="Triathlon"> Triathlon</label>
+            <label><input type="checkbox" value="Duathlon"> Duathlon</label>
+            <label><input type="checkbox" value="Swim"> Open-water swim</label>
+            <label><input type="checkbox" value="Paddle"> Paddle / SUP</label>
+            <label><input type="checkbox" value="Cycling"> Cycling</label>
+            <label><input type="checkbox" value="Obstacle/Fitness"> Obstacle / fitness</label>
+          </div>
+        </details>
+      </div>
+      <div class="prr-flab">Main distance
+        <details class="prr-ms" data-param="dist">
+          <summary class="dash-select"><span data-draw="ms_dist">—</span></summary>
+          <div class="prr-ms-menu" role="group" aria-label="Main distance">
+            <label><input type="checkbox" value="Kids/&lt;1.5K"> Kids / under 1.5K</label>
+            <label><input type="checkbox" value="&lt;5K"> Under 5K</label>
+            <label><input type="checkbox" value="5K"> 5K</label>
+            <label><input type="checkbox" value="6–9K"> 6–9K</label>
+            <label><input type="checkbox" value="10K"> 10K</label>
+            <label><input type="checkbox" value="11–20K"> 11–20K</label>
+            <label><input type="checkbox" value="Half (21K)"> Half marathon (21K)</label>
+            <label><input type="checkbox" value="22–41K"> 22–41K</label>
+            <label><input type="checkbox" value="Marathon (42K)"> Marathon (42K)</label>
+            <label><input type="checkbox" value="Ultra (43K+)"> Ultra (over 42K)</label>
+          </div>
+        </details>
+      </div>
+      <div class="prr-flab">Format
+        <details class="prr-ms" data-param="mod">
+          <summary class="dash-select"><span data-draw="ms_mod">—</span></summary>
+          <div class="prr-ms-menu" role="group" aria-label="Format">
+            <label><input type="checkbox" value="In-person"> In-person</label>
+            <label><input type="checkbox" value="Hybrid"> Hybrid (in-person + virtual option)</label>
+            <label><input type="checkbox" value="Virtual"> Virtual</label>
+          </div>
+        </details>
+      </div>
+      <button type="button" class="prr-btn" id="f-reset">Reset</button>
+    </div>
+    <div class="prr-range" id="date-range">
+      <div class="prr-range-head"><span>Dates</span><b data-draw="range_label">—</b></div>
+      <div class="prr-range-track">
+        <div class="prr-range-fill" id="range-fill"></div>
+        <input type="range" class="prr-range-in" id="r-from" min="0" max="46" step="1" value="0" aria-label="From month">
+        <input type="range" class="prr-range-in" id="r-to" min="0" max="46" step="1" value="46" aria-label="To month">
+      </div>
+      <div class="prr-range-ticks" aria-hidden="true"><span style="left:0%">2023</span><span style="left:26.09%">2024</span><span style="left:52.17%">2025</span><span style="left:78.26%">2026</span></div>
+    </div>
+    <p class="prr-fcount"><b data-draw="f_count">—</b> events match the filters. The year-labeled headline numbers follow race type, distance and format but keep their own years. A distance filter keeps events that include that distance (Lola Weekend counts under 5K, 10K and Half) and counts only finishes at it. Charts and the table follow every filter.</p>
+  </section>
+
+  <section id="kpis" class="prr-tiles">
+    <div class="prr-card" id="kpi-events">
+      <p class="prr-k">Events · Jan–Nov 2026</p>
+      <p class="prr-v" data-draw="k_ev">—</p>
+      <p class="prr-d"><span data-draw="k_evpct">—</span> vs Jan–Nov 2025 (<span data-draw="k_ev25">—</span>)</p>
+    </div>
+    <div class="prr-card" id="kpi-finishes">
+      <p class="prr-k">Race finishes · Jan–Nov 2026</p>
+      <p class="prr-v" data-draw="k_fin">—</p>
+      <p class="prr-d"><span data-draw="k_finpct">—</span> vs Jan–Nov 2025 (<span data-draw="k_fin25">—</span>)</p>
+    </div>
+    <div class="prr-card" id="kpi-median">
+      <p class="prr-k">Median finishers per race · 2025</p>
+      <p class="prr-v" data-draw="k_med">—</p>
+      <p class="prr-d">was <span data-draw="k_med23">—</span> in 2023</p>
+    </div>
+    <div class="prr-card" id="kpi-munis">
+      <p class="prr-k">Municipalities hosting · 2026</p>
+      <p class="prr-v" data-draw="k_mun">—</p>
+      <p class="prr-d">of 78 · was <span data-draw="k_mun23">—</span> in 2023</p>
+    </div>
+    <div class="prr-card" id="kpi-virtual">
+      <p class="prr-k">Virtual / hybrid events · 2026</p>
+      <p class="prr-v"><span data-draw="k_vir">—</span> / <span data-draw="k_hyb">—</span></p>
+      <p class="prr-d">tracked only since 2026</p>
+    </div>
+  </section>
+
+  <section class="prr-grid2">
+    <div class="prr-card" id="events-by-sport">
+      <h2 class="prr-h2">Events per year, by sport</h2>
+      <p class="prr-sub">2026 runs through Nov 29. Cycling covers road and mountain-bike races published on RaceResult and Speedhive.</p>
+      <div class="prr-seg prr-view" role="group" aria-label="Chart type">
+        <button type="button" class="prr-vbtn" data-chart="sport" data-view="bars" aria-pressed="true">Stacked bars</button>
+        <button type="button" class="prr-vbtn" data-chart="sport" data-view="lines" aria-pressed="false">Shaded lines</button>
+      </div>
+      <div class="prr-chart" data-draw="ch_sport"></div>
+      <div class="prr-legend" data-draw="lg_sport"></div>
+    </div>
+    <div class="prr-card" id="finishes-by-distance">
+      <h2 class="prr-h2">Race finishes per year, by distance</h2>
+      <p class="prr-sub">A finish is one person completing one race; someone who runs three races in a weekend counts three times.</p>
+      <div class="prr-seg prr-view" role="group" aria-label="Chart type">
+        <button type="button" class="prr-vbtn" data-chart="dist" data-view="bars" aria-pressed="false">Stacked bars</button>
+        <button type="button" class="prr-vbtn" data-chart="dist" data-view="lines" aria-pressed="true">Shaded lines</button>
+      </div>
+      <div class="prr-chart" data-draw="ch_dist"></div>
+      <div class="prr-legend" data-draw="lg_dist"></div>
+    </div>
+  </section>
+
+  <section class="prr-card" id="fun-facts">
+    <h2 class="prr-h2">Fun facts: who crosses the finish line</h2>
+    <p class="prr-sub">Based on <b data-draw="gf_cov">—</b> of finishes, the ones whose results list men and women separately. Follows the filters above.</p>
+    <div class="prr-facts">
+      <div class="prr-fact"><p class="prr-fact-n" data-draw="gf_share">—</p><p class="prr-fact-t">of all finishers are women.</p></div>
+      <div class="prr-fact"><p class="prr-fact-n" data-draw="gf_5k">—</p><p class="prr-fact-t">women in 5Ks, the island's most-run distance.</p></div>
+      <div class="prr-fact"><p class="prr-fact-n" data-draw="gf_half">—</p><p class="prr-fact-t">women in half marathons.</p></div>
+      <div class="prr-fact"><p class="prr-fact-n" data-draw="gf_tri">—</p><p class="prr-fact-t">women in triathlons.</p></div>
+      <div class="prr-fact"><p class="prr-fact-n" data-draw="gf_top">—</p><p class="prr-fact-t">women finished <b data-draw="gf_top_l">—</b>, the most at any single race.</p></div>
+      <div class="prr-fact"><p class="prr-fact-n" data-draw="gf_fem">—</p><p class="prr-fact-t">women at <b data-draw="gf_fem_l">—</b>, the most female field among races with 200+ finishers.</p></div>
+    </div>
+  </section>
+
+  <section class="prr-card" id="format-by-year">
+    <h2 class="prr-h2">In-person vs virtual events per year</h2>
+    <p class="prr-sub">Follows the race type and distance filters, not the format filter. MiCarreraPR only began publishing virtual results in 2026, so the empty virtual bars before 2026 mean no data, not no virtual races.</p>
+    <div class="prr-chart" data-draw="ch_mod"></div>
+    <div class="prr-legend" data-draw="lg_mod"></div>
+  </section>
+
+  <section class="prr-card" id="by-timer">
+    <h2 class="prr-h2">Events per year, by source site</h2>
+    <p class="prr-sub">Which results site each event came from. Every event MiCarreraPR timed counts under MiCarreraPR (its archive links results hosted on Sporthive and, since March 2026, RaceRecord). An event found on several sites counts once, with MiCarreraPR taking priority unless its copy was missing results or had over 10% fewer finishers. Speedhive is MyLaps' site for non-running timers. Every source is complete through November 2026.</p>
+    <div class="prr-chart" data-draw="ch_timer"></div>
+    <div class="prr-legend" data-draw="lg_timer"></div>
+  </section>
+
+  <section class="prr-card" id="monthly">
+    <h2 class="prr-h2">Events per month, year over year</h2>
+    <p class="prr-sub">One line per year, so you can compare the same month across years. 2026 ends in November.</p>
+    <div class="prr-chart" data-draw="ch_month" style="min-height:250px"></div>
+    <div class="prr-legend" data-draw="lg_month"></div>
+  </section>
+
+  <section class="prr-grid2">
+    <div class="prr-card" id="municipalities">
+      <h2 class="prr-h2">Where races happen</h2>
+      <p class="prr-sub">Top 15 municipalities by number of events, 2023–2026.</p>
+      <div class="prr-chart" data-draw="ch_muni" style="min-height:420px"></div>
+    </div>
+    <div class="prr-card" id="biggest">
+      <h2 class="prr-h2">Biggest races</h2>
+      <p class="prr-sub">One row per race distance: a weekend like Lola shows its 5K, 10K and 21K as separate races. Wheelchair and adaptive finishers count with their distance.</p>
+      <div class="prr-controls">
+        <select class="dash-select" data-draw="yearsel" aria-label="Year"></select>
+        <details class="prr-ms prr-ms-inline" data-param="tdist">
+          <summary class="dash-select"><span data-draw="ms_tdist">—</span></summary>
+          <div class="prr-ms-menu" role="group" aria-label="Race distance">
+            <label><input type="checkbox" value="Kids/&lt;1.5K"> Kids / under 1.5K</label>
+            <label><input type="checkbox" value="&lt;5K"> Under 5K</label>
+            <label><input type="checkbox" value="5K"> 5K</label>
+            <label><input type="checkbox" value="6–9K"> 6–9K</label>
+            <label><input type="checkbox" value="10K"> 10K</label>
+            <label><input type="checkbox" value="11–20K"> 11–20K</label>
+            <label><input type="checkbox" value="Half (21K)"> Half marathon (21K)</label>
+            <label><input type="checkbox" value="22–41K"> 22–41K</label>
+            <label><input type="checkbox" value="Marathon (42K)"> Marathon (42K)</label>
+            <label><input type="checkbox" value="Ultra (43K+)"> Ultra (over 42K)</label>
+            <label><input type="checkbox" value="Triathlon"> Triathlon</label>
+            <label><input type="checkbox" value="Duathlon"> Duathlon</label>
+            <label><input type="checkbox" value="Swim"> Open-water swim</label>
+            <label><input type="checkbox" value="Paddle"> Paddle / SUP</label>
+          </div>
+        </details>
+      </div>
+      <div class="prr-tablewrap">
+        <table class="prr-table">
+          <thead><tr><th>Date</th><th>Race</th><th>Distance</th><th>Municipality</th><th class="n">Finishes</th></tr></thead>
+          <tbody data-draw="tb_top"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="prr-card" id="race-search">
+    <h2 class="prr-h2">Find a race</h2>
+    <p class="prr-sub">Search any 2023–2026 event by name, town or timer. Search ignores the filters above.</p>
+    <input type="search" class="prr-search" id="race-q" placeholder="Try Lola, San Blas, Ponce, Tiempodellegada…" aria-label="Search races" autocomplete="off">
+    <div class="prr-results" data-draw="search_results"></div>
+  </section>
+
+  <details class="prr-notes" id="notes">
+    <summary>What's counted, and what isn't</summary>
+    <ul>
+      <li><b>Coverage:</b> every event published by MiCarreraPR (the island's largest timer: results on its own archive, on Sporthive until Feb 2026 and on RaceRecord since Mar 2026) plus any other Puerto Rico event timed with MyLaps chips and published on Sporthive/Speedhive, plus races published on RaceResult and RunSignup by other timers (Tiempodellegada, MiResultadoOnline, Official Results PR and others). Every source is complete through November 2026. Untimed fun runs are never included, so the totals are a floor, not a census.</li>
+      <li><b>Growth caveat:</b> part of the rise reflects MiCarreraPR timing a bigger share of the island's races each year, not only new races.</li>
+      <li><b>Event:</b> one real-world race day or weekend. Multi-day events (e.g. Lola Challenge Weekend) count once, with all their races. Duplicate uploads of the same event were merged.</li>
+      <li><b>Finishes:</b> people who crossed the finish line, summed over every distance at an event (wheelchair and adaptive categories included). Some events published results only as PDFs and show no finisher count.</li>
+      <li><b>Virtual / hybrid:</b> MiCarreraPR began publishing virtual results in 2026, so earlier years can't be compared. "Hybrid" means an in-person race that also offered a virtual option.</li>
+      <li><b>Pace:</b> average times are in the distances file but aren't charted, because Sporthive and RaceRecord compute averages differently (walkers, gun vs chip time), which would fake a trend across 2025→2026.</li>
+      <li><b>Known gap:</b> the first Toa Baja Maratón (Jan 12, 2025) isn't included; its results aren't on any of these sites.</li>
+      <li>Data scraped Nov 30 – Dec 1, 2026.</li>
+    </ul>
+  </details>
+</div>
+</div>
+
+<script>/*DASHBOARD_JS*/</script>

@@ -71,3 +71,13 @@ cd pr-race-growth
 ```
 
 Requires Python 3.9+ with no extra packages.
+
+## Dashboard for any website (Squarespace)
+
+`dashboard/` holds a stand-alone copy of the dashboard that loads the CSVs above from GitHub:
+
+- `embed.html`: paste its whole contents into a Squarespace **Code Block**.
+- `index.html`: the same dashboard as a full web page (for GitHub Pages or an iframe).
+- `dashboard.src.html`, `dashboard.js`, `runtime.js`: the sources; run `python3 dashboard/build.py` after editing them.
+
+The page reads `main`, so the data has to be merged into `main` first.

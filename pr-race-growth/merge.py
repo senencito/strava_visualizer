@@ -6,7 +6,7 @@ import json
 from collections import defaultdict
 from datetime import date
 
-from common import is_trail, municipio, name_key, sport_of
+from common import dist_bucket, is_trail, municipio, name_key, sport_of
 
 sh = json.load(open("stage_sporthive.json"))
 rr = json.load(open("stage_racerecord.json"))
@@ -28,6 +28,22 @@ races = [dict(r, event_uid=f"SH-{r['source_event_id']}") for r in sh] + \
         [dict(r, event_uid=f"RX-{r['source_event_id']}") for r in rx]
 
 # known source date error: Sporthive lists the 2025 Lola 5k on 2025-12-04 (race weekend was Nov 7-9)
+# hand-checked fixes for result lists that never state a distance (distance_overrides.csv)
+_ov = {(o["event_uid"], o["race_name"]): o for o in csv.DictReader(open("distance_overrides.csv", encoding="utf-8"))}
+_fixed = []
+for r in races:
+    o = _ov.get((r["event_uid"], r.get("race_name") or ""))
+    if o:
+        if o["action"] == "drop":
+            continue
+        if o["action"] == "sport":
+            r["sport"] = r["distance_bucket"] = o["value"]
+        if o["action"] == "distance":
+            r["distance_m"] = float(o["value"])
+            r["distance_bucket"] = dist_bucket(r["distance_m"], r["sport"])
+    _fixed.append(r)
+races = _fixed
+
 for r in races:
     # Sembrando Vida ultra is a 5K + 60K event: its partial-distance lists (21K, 49K) belong to the 60K
     if re.search(r"(?i)ultra|60\s?k", r["event_name"]) and re.search(r"(?i)sembr", r["event_name"]) and (r["distance_m"] or 0) > 15000:
@@ -230,6 +246,8 @@ for e in ev.values():
         continue
     sports = e.pop("sports")
     e["sport"] = next((s for s in SPORT_ORDER if s in sports), "Running")
+    if e["sport"] == "Obstacle/Fitness" and "Running" in sports:
+        e["sport"] = "Running"  # a race weekend with a fitness side event is still a running event
     if e["sport"] == "Running" and e["is_trail"]:
         e["sport"] = "Trail running"
     b = e.pop("buckets")

@@ -63,7 +63,7 @@ Complete: every Puerto Rico event on RaceResult from 2023 through November 2026 
 
 ## Rebuild
 
-`raw/` holds the scraped event and race counts (no participant names). To rebuild the CSVs:
+`distance_overrides.csv` holds hand-checked fixes for result lists that never state a distance (drop, distance or sport). `raw/` holds the scraped event and race counts (no participant names). To rebuild the CSVs:
 
 ```bash
 cd pr-race-growth

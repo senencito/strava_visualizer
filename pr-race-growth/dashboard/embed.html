@@ -1,0 +1,1082 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Public+Sans:wght@400;500;600&display=swap">
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<script>/* Minimal stand-in for the Claude dashboard runtime, so the PR race dashboard runs on any web page.
+   Provides dash.calc / dash.data / dash.draw / dash.params / dash.setParams / dash.resetParams / dash.onData,
+   loading the two CSVs from GitHub. */
+(function () {
+  var BASE = (window.PRR_DATA_BASE || 'https://raw.githubusercontent.com/senencito/strava_visualizer/main/pr-race-growth/data/');
+  var DEFAULTS = { sport: [], dist: [], mod: [], from: '2023-01', to: '2026-11', tdist: [], tyear: '', q: '' };
+  var params = JSON.parse(JSON.stringify(DEFAULTS));
+  var datasets = {}, status = 'loading', error = null;
+  var calcs = {}, cache = {}, draws = {}, dataCbs = [], scheduled = false;
+
+  function compute(name) {
+    if (datasets[name]) return datasets[name];
+    if (name in cache) return cache[name];
+    var c = calcs[name];
+    if (!c) throw new Error('Unknown calc ' + name);
+    var args = (c.inputs || []).map(compute);
+    return (cache[name] = c.fn.apply(null, args));
+  }
+
+  function runDraw(name) {
+    var fn = draws[name];
+    if (!fn) return;
+    document.querySelectorAll('[data-draw="' + name + '"]').forEach(function (el) {
+      try { fn(el); } catch (e) { console.error('draw ' + name, e); }
+    });
+  }
+
+  function redrawAll() {
+    scheduled = false;
+    cache = {};
+    Object.keys(draws).forEach(runDraw);
+  }
+
+  function schedule() {
+    if (scheduled) return;
+    scheduled = true;
+    requestAnimationFrame(redrawAll);
+  }
+
+  window.dash = {
+    calc: function (name, spec) { calcs[name] = spec; },
+    data: function (name) {
+      if (status === 'loading') return { status: 'loading', data: null };
+      if (status === 'error') return { status: 'error', data: null, error: error };
+      try { return { status: 'ok', data: compute(name) }; } catch (e) { console.error(e); return { status: 'error', data: null, error: e }; }
+    },
+    draw: function (name, fn) {
+      if (fn) { draws[name] = fn; if (status !== 'loading') runDraw(name); else runDraw(name); }
+      else runDraw(name);
+    },
+    params: function () { return params; },
+    setParams: function (p) { Object.assign(params, p); schedule(); },
+    resetParams: function () { params = JSON.parse(JSON.stringify(DEFAULTS)); schedule(); },
+    onData: function (cb) { dataCbs.push(cb); if (status === 'ok') cb(); },
+  };
+
+  Promise.all([d3.csv(BASE + 'pr_race_events.csv'), d3.csv(BASE + 'pr_race_distances.csv')])
+    .then(function (r) {
+      datasets.events = r[0];
+      datasets.distances = r[1];
+      status = 'ok';
+      redrawAll();
+      dataCbs.forEach(function (cb) { try { cb(); } catch (e) { console.error(e); } });
+    })
+    .catch(function (e) { status = 'error'; error = e; console.error('PR race data failed to load', e); redrawAll(); });
+})();
+</script>
+<style>
+  #dash-root { --dash-gutter: 0; color: #0E1F16; }
+  /* spacing and type scale the Claude runtime normally provides */
+  .prr { --cds-gap-xs: 4px; --cds-gap-sm: 8px; --cds-gap-md: 16px; --cds-gap-xl: 32px;
+    --cds-pad-xs: 4px; --cds-pad-sm: 8px; --cds-pad-md: 12px; --cds-pad-lg: 16px; --cds-pad-xl: 24px; --cds-radius: 10px;
+    --cds-font-size-caption: 13px; --cds-font-size-body: 15px; --cds-font-size-heading: 18px; --cds-font-size-title: 30px;
+    --cds-font-weight-medium: 600; --cds-shadow-popover: 0 8px 24px rgba(0,0,0,.18); }
+  .prr, .prr * { box-sizing: border-box; }
+  .prr h1, .prr h2, .prr p { letter-spacing: normal; text-transform: none; }
+  .prr .dash-select { font: inherit; font-size: var(--cds-font-size-caption); color: var(--color-fg); background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 7px 10px; }
+  .prr .dash-skeleton { opacity: .5; }
+  .prr { display: flex; flex-direction: column; gap: var(--cds-gap-xl); font-family: var(--prr-body); color: var(--color-fg); }
+  .prr { --prr-display: 'Oswald', 'Arial Narrow', sans-serif; --prr-body: 'Public Sans', 'Helvetica Neue', Arial, sans-serif;
+    --color-fg: #0E1F16; --color-fg-muted: #56685D; --color-bg: #F5F8F2; --color-panel: #FFFFFF; --color-border-line: #D9E4D7; --color-ok: #007200; --color-bad: #B42318;
+    --cds-text-secondary: #56685D; --cds-chart-grid: rgba(14,31,22,.09); --cds-chart-axis: rgba(14,31,22,.28); --cds-chart-reference: rgba(14,31,22,.35);
+    --cds-surface-popover: #FFFFFF; --cds-border: #D9E4D7; color-scheme: light;
+    background: var(--color-bg); padding: var(--cds-pad-xl, 24px) var(--cds-pad-lg, 16px); min-height: 100vh; box-sizing: border-box; }
+  .prr.prr-dark { --color-fg: #E6F1E4; --color-fg-muted: #93A99A; --color-bg: #08120C; --color-panel: #0F1D14; --color-border-line: #23382A; --color-ok: #70E000; --color-bad: #FF8A80;
+    --cds-text-secondary: #93A99A; --cds-chart-grid: rgba(230,241,228,.10); --cds-chart-axis: rgba(230,241,228,.28); --cds-chart-reference: rgba(230,241,228,.4);
+    --cds-surface-popover: #0F1D14; --cds-border: #23382A; color-scheme: dark; }
+  .prr-top { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: var(--cds-gap-md); }
+  .prr-seg { display: inline-flex; border: 1px solid var(--color-border-line); border-radius: 8px; overflow: hidden; flex: none; }
+  .prr-mode { font: inherit; font-size: var(--cds-font-size-caption); font-weight: 500; color: var(--color-fg-muted); background: var(--color-panel); border: 0; padding: 9px 16px; min-height: 40px; cursor: pointer; }
+  .prr-mode + .prr-mode { border-left: 1px solid var(--color-border-line); }
+  .prr-mode[aria-pressed="true"] { background: var(--prr-primary); color: #FFFFFF; }
+  .prr.prr-dark .prr-mode[aria-pressed="true"] { color: #08120C; }
+  .prr-view { margin-bottom: var(--cds-gap-md); }
+  .prr-vbtn { font: inherit; font-size: var(--cds-font-size-caption); font-weight: 500; color: var(--color-fg-muted); background: var(--color-panel); border: 0; padding: 8px 14px; min-height: 36px; cursor: pointer; }
+  .prr-vbtn + .prr-vbtn { border-left: 1px solid var(--color-border-line); }
+  .prr-vbtn[aria-pressed="true"] { background: var(--prr-primary); color: #FFFFFF; }
+  .prr.prr-dark .prr-vbtn[aria-pressed="true"] { color: #08120C; }
+  .prr-vbtn:focus-visible { outline: 2px solid var(--prr-primary); outline-offset: 2px; }
+  .prr-mode:focus-visible { outline: 2px solid var(--prr-primary); outline-offset: 2px; }
+  .prr { --prr-c1: #004B23; --prr-c2: #38B000; --prr-c3: #9EF01A; --prr-c4: #007200; --prr-c5: #70E000; --prr-c6: #CCFF33; --prr-c7: #006400; --prr-c8: #56685D; --prr-c9: #93A99A; --prr-c10: #2F4A3A; --prr-c11: #B7C9B3; --prr-c12: #D9E4D7; --prr-primary: #008000; --prr-y2023: #93A99A; --prr-y2024: #38B000; --prr-y2025: #007200; --prr-y2026: var(--prr-hl); --prr-hl: #F72585; --prr-hl-text: #C2185B; --prr-hl-tint: #FDE2EF;
+    --prr-s1: #004B23; --prr-s2: #007200; --prr-s3: #38B000; --prr-s4: #70E000; --prr-s5: #9EF01A; --prr-s6: #CCFF33; --prr-s7: #93A99A; --prr-s8: #B7C9B3; }
+  .prr-table tr.prr-hl-row td { background: var(--prr-hl-tint); }
+  .prr-table tr.prr-hl-row td:last-child { color: var(--prr-hl-text); font-weight: 600; }
+  .prr .prr-fact-n { color: var(--prr-hl-text); }
+  .prr.prr-dark { --prr-c1: #CCFF33; --prr-c2: #38B000; --prr-c3: #006400; --prr-c4: #9EF01A; --prr-c5: #70E000; --prr-c6: #007200; --prr-c7: #93A99A; --prr-c8: #56685D; --prr-c9: #B7C9B3; --prr-c10: #3E5446; --prr-c11: #D9E4D7; --prr-c12: #2F4A3A; --prr-primary: #70E000; --prr-y2023: #56685D; --prr-y2024: #38B000; --prr-y2025: #70E000; --prr-y2026: var(--prr-hl); --prr-hl: #FF6FB0; --prr-hl-text: #FF6FB0; --prr-hl-tint: rgba(255,111,176,.14);
+    --prr-s1: #006400; --prr-s2: #008000; --prr-s3: #38B000; --prr-s4: #70E000; --prr-s5: #9EF01A; --prr-s6: #CCFF33; --prr-s7: #93A99A; --prr-s8: #B7C9B3; }
+  .prr-title { font-family: var(--prr-display); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; color: var(--color-fg); }
+  .prr-lede { font-size: var(--cds-font-size-body); color: var(--color-fg-muted); margin: var(--cds-gap-sm) 0 0; max-width: 70ch; line-height: 1.5; }
+  .prr-lede b { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; }
+  .prr-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: var(--cds-gap-md); }
+  .prr-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
+  .prr-k { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-xs); }
+  .prr-v { font-family: var(--prr-display); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; margin: 0; }
+  .prr-d { font-size: var(--cds-font-size-caption); margin: var(--cds-gap-xs) 0 0; color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
+  .prr-up { color: var(--color-ok); font-weight: var(--cds-font-weight-medium); }
+  .prr-down { color: var(--color-bad); font-weight: var(--cds-font-weight-medium); }
+  .prr-grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--cds-gap-md); }
+  .prr-h2 { font-family: var(--prr-body); font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); color: #38B000; }
+  .prr.prr-dark .prr-h2 { color: #70E000; }
+  .prr-sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-md); line-height: 1.45; }
+  .prr-chart { position: relative; min-height: 280px; }
+  .prr-chart svg { display: block; width: 100%; overflow: visible; }
+  .prr-chart .tick text, .prr-axis text, text.prr-axis { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); font-family: var(--prr-body); }
+  .prr-chart .domain { stroke: var(--cds-chart-axis); }
+  .prr-chart .tick line { stroke: var(--cds-chart-grid); }
+  .prr-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm) var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: var(--cds-gap-sm); }
+  .prr-legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .prr-legend i { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+  .prr-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-sm) var(--cds-pad-md); font-size: var(--cds-font-size-caption); white-space: nowrap; z-index: 2; font-variant-numeric: tabular-nums; color: var(--color-fg); }
+  .prr-tip b { font-weight: var(--cds-font-weight-medium); }
+  .prr-err { color: var(--color-bad); font-size: var(--cds-font-size-caption); }
+  .prr-tablewrap { overflow-x: auto; }
+  .prr-table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+  .prr-table th { text-align: left; color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); padding: 6px 8px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+  .prr-table td { padding: 6px 8px; border-bottom: 1px solid var(--color-border-line); color: var(--color-fg); }
+  .prr-table td.n, .prr-table th.n { text-align: right; }
+  .prr-controls { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); align-items: center; margin-bottom: var(--cds-gap-md); }
+  .prr-notes summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
+  .prr-notes { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); line-height: 1.55; }
+  .prr-notes li { margin-bottom: 6px; }
+  .prr-filters { padding: var(--cds-pad-md) var(--cds-pad-lg); }
+  .prr-fbar { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); align-items: flex-end; }
+  .prr-flab { display: flex; flex-direction: column; gap: 4px; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); min-width: 160px; flex: 1 1 160px; }
+  .prr-btn { font: inherit; font-size: var(--cds-font-size-caption); color: var(--color-fg); background-color: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 7px 14px; cursor: pointer; }
+  .prr-btn:hover { border-color: var(--color-fg-muted); }
+  .prr-range { margin-top: var(--cds-gap-md); }
+  .prr-range-head { display: flex; justify-content: space-between; gap: var(--cds-gap-sm); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .prr-range-head b { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; }
+  .prr-range-track { position: relative; height: 28px; margin: 4px 9px 0; }
+  .prr-range-track::before { content: ''; position: absolute; left: 0; right: 0; top: 12px; height: 4px; border-radius: 2px; background: var(--color-border-line); }
+  .prr-range-fill { position: absolute; top: 12px; height: 4px; border-radius: 2px; background: var(--prr-primary); left: 0; right: 0; }
+  .prr-range-in { position: absolute; left: -9px; width: calc(100% + 18px); top: 0; height: 28px; margin: 0; background: none; pointer-events: none; -webkit-appearance: none; appearance: none; }
+  .prr-range-in::-webkit-slider-runnable-track { background: none; height: 28px; }
+  .prr-range-in::-moz-range-track { background: none; }
+  .prr-range-in::-webkit-slider-thumb { -webkit-appearance: none; pointer-events: auto; width: 18px; height: 18px; margin-top: 5px; border-radius: 50%; background: var(--color-bg); border: 2px solid var(--color-fg); cursor: grab; }
+  .prr-range-in::-moz-range-thumb { pointer-events: auto; width: 14px; height: 14px; border-radius: 50%; background: var(--color-bg); border: 2px solid var(--color-fg); cursor: grab; }
+  .prr-range-in:focus-visible::-webkit-slider-thumb { outline: 2px solid var(--color-fg); outline-offset: 2px; }
+  .prr-range-ticks { position: relative; height: 14px; margin: 0 9px; font-size: 11px; color: var(--color-fg-muted); }
+  .prr-range-ticks span { position: absolute; top: 0; }
+  .prr-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--cds-gap-md); }
+  .prr-fact { border-left: 3px solid var(--color-border-line); padding: var(--cds-pad-xs) 0 var(--cds-pad-xs) var(--cds-pad-md); min-width: 0; }
+  .prr-fact-n { font-family: var(--prr-display); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; margin: 0; }
+  .prr-fact-t { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 4px 0 0; line-height: 1.45; }
+  .prr-fact-t b, .prr-sub b { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+  .prr-ms { position: relative; }
+  .prr-ms-inline { min-width: 170px; }
+  .prr-ms-inline .prr-ms-menu { max-height: 320px; overflow-y: auto; }
+  .prr-ms > summary { list-style: none; cursor: pointer; display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--color-fg); font-size: var(--cds-font-size-caption); }
+  .prr-ms > summary::-webkit-details-marker { display: none; }
+  .prr-ms-menu { position: absolute; top: calc(100% + 4px); left: 0; min-width: 100%; z-index: 5; display: flex; flex-direction: column; gap: 2px; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-sm); }
+  .prr-ms-menu label { display: flex; align-items: center; gap: 8px; padding: 5px 8px; border-radius: var(--cds-radius); color: var(--color-fg); font-size: var(--cds-font-size-caption); white-space: nowrap; cursor: pointer; }
+  .prr-ms-menu label:hover { background: var(--color-panel); }
+  .prr-fcount { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-sm) 0 0; }
+  .prr-search { width: 100%; box-sizing: border-box; font: inherit; font-size: var(--cds-font-size-body); color: var(--color-fg); background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 10px 14px; }
+  .prr-search:focus-visible { outline: 2px solid var(--prr-primary); outline-offset: 1px; }
+  .prr-results { margin-top: var(--cds-gap-md); display: flex; flex-direction: column; gap: var(--cds-gap-sm); }
+  .prr-hit { border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-md) var(--cds-pad-lg); display: grid; grid-template-columns: 1fr auto; gap: 4px var(--cds-gap-md); }
+  .prr-hit-name { font-weight: var(--cds-font-weight-medium); margin: 0; }
+  .prr-hit-meta, .prr-hit-dist { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0; grid-column: 1; line-height: 1.5; }
+  .prr-hit-dist b { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; }
+  .prr-hit-fin { grid-column: 2; grid-row: 1 / span 3; text-align: right; align-self: center; }
+  .prr-hit-fin .n { font-family: var(--prr-display); font-size: var(--cds-font-size-heading); font-variant-numeric: tabular-nums; margin: 0; }
+  .prr-hit-fin .l { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0; }
+  .prr-fcount b { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; }
+</style>
+
+<div id="dash-root">
+<div class="prr">
+  <header id="intro">
+    <div class="prr-top">
+      <h1 class="prr-title">Puerto Rico race growth, 2023–2026</h1>
+      <div class="prr-seg" role="group" aria-label="Color mode">
+        <button type="button" class="prr-mode" data-mode="light" aria-pressed="true">Light</button>
+        <button type="button" class="prr-mode" data-mode="dark" aria-pressed="false">Dark</button>
+      </div>
+    </div>
+    <p class="prr-lede">Timed endurance events in Puerto Rico went from <b data-draw="ev23" class="dash-skeleton">—</b> in 2023 to <b data-draw="ev25" class="dash-skeleton">—</b> in 2025, and 2026 already has <b data-draw="ev26" class="dash-skeleton">—</b> through November (<b data-draw="ytdpct" class="dash-skeleton">—</b> vs. the same months of 2025). Race finishes rose from <b data-draw="fin23" class="dash-skeleton">—</b> in 2023 to <b data-draw="fin25" class="dash-skeleton">—</b> in 2025.</p>
+  </header>
+
+  <section id="filters" class="prr-card prr-filters">
+    <div class="prr-fbar">
+      <div class="prr-flab">Race type
+        <details class="prr-ms" data-param="sport">
+          <summary class="dash-select"><span data-draw="ms_sport">—</span></summary>
+          <div class="prr-ms-menu" role="group" aria-label="Race type">
+            <label><input type="checkbox" value="Running"> Road running</label>
+            <label><input type="checkbox" value="Trail running"> Trail running</label>
+            <label><input type="checkbox" value="Triathlon"> Triathlon</label>
+            <label><input type="checkbox" value="Duathlon"> Duathlon</label>
+            <label><input type="checkbox" value="Swim"> Open-water swim</label>
+            <label><input type="checkbox" value="Paddle"> Paddle / SUP</label>
+            <label><input type="checkbox" value="Cycling"> Cycling</label>
+            <label><input type="checkbox" value="Obstacle/Fitness"> Obstacle / fitness</label>
+          </div>
+        </details>
+      </div>
+      <div class="prr-flab">Main distance
+        <details class="prr-ms" data-param="dist">
+          <summary class="dash-select"><span data-draw="ms_dist">—</span></summary>
+          <div class="prr-ms-menu" role="group" aria-label="Main distance">
+            <label><input type="checkbox" value="Kids/&lt;1.5K"> Kids / under 1.5K</label>
+            <label><input type="checkbox" value="&lt;5K"> Under 5K</label>
+            <label><input type="checkbox" value="5K"> 5K</label>
+            <label><input type="checkbox" value="6–9K"> 6–9K</label>
+            <label><input type="checkbox" value="10K"> 10K</label>
+            <label><input type="checkbox" value="11–20K"> 11–20K</label>
+            <label><input type="checkbox" value="Half (21K)"> Half marathon (21K)</label>
+            <label><input type="checkbox" value="22–41K"> 22–41K</label>
+            <label><input type="checkbox" value="Marathon (42K)"> Marathon (42K)</label>
+            <label><input type="checkbox" value="Ultra (43K+)"> Ultra (over 42K)</label>
+          </div>
+        </details>
+      </div>
+      <div class="prr-flab">Format
+        <details class="prr-ms" data-param="mod">
+          <summary class="dash-select"><span data-draw="ms_mod">—</span></summary>
+          <div class="prr-ms-menu" role="group" aria-label="Format">
+            <label><input type="checkbox" value="In-person"> In-person</label>
+            <label><input type="checkbox" value="Hybrid"> Hybrid (in-person + virtual option)</label>
+            <label><input type="checkbox" value="Virtual"> Virtual</label>
+          </div>
+        </details>
+      </div>
+      <button type="button" class="prr-btn" id="f-reset">Reset</button>
+    </div>
+    <div class="prr-range" id="date-range">
+      <div class="prr-range-head"><span>Dates</span><b data-draw="range_label">—</b></div>
+      <div class="prr-range-track">
+        <div class="prr-range-fill" id="range-fill"></div>
+        <input type="range" class="prr-range-in" id="r-from" min="0" max="46" step="1" value="0" aria-label="From month">
+        <input type="range" class="prr-range-in" id="r-to" min="0" max="46" step="1" value="46" aria-label="To month">
+      </div>
+      <div class="prr-range-ticks" aria-hidden="true"><span style="left:0%">2023</span><span style="left:26.09%">2024</span><span style="left:52.17%">2025</span><span style="left:78.26%">2026</span></div>
+    </div>
+    <p class="prr-fcount"><b data-draw="f_count">—</b> events match the filters. The year-labeled headline numbers follow race type, distance and format but keep their own years. A distance filter keeps events that include that distance (Lola Weekend counts under 5K, 10K and Half) and counts only finishes at it. Charts and the table follow every filter.</p>
+  </section>
+
+  <section id="kpis" class="prr-tiles">
+    <div class="prr-card" id="kpi-events">
+      <p class="prr-k">Events · Jan–Nov 2026</p>
+      <p class="prr-v" data-draw="k_ev">—</p>
+      <p class="prr-d"><span data-draw="k_evpct">—</span> vs Jan–Nov 2025 (<span data-draw="k_ev25">—</span>)</p>
+    </div>
+    <div class="prr-card" id="kpi-finishes">
+      <p class="prr-k">Race finishes · Jan–Nov 2026</p>
+      <p class="prr-v" data-draw="k_fin">—</p>
+      <p class="prr-d"><span data-draw="k_finpct">—</span> vs Jan–Nov 2025 (<span data-draw="k_fin25">—</span>)</p>
+    </div>
+    <div class="prr-card" id="kpi-median">
+      <p class="prr-k">Median finishers per race · 2025</p>
+      <p class="prr-v" data-draw="k_med">—</p>
+      <p class="prr-d">was <span data-draw="k_med23">—</span> in 2023</p>
+    </div>
+    <div class="prr-card" id="kpi-munis">
+      <p class="prr-k">Municipalities hosting · 2026</p>
+      <p class="prr-v" data-draw="k_mun">—</p>
+      <p class="prr-d">of 78 · was <span data-draw="k_mun23">—</span> in 2023</p>
+    </div>
+    <div class="prr-card" id="kpi-virtual">
+      <p class="prr-k">Virtual / hybrid events · 2026</p>
+      <p class="prr-v"><span data-draw="k_vir">—</span> / <span data-draw="k_hyb">—</span></p>
+      <p class="prr-d">tracked only since 2026</p>
+    </div>
+  </section>
+
+  <section class="prr-grid2">
+    <div class="prr-card" id="events-by-sport">
+      <h2 class="prr-h2">Events per year, by sport</h2>
+      <p class="prr-sub">2026 runs through Nov 29. Cycling covers road and mountain-bike races published on RaceResult and Speedhive.</p>
+      <div class="prr-seg prr-view" role="group" aria-label="Chart type">
+        <button type="button" class="prr-vbtn" data-chart="sport" data-view="bars" aria-pressed="true">Stacked bars</button>
+        <button type="button" class="prr-vbtn" data-chart="sport" data-view="lines" aria-pressed="false">Shaded lines</button>
+      </div>
+      <div class="prr-chart" data-draw="ch_sport"></div>
+      <div class="prr-legend" data-draw="lg_sport"></div>
+    </div>
+    <div class="prr-card" id="finishes-by-distance">
+      <h2 class="prr-h2">Race finishes per year, by distance</h2>
+      <p class="prr-sub">A finish is one person completing one race; someone who runs three races in a weekend counts three times.</p>
+      <div class="prr-seg prr-view" role="group" aria-label="Chart type">
+        <button type="button" class="prr-vbtn" data-chart="dist" data-view="bars" aria-pressed="false">Stacked bars</button>
+        <button type="button" class="prr-vbtn" data-chart="dist" data-view="lines" aria-pressed="true">Shaded lines</button>
+      </div>
+      <div class="prr-chart" data-draw="ch_dist"></div>
+      <div class="prr-legend" data-draw="lg_dist"></div>
+    </div>
+  </section>
+
+  <section class="prr-card" id="fun-facts">
+    <h2 class="prr-h2">Fun facts: who crosses the finish line</h2>
+    <p class="prr-sub">Based on <b data-draw="gf_cov">—</b> of finishes, the ones whose results list men and women separately. Follows the filters above.</p>
+    <div class="prr-facts">
+      <div class="prr-fact"><p class="prr-fact-n" data-draw="gf_share">—</p><p class="prr-fact-t">of all finishers are women.</p></div>
+      <div class="prr-fact"><p class="prr-fact-n" data-draw="gf_5k">—</p><p class="prr-fact-t">women in 5Ks, the island's most-run distance.</p></div>
+      <div class="prr-fact"><p class="prr-fact-n" data-draw="gf_half">—</p><p class="prr-fact-t">women in half marathons.</p></div>
+      <div class="prr-fact"><p class="prr-fact-n" data-draw="gf_tri">—</p><p class="prr-fact-t">women in triathlons.</p></div>
+      <div class="prr-fact"><p class="prr-fact-n" data-draw="gf_top">—</p><p class="prr-fact-t">women finished <b data-draw="gf_top_l">—</b>, the most at any single race.</p></div>
+      <div class="prr-fact"><p class="prr-fact-n" data-draw="gf_fem">—</p><p class="prr-fact-t">women at <b data-draw="gf_fem_l">—</b>, the most female field among races with 200+ finishers.</p></div>
+    </div>
+  </section>
+
+  <section class="prr-card" id="format-by-year">
+    <h2 class="prr-h2">In-person vs virtual events per year</h2>
+    <p class="prr-sub">Follows the race type and distance filters, not the format filter. MiCarreraPR only began publishing virtual results in 2026, so the empty virtual bars before 2026 mean no data, not no virtual races.</p>
+    <div class="prr-chart" data-draw="ch_mod"></div>
+    <div class="prr-legend" data-draw="lg_mod"></div>
+  </section>
+
+  <section class="prr-card" id="by-timer">
+    <h2 class="prr-h2">Events per year, by source site</h2>
+    <p class="prr-sub">Which results site each event came from. Every event MiCarreraPR timed counts under MiCarreraPR (its archive links results hosted on Sporthive and, since March 2026, RaceRecord). An event found on several sites counts once, with MiCarreraPR taking priority unless its copy was missing results or had over 10% fewer finishers. Speedhive is MyLaps' site for non-running timers. Every source is complete through November 2026.</p>
+    <div class="prr-chart" data-draw="ch_timer"></div>
+    <div class="prr-legend" data-draw="lg_timer"></div>
+  </section>
+
+  <section class="prr-card" id="monthly">
+    <h2 class="prr-h2">Events per month, year over year</h2>
+    <p class="prr-sub">One line per year, so you can compare the same month across years. 2026 ends in November.</p>
+    <div class="prr-chart" data-draw="ch_month" style="min-height:250px"></div>
+    <div class="prr-legend" data-draw="lg_month"></div>
+  </section>
+
+  <section class="prr-grid2">
+    <div class="prr-card" id="municipalities">
+      <h2 class="prr-h2">Where races happen</h2>
+      <p class="prr-sub">Top 15 municipalities by number of events, 2023–2026.</p>
+      <div class="prr-chart" data-draw="ch_muni" style="min-height:420px"></div>
+    </div>
+    <div class="prr-card" id="biggest">
+      <h2 class="prr-h2">Biggest races</h2>
+      <p class="prr-sub">One row per race distance: a weekend like Lola shows its 5K, 10K and 21K as separate races. Wheelchair and adaptive finishers count with their distance.</p>
+      <div class="prr-controls">
+        <select class="dash-select" data-draw="yearsel" aria-label="Year"></select>
+        <details class="prr-ms prr-ms-inline" data-param="tdist">
+          <summary class="dash-select"><span data-draw="ms_tdist">—</span></summary>
+          <div class="prr-ms-menu" role="group" aria-label="Race distance">
+            <label><input type="checkbox" value="Kids/&lt;1.5K"> Kids / under 1.5K</label>
+            <label><input type="checkbox" value="&lt;5K"> Under 5K</label>
+            <label><input type="checkbox" value="5K"> 5K</label>
+            <label><input type="checkbox" value="6–9K"> 6–9K</label>
+            <label><input type="checkbox" value="10K"> 10K</label>
+            <label><input type="checkbox" value="11–20K"> 11–20K</label>
+            <label><input type="checkbox" value="Half (21K)"> Half marathon (21K)</label>
+            <label><input type="checkbox" value="22–41K"> 22–41K</label>
+            <label><input type="checkbox" value="Marathon (42K)"> Marathon (42K)</label>
+            <label><input type="checkbox" value="Ultra (43K+)"> Ultra (over 42K)</label>
+            <label><input type="checkbox" value="Triathlon"> Triathlon</label>
+            <label><input type="checkbox" value="Duathlon"> Duathlon</label>
+            <label><input type="checkbox" value="Swim"> Open-water swim</label>
+            <label><input type="checkbox" value="Paddle"> Paddle / SUP</label>
+          </div>
+        </details>
+      </div>
+      <div class="prr-tablewrap">
+        <table class="prr-table">
+          <thead><tr><th>Date</th><th>Race</th><th>Distance</th><th>Municipality</th><th class="n">Finishes</th></tr></thead>
+          <tbody data-draw="tb_top"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="prr-card" id="race-search">
+    <h2 class="prr-h2">Find a race</h2>
+    <p class="prr-sub">Search any 2023–2026 event by name, town or timer. Search ignores the filters above.</p>
+    <input type="search" class="prr-search" id="race-q" placeholder="Try Lola, San Blas, Ponce, Tiempodellegada…" aria-label="Search races" autocomplete="off">
+    <div class="prr-results" data-draw="search_results"></div>
+  </section>
+
+  <details class="prr-notes" id="notes">
+    <summary>What's counted, and what isn't</summary>
+    <ul>
+      <li><b>Coverage:</b> every event published by MiCarreraPR (the island's largest timer: results on its own archive, on Sporthive until Feb 2026 and on RaceRecord since Mar 2026) plus any other Puerto Rico event timed with MyLaps chips and published on Sporthive/Speedhive, plus races published on RaceResult and RunSignup by other timers (Tiempodellegada, MiResultadoOnline, Official Results PR and others). Every source is complete through November 2026. Untimed fun runs are never included, so the totals are a floor, not a census.</li>
+      <li><b>Growth caveat:</b> part of the rise reflects MiCarreraPR timing a bigger share of the island's races each year, not only new races.</li>
+      <li><b>Event:</b> one real-world race day or weekend. Multi-day events (e.g. Lola Challenge Weekend) count once, with all their races. Duplicate uploads of the same event were merged.</li>
+      <li><b>Finishes:</b> people who crossed the finish line, summed over every distance at an event (wheelchair and adaptive categories included). Some events published results only as PDFs and show no finisher count.</li>
+      <li><b>Virtual / hybrid:</b> MiCarreraPR began publishing virtual results in 2026, so earlier years can't be compared. "Hybrid" means an in-person race that also offered a virtual option.</li>
+      <li><b>Pace:</b> average times are in the distances file but aren't charted, because Sporthive and RaceRecord compute averages differently (walkers, gun vs chip time), which would fake a trend across 2025→2026.</li>
+      <li><b>Known gap:</b> the first Toa Baja Maratón (Jan 12, 2025) isn't included; its results aren't on any of these sites.</li>
+      <li>Data scraped Nov 30 – Dec 1, 2026.</li>
+    </ul>
+  </details>
+</div>
+</div>
+
+<script>(function () {
+  window.PRR = {
+    fmt: d3.format(','),
+    pct: (v) => (v == null ? '—' : (v >= 0 ? '+' : '') + d3.format('.0%')(v)),
+    SPORTS: ['Running', 'Trail running', 'Triathlon', 'Duathlon', 'Swim', 'Paddle', 'Cycling', 'Obstacle/Fitness'],
+    BUCKETS: ['Kids/<1.5K', '<5K', '5K', '6–9K', '10K', '11–20K', 'Half (21K)', '22–41K', 'Marathon (42K)', 'Ultra (43K+)', 'Triathlon', 'Duathlon', 'Swim', 'Paddle', 'Cycling', 'Obstacle/Fitness', 'Unknown'],
+    year: null,
+    MODS: ['In-person', 'Hybrid', 'Virtual'],
+    modOf: (e) => (e.modality && e.modality.startsWith('Hybrid') ? 'Hybrid' : e.modality || 'In-person'),
+    has: (v, x) => (Array.isArray(v) ? v.length === 0 || v.includes(x) : !v || v === x),
+    hasDist: (v, e) => {
+      const picked = Array.isArray(v) ? v : v ? [v] : [];
+      if (!picked.length) return true;
+      const groups = String(e.distance_groups || e.main_distance || '').split('|');
+      return groups.some((g) => picked.includes(g));
+    },
+    finOf: (distances, p) => {
+      const picked = Array.isArray(p.dist) ? p.dist : p.dist ? [p.dist] : [];
+      if (!picked.length) return (e) => (e.finishers === null || e.finishers === '' ? null : +e.finishers);
+      const m = new Map();
+      for (const r of distances) if (picked.includes(r.distance_bucket)) m.set(r.event_uid, (m.get(r.event_uid) || 0) + (+r.finishers || 0));
+      return (e) => (m.has(e.event_uid) ? m.get(e.event_uid) : null);
+    },
+    MONTHS: [2023, 2024, 2025, 2026].flatMap((y) => Array.from({ length: y === 2026 ? 11 : 12 }, (_, i) => y + '-' + String(i + 1).padStart(2, '0'))),
+    inRange: (e, p) => { const ym = String(e.date || '').slice(0, 7); return (!p.from || ym >= p.from) && (!p.to || ym <= p.to); },
+    keep: (e, p, skip) => (skip === 'date' || PRR.inRange(e, p)) && PRR.has(p.sport, e.sport)
+      && (skip === 'dist' || PRR.hasDist(p.dist, e))
+      && (skip === 'mod' || PRR.has(p.mod, PRR.modOf(e))),
+  };
+
+  dash.calc('match_count', { inputs: ['events'], fn: (events) => { const p = dash.params(); return events.filter((e) => +e.year >= 2023 && PRR.keep(e, p)).length; } });
+
+  dash.calc('by_modality', {
+    inputs: ['events'],
+    fn: (events) => {
+      const p = dash.params();
+      const out = [];
+      for (const y of [2023, 2024, 2025, 2026]) {
+        const r = events.filter((e) => +e.year === y && PRR.keep(e, p, 'mod'));
+        for (const m of ['In-person', 'Hybrid', 'Virtual']) out.push({ year: y, modality: m, events: r.filter((e) => PRR.modOf(e) === m).length });
+      }
+      return out;
+    },
+  });
+
+  dash.calc('yearly', {
+    inputs: ['events', 'distances'],
+    fn: (events, distances) => {
+      const p = dash.params();
+      const fin = PRR.finOf(distances, p);
+      const ev = events.filter((e) => PRR.keep(e, p, 'date')).map((e) => ({ ...e, yr: +e.year, f: fin(e) })).filter((e) => e.yr >= 2023);
+      return [2023, 2024, 2025, 2026].map((y) => {
+        const r = ev.filter((e) => e.yr === y);
+        const timed = r.filter((e) => e.f > 0).map((e) => e.f).sort((a, b) => a - b);
+        const n = timed.length;
+        const mid = n ? (n % 2 ? timed[(n - 1) / 2] : (timed[n / 2 - 1] + timed[n / 2]) / 2) : null;
+        return {
+          year: y, events: r.length, timed_events: n,
+          finishes: timed.reduce((a, b) => a + b, 0), median_finishers: mid,
+          municipalities: new Set(r.map((e) => e.municipality).filter((m) => m && m !== 'Virtual')).size,
+          virtual: r.filter((e) => e.modality === 'Virtual').length,
+          hybrid: r.filter((e) => e.modality && e.modality.startsWith('Hybrid')).length,
+        };
+      });
+    },
+  });
+
+  dash.calc('ytd', {
+    inputs: ['events', 'distances'],
+    fn: (events, distances) => {
+      const p = dash.params();
+      const fin = PRR.finOf(distances, p);
+      return [2023, 2024, 2025, 2026].map((y) => {
+        const r = events.filter((e) => +e.year === y && +e.month <= 11 && PRR.keep(e, p, 'date'));
+        return { year: y, events: r.length, finishes: r.reduce((a, e) => a + (fin(e) || 0), 0) };
+      });
+    },
+  });
+
+  dash.calc('ytd_change', {
+    inputs: ['ytd'],
+    fn: (ytd) => {
+      const a = ytd.find((r) => r.year === 2025), b = ytd.find((r) => r.year === 2026);
+      return ['events', 'finishes'].map((m) => ({ metric: m, y2025: a[m], y2026: b[m], pct: a[m] ? b[m] / a[m] - 1 : null }));
+    },
+  });
+
+  dash.calc('by_sport', {
+    inputs: ['events'],
+    fn: (events) => {
+      const p = dash.params();
+      const out = [];
+      for (const y of [2023, 2024, 2025, 2026]) {
+        const r = events.filter((e) => +e.year === y && PRR.keep(e, p));
+        for (const s of [...new Set(r.map((e) => e.sport))]) out.push({ year: y, sport: s, events: r.filter((e) => e.sport === s).length });
+      }
+      return out;
+    },
+  });
+
+  dash.calc('by_dist', {
+    inputs: ['distances', 'events'],
+    fn: (distances, events) => {
+      const p = dash.params();
+      const ok = new Set(events.filter((e) => PRR.keep(e, p, 'dist')).map((e) => e.event_uid));
+      const m = new Map();
+      for (const r of distances) {
+        const y = +String(r.date).slice(0, 4);
+        if (y < 2023 || !ok.has(r.event_uid) || !PRR.has(p.dist, r.distance_bucket)) continue;
+        const k = y + '|' + r.distance_bucket;
+        m.set(k, (m.get(k) || 0) + (+r.finishers || 0));
+      }
+      return [...m].map(([k, v]) => ({ year: +k.split('|')[0], bucket: k.split('|')[1], finishes: v }));
+    },
+  });
+
+  dash.calc('monthly', {
+    inputs: ['events'],
+    fn: (events) => {
+      const p = dash.params();
+      const ev = events.filter((e) => PRR.keep(e, p));
+      const out = [];
+      for (const y of [2023, 2024, 2025, 2026]) for (let mo = 1; mo <= 12; mo++) {
+        const ym = y + '-' + String(mo).padStart(2, '0');
+        if ((y === 2026 && mo > 11) || (p.from && ym < p.from) || (p.to && ym > p.to)) continue;
+        out.push({ month: ym, year: y, mon: mo, events: ev.filter((e) => +e.year === y && +e.month === mo).length });
+      }
+      return out;
+    },
+  });
+
+  dash.calc('munis', {
+    inputs: ['events', 'distances'],
+    fn: (events, distances) => {
+      const p = dash.params();
+      const fin = PRR.finOf(distances, p);
+      const m = new Map();
+      for (const e of events) {
+        if (+e.year < 2023 || !e.municipality || e.municipality === 'Virtual' || !PRR.keep(e, p)) continue;
+        const o = m.get(e.municipality) || { municipality: e.municipality, events: 0, finishes: 0 };
+        o.events += 1; o.finishes += fin(e) || 0; m.set(e.municipality, o);
+      }
+      return [...m.values()].sort((a, b) => b.events - a.events || b.finishes - a.finishes).slice(0, 15);
+    },
+  });
+
+  dash.calc('gender_facts', {
+    inputs: ['distances', 'events'],
+    fn: (distances, events) => {
+      const p = dash.params();
+      const ev = new Map(events.filter((e) => +e.year >= 2023 && PRR.keep(e, p, 'dist')).map((e) => [e.event_uid, e]));
+      const rows = distances.filter((r) => ev.has(r.event_uid) && PRR.has(p.dist, r.distance_bucket));
+      const split = rows.filter((r) => r.men !== null && r.men !== '' && r.women !== null && r.women !== '' && (+r.men + +r.women) > 0);
+      const all = rows.reduce((a, r) => a + (+r.finishers || 0), 0);
+      const sum = (rs, k) => rs.reduce((a, r) => a + (+r[k] || 0), 0);
+      const share = (rs) => { const m = sum(rs, 'men'), w = sum(rs, 'women'); return m + w >= 50 ? w / (m + w) : null; };
+      const g = new Map();
+      for (const r of split) {
+        const k = r.event_uid + '|' + r.distance_bucket;
+        const o = g.get(k) || { name: r.event_name, year: String(r.date).slice(0, 4), men: 0, women: 0 };
+        o.men += +r.men; o.women += +r.women; g.set(k, o);
+      }
+      const races = [...g.values()];
+      const top = races.reduce((a, b) => (!a || b.women > a.women ? b : a), null);
+      const fem = races.filter((r) => r.men + r.women >= 200).reduce((a, b) => (!a || b.women / (b.men + b.women) > a.women / (a.men + a.women) ? b : a), null);
+      return [
+        { fact: 'coverage', value: all ? sum(split, 'finishers') / all : null, label: '' },
+        { fact: 'share', value: share(split), label: '' },
+        { fact: 'fivek', value: share(split.filter((r) => r.distance_bucket === '5K')), label: '' },
+        { fact: 'half', value: share(split.filter((r) => r.distance_bucket === 'Half (21K)')), label: '' },
+        { fact: 'tri', value: share(split.filter((r) => r.sport === 'Triathlon')), label: '' },
+        { fact: 'topwomen', value: top ? top.women : null, label: top ? (top.name.includes(top.year) ? top.name : top.name + ' ' + top.year) : '' },
+        { fact: 'mostfem', value: fem ? fem.women / (fem.men + fem.women) : null, label: fem ? (fem.name.includes(fem.year) ? fem.name : fem.name + ' ' + fem.year) : '' },
+      ];
+    },
+  });
+
+  dash.calc('by_timer', {
+    inputs: ['events'],
+    fn: (events) => {
+      const p = dash.params();
+      const out = [];
+      const srcOf = (e) => e.source_site || e.source || 'Unknown';
+      for (const y of [2023, 2024, 2025, 2026]) {
+        const r = events.filter((e) => +e.year === y && PRR.keep(e, p));
+        for (const t of [...new Set(r.map(srcOf))]) out.push({ year: y, source: t, events: r.filter((e) => srcOf(e) === t).length });
+      }
+      return out;
+    },
+  });
+
+  dash.calc('top_races', {
+    inputs: ['distances', 'events'],
+    fn: (distances, events) => {
+      const p = dash.params();
+      const evById = new Map(events.filter((e) => +e.year >= 2023 && PRR.keep(e, p, 'dist')).map((e) => [e.event_uid, e]));
+      const g = new Map();
+      for (const r of distances) {
+        const e = evById.get(r.event_uid);
+        if (!e || !(+r.finishers > 0)) continue;
+        const b = r.distance_bucket;
+        if (!PRR.has(p.dist, b) || !PRR.has(p.tdist, b)) continue;
+        if (p.tyear && String(r.date).slice(0, 4) !== String(p.tyear)) continue;
+        const k = r.event_uid + '|' + b;
+        const o = g.get(k) || { race_key: k, date: r.date, race: r.event_name, distance: b, municipality: e.municipality || '', finishes: 0 };
+        o.finishes += +r.finishers;
+        if (r.date < o.date) o.date = r.date;
+        g.set(k, o);
+      }
+      return [...g.values()].sort((a, b) => b.finishes - a.finishes).slice(0, 15);
+    },
+  });
+
+  dash.calc('race_search', {
+    inputs: ['events', 'distances'],
+    fn: (events, distances) => {
+      const norm = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+      const words = norm(dash.params().q).split(/\s+/).filter(Boolean);
+      if (!words.length) return [];
+      const hits = events.filter((e) => +e.year >= 2023 && words.every((w) => norm(e.event_name + ' ' + e.municipality + ' ' + e.location_raw + ' ' + e.timer + ' ' + e.source_site).includes(w)))
+        .sort((a, b) => String(b.date).localeCompare(String(a.date)));
+      const ids = new Set(hits.slice(0, 25).map((e) => e.event_uid));
+      const per = new Map();
+      for (const r of distances) {
+        if (!ids.has(r.event_uid)) continue;
+        const m = per.get(r.event_uid) || new Map();
+        m.set(r.distance_bucket, (m.get(r.distance_bucket) || 0) + (+r.finishers || 0));
+        per.set(r.event_uid, m);
+      }
+      return hits.slice(0, 25).map((e) => ({
+        event_uid: e.event_uid, date: e.date, name: e.event_name, municipality: e.municipality, sport: e.sport, modality: PRR.modOf(e),
+        finishers: e.finishers === '' || e.finishers == null ? null : +e.finishers,
+        men: e.men === '' || e.men == null ? null : +e.men, women: e.women === '' || e.women == null ? null : +e.women,
+        timer: e.timer, source: e.source_site || e.source,
+        distances: [...(per.get(e.event_uid) || new Map())].sort((a, b) => PRR.BUCKETS.indexOf(a[0]) - PRR.BUCKETS.indexOf(b[0])).map(([k, v]) => k + ': ' + PRR.fmt(v)).join(' · '),
+        total_matches: hits.length,
+      }));
+    },
+  });
+
+  dash.calc('years', { inputs: ['events'], fn: (events) => [...new Set(events.map((e) => +e.year).filter((y) => y >= 2023))].sort((a, b) => b - a).map((y) => ({ year: y })) });
+
+  // palette and theme
+  PRR.COLORS = d3.range(1, 13).map((i) => 'var(--prr-c' + i + ')');
+  PRR.PRIMARY = 'var(--prr-primary)';
+  PRR.yearColor = (yr) => 'var(--prr-y' + yr + ', var(--prr-primary))';
+  PRR.pick = null;
+  try { const s = localStorage.getItem('prr-mode'); if (s === 'light' || s === 'dark') PRR.pick = s; } catch (e) {}
+  PRR.isDark = () => { const el = document.querySelector('.prr'); return !!(el && el.classList.contains('prr-dark')); };
+  PRR.theme = () => {
+    const dark = PRR.pick === 'dark';
+    const changed = PRR.isDark() !== dark;
+    document.querySelectorAll('.prr').forEach((el) => el.classList.toggle('prr-dark', dark));
+    if (changed && window.dash) ['ch_sport', 'lg_sport', 'ch_dist', 'lg_dist', 'ch_mod', 'lg_mod', 'ch_timer', 'lg_timer'].forEach((n) => dash.draw(n));
+    document.querySelectorAll('.prr-mode').forEach((b) => b.setAttribute('aria-pressed', String((b.dataset.mode === 'dark') === dark)));
+  };
+  document.querySelectorAll('.prr-mode').forEach((b) => b.addEventListener('click', () => {
+    PRR.pick = b.dataset.mode;
+    try { localStorage.setItem('prr-mode', PRR.pick); } catch (e) {}
+    PRR.theme();
+  }));
+
+  PRR.tip = (el) => {
+    let t = el.querySelector('.prr-tip');
+    if (!t) { t = document.createElement('div'); t.className = 'prr-tip'; t.hidden = true; el.appendChild(t); }
+    return {
+      show(ev, lines) {
+        t.replaceChildren(...lines.map(([b, s]) => { const d = document.createElement('div'); if (b) { const bb = document.createElement('b'); bb.textContent = b; d.appendChild(bb); } if (s) d.appendChild(document.createTextNode((b ? ' ' : '') + s)); return d; }));
+        t.hidden = false;
+        const r = el.getBoundingClientRect();
+        let x = ev.clientX - r.left + 12; const y = ev.clientY - r.top + 12;
+        if (x + t.offsetWidth > r.width) x = Math.max(0, ev.clientX - r.left - t.offsetWidth - 12);
+        t.style.left = x + 'px'; t.style.top = y + 'px';
+      },
+      hide() { t.hidden = true; },
+    };
+  };
+
+  PRR.fail = (el, d) => {
+    if (d.status === 'error') { const p = document.createElement('p'); p.className = 'prr-err'; p.textContent = 'This data failed to load.'; el.replaceChildren(p); return true; }
+    if (d.status !== 'ok') { el.replaceChildren(); el.textContent = '—'; return true; }
+    return false;
+  };
+
+  PRR.SEQ_STOPS = {
+    light: ['#004B23', '#007200', '#38B000', '#70E000', '#9EF01A', '#CCFF33', '#B7C9B3'],
+    dark: ['#006400', '#008000', '#38B000', '#70E000', '#9EF01A', '#CCFF33', '#D9E4D7'],
+  };
+  PRR.seq = (n) => {
+    const stops = PRR.SEQ_STOPS[PRR.isDark() ? 'dark' : 'light'];
+    if (n <= 1) return [stops[0]];
+    return d3.quantize(d3.piecewise(d3.interpolateRgb, stops), n);
+  };
+  PRR.sportView = 'bars';
+  PRR.distView = 'lines';
+  PRR.byVolume = (rows, keyField, valueField, order) => {
+    const t = new Map();
+    rows.forEach((r) => t.set(r[keyField], (t.get(r[keyField]) || 0) + (+r[valueField] || 0)));
+    return order.filter((k) => t.has(k)).sort((a, b) => t.get(b) - t.get(a));
+  };
+
+  PRR.stacked = (el, rows, keyField, order, valueField, valueLabel, palette) => {
+    el.replaceChildren();
+    const keys = order.filter((k) => rows.some((r) => r[keyField] === k));
+    const years = [2023, 2024, 2025, 2026];
+    const wide = years.map((y) => { const o = { year: y }; keys.forEach((k) => { const r = rows.find((x) => x.year === y && x[keyField] === k); o[k] = r ? r[valueField] : 0; }); return o; });
+    const tot = (d) => keys.reduce((a, k) => a + d[k], 0);
+    const series = d3.stack().keys(keys)(wide);
+    const W = el.clientWidth || 320, H = 260, m = { t: 18, r: 8, b: 26, l: 8 };
+    const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', `${valueLabel} per year, 2023 to 2026, stacked by ${keyField}`);
+    const max = d3.max(wide, tot) || 1;
+    const yS = d3.scaleLinear().domain([0, max * 1.12]).range([H - m.b, m.t]);
+    const ticks = yS.ticks(4);
+    const labels = svg.append('g').selectAll('text').data(ticks).join('text').attr('class', 'prr-axis').attr('x', 0).attr('y', (t) => yS(t) + 4).text((t) => d3.format('~s')(t));
+    let lw = 0; labels.each(function () { lw = Math.max(lw, this.getComputedTextLength()); });
+    m.l = lw + 8;
+    svg.insert('g', ':first-child').selectAll('line').data(ticks).join('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', (t) => yS(t)).attr('y2', (t) => yS(t)).style('stroke', 'var(--cds-chart-grid)');
+    const xS = d3.scaleBand().domain(years).range([m.l, W - m.r]).padding(0.28);
+    const pal = palette || PRR.COLORS;
+    const col = (k) => pal[keys.indexOf(k) % pal.length];
+    const tip = PRR.tip(el);
+    svg.append('g').selectAll('g').data(series).join('g').style('fill', (s) => col(s.key)).style('stroke', 'var(--color-panel)').style('stroke-width', 1)
+      .selectAll('rect').data((s) => s.map((d) => ({ d, key: s.key }))).join('rect')
+      .attr('x', (o) => xS(o.d.data.year)).attr('width', xS.bandwidth())
+      .attr('y', (o) => yS(o.d[1])).attr('height', (o) => Math.max(0, yS(o.d[0]) - yS(o.d[1])))
+      .on('pointermove', (ev, o) => tip.show(ev, [[String(o.d.data.year) + (o.d.data.year === 2026 ? ' (to Nov 29)' : ''), ''], [o.key + ':', PRR.fmt(o.d.data[o.key])], ['Total:', PRR.fmt(tot(o.d.data))]]))
+      .on('pointerleave', () => tip.hide());
+    svg.append('g').selectAll('text').data(wide).join('text')
+      .attr('x', (d) => xS(d.year) + xS.bandwidth() / 2).attr('y', (d) => yS(tot(d)) - 5)
+      .attr('text-anchor', 'middle').style('fill', 'var(--color-fg)').style('font-size', 'var(--cds-font-size-caption)').style('font-family', 'var(--prr-body)')
+      .text((d) => (tot(d) >= 10000 ? d3.format('.3~s')(tot(d)).replace('k', 'K') : PRR.fmt(tot(d))));
+    svg.append('g').selectAll('text').data(years).join('text').attr('class', 'prr-axis')
+      .attr('x', (y) => xS(y) + xS.bandwidth() / 2).attr('y', H - 6).attr('text-anchor', 'middle').text((y) => (y === 2026 ? '2026*' : String(y)));
+    el.appendChild(el.querySelector('.prr-tip'));
+  };
+
+  PRR.lines = (el, rows, keyField, keys, valueField, valueLabel, palette) => {
+    el.replaceChildren();
+    const years = [2023, 2024, 2025, 2026];
+    const val = (k, y) => { const r = rows.find((x) => x.year === y && x[keyField] === k); return r ? +r[valueField] : 0; };
+    const W = el.clientWidth || 320, H = 260, m = { t: 18, r: 14, b: 26, l: 8 };
+    const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', `${valueLabel} per year, 2023 to 2026, one shaded line per ${keyField}`);
+    const max = d3.max(keys, (k) => d3.max(years, (y) => val(k, y))) || 1;
+    const yS = d3.scaleLinear().domain([0, max * 1.12]).range([H - m.b, m.t]);
+    const ticks = yS.ticks(4);
+    const labels = svg.append('g').selectAll('text').data(ticks).join('text').attr('class', 'prr-axis').attr('x', 0).attr('y', (t) => yS(t) + 4).text((t) => d3.format('~s')(t));
+    let lw = 0; labels.each(function () { lw = Math.max(lw, this.getComputedTextLength()); });
+    m.l = lw + 8;
+    svg.insert('g', ':first-child').selectAll('line').data(ticks).join('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', (t) => yS(t)).attr('y2', (t) => yS(t)).style('stroke', 'var(--cds-chart-grid)');
+    const xS = d3.scalePoint().domain(years).range([m.l + 18, W - m.r - 18]);
+    const col = (k) => palette[keys.indexOf(k) % palette.length];
+    let k0 = null;
+    const area = d3.area().x((y) => xS(y)).y0(yS(0)).y1((y) => yS(val(k0, y)));
+    const g = svg.append('g');
+    for (const k of keys) {
+      k0 = k;
+      g.append('path').attr('d', area(years)).style('fill', col(k)).style('fill-opacity', 0.16);
+      g.append('path').attr('d', d3.line().x((y) => xS(y)).y((y) => yS(val(k, y)))(years)).attr('fill', 'none').style('stroke', col(k)).attr('stroke-width', 2.25).attr('stroke-linejoin', 'round');
+      g.append('g').selectAll('circle').data(years).join('circle').attr('cx', (y) => xS(y)).attr('cy', (y) => yS(val(k, y))).attr('r', 3.25)
+        .style('fill', col(k)).style('stroke', 'var(--color-panel)').attr('stroke-width', 1.25);
+    }
+    svg.append('g').selectAll('text').data(years).join('text').attr('class', 'prr-axis').attr('x', (y) => xS(y)).attr('y', H - 6).attr('text-anchor', 'middle').text((y) => (y === 2026 ? '2026*' : String(y)));
+    const tip = PRR.tip(el);
+    const guide = svg.append('line').attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-reference)').attr('opacity', 0);
+    svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.l - m.r).attr('height', H - m.t - m.b).attr('fill', 'transparent')
+      .on('pointermove', (ev) => {
+        const [px] = d3.pointer(ev);
+        const y = years.reduce((a, b) => (Math.abs(xS(b) - px) < Math.abs(xS(a) - px) ? b : a));
+        guide.attr('x1', xS(y)).attr('x2', xS(y)).attr('opacity', 1);
+        tip.show(ev, [[String(y) + (y === 2026 ? ' (to Nov 29)' : ''), ''], ...keys.map((k) => [k + ':', PRR.fmt(val(k, y))])]);
+      })
+      .on('pointerleave', () => { tip.hide(); guide.attr('opacity', 0); });
+    el.appendChild(el.querySelector('.prr-tip'));
+  };
+
+  PRR.legend = (el, keys, colorOf) => {
+    el.replaceChildren(...keys.map((k, i) => { const s = document.createElement('span'); const sw = document.createElement('i'); sw.style.background = colorOf ? colorOf(k) : PRR.COLORS[i % PRR.COLORS.length]; s.append(sw, document.createTextNode(k)); return s; }));
+  };
+
+  // headline numbers
+  const cell = (id, where, field) => { const d = dash.data(id); if (d.status !== 'ok' || !d.data) return null; const r = d.data.find(where); return r ? r[field] : null; };
+  const txt = (name, id, where, field, f) => dash.draw(name, (el) => {
+    const d = dash.data(id);
+    if (d.status === 'loading') return;
+    el.classList.remove('dash-skeleton');
+    const v = cell(id, where, field);
+    el.textContent = v == null ? '—' : f(v);
+  });
+  const N = PRR.fmt;
+  const sh = (v) => (v >= 100000 ? d3.format('.3s')(v).replace('k', 'K') : PRR.fmt(Math.round(v)));
+  txt('ev23', 'yearly', (r) => r.year === 2023, 'events', N);
+  txt('ev25', 'yearly', (r) => r.year === 2025, 'events', N);
+  txt('fin23', 'yearly', (r) => r.year === 2023, 'finishes', N);
+  txt('fin25', 'yearly', (r) => r.year === 2025, 'finishes', N);
+  txt('ev26', 'ytd', (r) => r.year === 2026, 'events', N);
+  txt('ytdpct', 'ytd_change', (r) => r.metric === 'events', 'pct', PRR.pct);
+  txt('k_ev', 'ytd', (r) => r.year === 2026, 'events', N);
+  txt('k_ev25', 'ytd', (r) => r.year === 2025, 'events', N);
+  txt('k_fin', 'ytd', (r) => r.year === 2026, 'finishes', sh);
+  txt('k_fin25', 'ytd', (r) => r.year === 2025, 'finishes', sh);
+  txt('k_med', 'yearly', (r) => r.year === 2025, 'median_finishers', (v) => N(Math.round(v)));
+  txt('k_med23', 'yearly', (r) => r.year === 2023, 'median_finishers', (v) => N(Math.round(v)));
+  txt('k_mun', 'yearly', (r) => r.year === 2026, 'municipalities', N);
+  txt('k_mun23', 'yearly', (r) => r.year === 2023, 'municipalities', N);
+  txt('k_vir', 'yearly', (r) => r.year === 2026, 'virtual', N);
+  txt('k_hyb', 'yearly', (r) => r.year === 2026, 'hybrid', N);
+  for (const [name, metric] of [['k_evpct', 'events'], ['k_finpct', 'finishes']]) {
+    dash.draw(name, (el) => {
+      const v = cell('ytd_change', (r) => r.metric === metric, 'pct');
+      el.textContent = PRR.pct(v);
+      el.className = v == null ? '' : v >= 0 ? 'prr-up' : 'prr-down';
+    });
+  }
+
+  // charts
+  dash.draw('ch_sport', (el) => {
+    const d = dash.data('by_sport');
+    if (PRR.fail(el, d)) return;
+    const keys = PRR.byVolume(d.data, 'sport', 'events', PRR.SPORTS);
+    if (PRR.sportView === 'lines') PRR.lines(el, d.data, 'sport', keys, 'events', 'Events', PRR.seq(keys.length));
+    else PRR.stacked(el, d.data, 'sport', keys, 'events', 'Events', PRR.seq(keys.length));
+  });
+  dash.draw('lg_sport', (el) => {
+    const d = dash.data('by_sport');
+    if (d.status !== 'ok') { el.replaceChildren(); return; }
+    const keys = PRR.byVolume(d.data, 'sport', 'events', PRR.SPORTS), pal = PRR.seq(keys.length);
+    PRR.legend(el, keys, (k) => pal[keys.indexOf(k)]);
+  });
+  document.querySelectorAll('.prr-vbtn').forEach((b) => b.addEventListener('click', () => {
+    const c = b.dataset.chart || 'sport';
+    PRR[c + 'View'] = b.dataset.view;
+    document.querySelectorAll('.prr-vbtn[data-chart="' + c + '"]').forEach((o) => o.setAttribute('aria-pressed', String(o.dataset.view === PRR[c + 'View'])));
+    dash.draw('ch_' + c);
+  }));
+  dash.draw('ch_dist', (el) => {
+    const d = dash.data('by_dist');
+    if (PRR.fail(el, d)) return;
+    const keys = PRR.byVolume(d.data, 'bucket', 'finishes', PRR.BUCKETS);
+    if (PRR.distView === 'bars') PRR.stacked(el, d.data, 'bucket', keys, 'finishes', 'Finishes', PRR.seq(keys.length));
+    else PRR.lines(el, d.data, 'bucket', keys, 'finishes', 'Finishes', PRR.seq(keys.length));
+  });
+  dash.draw('lg_dist', (el) => {
+    const d = dash.data('by_dist');
+    if (d.status !== 'ok') { el.replaceChildren(); return; }
+    const keys = PRR.byVolume(d.data, 'bucket', 'finishes', PRR.BUCKETS), pal = PRR.seq(keys.length);
+    PRR.legend(el, keys, (k) => pal[keys.indexOf(k)]);
+  });
+
+  PRR.modPal = (keys) => { const base = keys.filter((k) => k !== 'Hybrid'), s = PRR.seq(base.length); return keys.map((k) => (k === 'Hybrid' ? 'var(--prr-hl)' : s[base.indexOf(k)])); };
+  dash.draw('ch_mod', (el) => {
+    const d = dash.data('by_modality');
+    if (PRR.fail(el, d)) return;
+    const keys = PRR.byVolume(d.data, 'modality', 'events', PRR.MODS);
+    PRR.stacked(el, d.data, 'modality', keys, 'events', 'Events', PRR.modPal(keys));
+  });
+  dash.draw('lg_mod', (el) => {
+    const d = dash.data('by_modality');
+    if (d.status !== 'ok') { el.replaceChildren(); return; }
+    const keys = PRR.byVolume(d.data, 'modality', 'events', PRR.MODS), pal = PRR.modPal(keys);
+    PRR.legend(el, keys, (k) => pal[keys.indexOf(k)]);
+  });
+
+  const timerOrder = (rows) => { const t = new Map(); rows.forEach((r) => t.set(r.source, (t.get(r.source) || 0) + r.events)); return [...t].sort((a, b) => b[1] - a[1]).map(([k]) => k); };
+  dash.draw('ch_timer', (el) => {
+    const d = dash.data('by_timer');
+    if (PRR.fail(el, d)) return;
+    const keys = timerOrder(d.data);
+    PRR.stacked(el, d.data, 'source', keys, 'events', 'Events', PRR.seq(keys.length));
+  });
+  dash.draw('lg_timer', (el) => {
+    const d = dash.data('by_timer');
+    if (d.status !== 'ok') { el.replaceChildren(); return; }
+    const keys = timerOrder(d.data), pal = PRR.seq(keys.length);
+    PRR.legend(el, keys, (k) => pal[keys.indexOf(k)]);
+  });
+
+  // fun facts
+  const gf = (fact, field) => { const d = dash.data('gender_facts'); if (d.status !== 'ok' || !d.data) return null; const r = d.data.find((x) => x.fact === fact); return r ? r[field] : null; };
+  const pct0 = d3.format('.0%');
+  for (const [name, fact, fmt] of [['gf_cov', 'coverage', pct0], ['gf_share', 'share', pct0], ['gf_5k', 'fivek', pct0], ['gf_half', 'half', pct0], ['gf_tri', 'tri', pct0], ['gf_top', 'topwomen', (v) => PRR.fmt(v)], ['gf_fem', 'mostfem', pct0]]) {
+    dash.draw(name, (el) => { const v = gf(fact, 'value'); el.textContent = v == null ? '—' : fmt(v); });
+  }
+  dash.draw('gf_top_l', (el) => { el.textContent = gf('topwomen', 'label') || '—'; });
+  dash.draw('gf_fem_l', (el) => { el.textContent = gf('mostfem', 'label') || '—'; });
+
+  dash.draw('f_count', (el) => { const d = dash.data('match_count'); el.textContent = d.status === 'ok' && d.data != null ? PRR.fmt(d.data) : '—'; });
+
+  // filters
+  const asList = (v) => (Array.isArray(v) ? v : v ? [v] : []);
+  const syncFilters = () => {
+    const p = dash.params();
+    document.querySelectorAll('.prr-ms').forEach((ms) => {
+      const picked = asList(p[ms.dataset.param]);
+      ms.querySelectorAll('input[type=checkbox]').forEach((cb) => { cb.checked = picked.includes(cb.value); });
+    });
+  };
+  document.querySelectorAll('.prr-ms').forEach((ms) => {
+    ms.addEventListener('change', () => {
+      const vals = [...ms.querySelectorAll('input[type=checkbox]')].filter((cb) => cb.checked).map((cb) => cb.value);
+      dash.setParams({ [ms.dataset.param]: vals });
+    });
+  });
+  document.addEventListener('click', (ev) => {
+    document.querySelectorAll('.prr-ms').forEach((ms) => { if (ms.open && !ms.contains(ev.target)) ms.open = false; });
+  });
+  const M = PRR.MONTHS, last = M.length - 1;
+  const paintFill = (a, b) => document.querySelectorAll('#range-fill').forEach((f) => { f.style.left = (a / last) * 100 + '%'; f.style.right = (100 - (b / last) * 100) + '%'; });
+  const syncRange = () => {
+    const p = dash.params();
+    const a = Math.max(0, M.indexOf(p.from)), bi = M.indexOf(p.to), b = bi < 0 ? last : bi;
+    document.querySelectorAll('#r-from').forEach((i) => { if (document.activeElement !== i) i.value = a; });
+    document.querySelectorAll('#r-to').forEach((i) => { if (document.activeElement !== i) i.value = b; });
+    paintFill(a, b);
+  };
+  let rangeFrame = 0;
+  const onRange = (which) => () => {
+    const from = document.querySelector('#r-from'), to = document.querySelector('#r-to');
+    if (!from || !to) return;
+    let a = +from.value, b = +to.value;
+    if (a > b) { if (which === 'from') { a = b; from.value = a; } else { b = a; to.value = b; } }
+    paintFill(a, b);
+    cancelAnimationFrame(rangeFrame);
+    rangeFrame = requestAnimationFrame(() => dash.setParams({ from: M[a], to: M[b] }));
+  };
+  document.querySelectorAll('#r-from').forEach((i) => i.addEventListener('input', onRange('from')));
+  document.querySelectorAll('#r-to').forEach((i) => i.addEventListener('input', onRange('to')));
+  document.querySelectorAll('#r-from').forEach((i) => i.addEventListener('pointerdown', () => { i.style.zIndex = 2; document.querySelectorAll('#r-to').forEach((t) => { t.style.zIndex = 1; }); }));
+  document.querySelectorAll('#r-to').forEach((i) => i.addEventListener('pointerdown', () => { i.style.zIndex = 2; document.querySelectorAll('#r-from').forEach((t) => { t.style.zIndex = 1; }); }));
+
+  dash.draw('range_label', (el) => {
+    const p = dash.params();
+    const f = d3.utcFormat('%b %Y'), parse = d3.utcParse('%Y-%m');
+    const a = parse(p.from || M[0]), b = parse(p.to || M[last]);
+    el.textContent = a && b ? (+a === +b ? f(a) : f(a) + ' – ' + f(b)) : '—';
+  });
+
+  document.querySelectorAll('#f-reset').forEach((b) => b.addEventListener('click', () => { dash.resetParams(); syncFilters(); syncRange(); }));
+  dash.onData(() => { PRR.theme(); syncFilters(); syncRange(); });
+
+  const LABELS = {
+    sport: ['All race types', { Running: 'Road running', Swim: 'Open-water swim', Paddle: 'Paddle / SUP', 'Obstacle/Fitness': 'Obstacle / fitness' }],
+    dist: ['All distances', { 'Kids/<1.5K': 'Kids', '<5K': 'Under 5K', 'Half (21K)': 'Half', 'Marathon (42K)': 'Marathon', 'Ultra (43K+)': 'Ultra' }],
+    mod: ['All formats', {}],
+    tdist: ['All distances', { 'Kids/<1.5K': 'Kids', '<5K': 'Under 5K', 'Half (21K)': 'Half', 'Marathon (42K)': 'Marathon', 'Ultra (43K+)': 'Ultra', Swim: 'Swim', Paddle: 'Paddle' }],
+  };
+  for (const key of ['sport', 'dist', 'mod', 'tdist']) {
+    dash.draw('ms_' + key, (el) => {
+      const picked = asList(dash.params()[key]);
+      const [all, names] = LABELS[key];
+      el.textContent = picked.length === 0 ? all : picked.length <= 2 ? picked.map((v) => names[v] || v).join(', ') : picked.length + ' selected';
+    });
+  }
+
+  dash.draw('ch_month', (el) => {
+    const d = dash.data('monthly');
+    if (PRR.fail(el, d)) return;
+    el.replaceChildren();
+    const years = [...new Set(d.data.map((r) => r.year))].sort();
+    if (!years.length) { const p0 = document.createElement('p'); p0.className = 'prr-sub'; p0.textContent = 'No months in the selected range.'; el.appendChild(p0); return; }
+    const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    const W = el.clientWidth || 320, H = 250, m = { t: 12, r: 12, b: 24, l: 30 };
+    const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Events per month, one line per year, ' + years.join(', '));
+    const x = d3.scalePoint().domain(d3.range(1, 13)).range([m.l, W - m.r]).padding(0.3);
+    const y = d3.scaleLinear().domain([0, (d3.max(d.data, (r) => r.events) || 1) * 1.1]).nice().range([H - m.b, m.t]);
+    svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickSize(-(W - m.l - m.r))).call((g) => g.select('.domain').remove());
+    const step = W < 420 ? 2 : 1;
+    svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues(d3.range(1, 13).filter((i) => (i - 1) % step === 0)).tickFormat((i) => MON[i - 1]));
+    for (const yr of years) {
+      const rows = d.data.filter((r) => r.year === yr).sort((a, b) => a.mon - b.mon);
+      svg.append('path').datum(rows).attr('fill', 'none').style('stroke', PRR.yearColor(yr)).attr('stroke-width', yr === years[years.length - 1] ? 2.5 : 1.75)
+        .attr('d', d3.line().x((r) => x(r.mon)).y((r) => y(r.events)));
+      svg.append('g').selectAll('circle').data(rows).join('circle').attr('cx', (r) => x(r.mon)).attr('cy', (r) => y(r.events)).attr('r', 2.5).style('fill', PRR.yearColor(yr));
+    }
+    const tip = PRR.tip(el);
+    const guide = svg.append('line').attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-reference)').attr('opacity', 0);
+    svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.l - m.r).attr('height', H - m.t - m.b).attr('fill', 'transparent')
+      .on('pointermove', (ev) => {
+        const [px] = d3.pointer(ev);
+        const mon = d3.range(1, 13).reduce((a, b) => (Math.abs(x(b) - px) < Math.abs(x(a) - px) ? b : a));
+        guide.attr('x1', x(mon)).attr('x2', x(mon)).attr('opacity', 1);
+        tip.show(ev, [[MON[mon - 1], ''], ...years.map((yr) => { const r = d.data.find((q) => q.year === yr && q.mon === mon); return [yr + ':', r ? PRR.fmt(r.events) : '—']; })]);
+      })
+      .on('pointerleave', () => { tip.hide(); guide.attr('opacity', 0); });
+  });
+  dash.draw('lg_month', (el) => {
+    const d = dash.data('monthly');
+    if (d.status !== 'ok' || !d.data) { el.replaceChildren(); return; }
+    PRR.legend(el, [...new Set(d.data.map((r) => r.year))].sort().map(String), (k) => PRR.yearColor(k));
+  });
+
+  // race search
+  let qTimer = 0;
+  document.querySelectorAll('#race-q').forEach((i) => i.addEventListener('input', () => {
+    clearTimeout(qTimer);
+    qTimer = setTimeout(() => dash.setParams({ q: i.value }), 200);
+  }));
+  dash.draw('search_results', (el) => {
+    const d = dash.data('race_search');
+    if (d.status === 'error') { const p = document.createElement('p'); p.className = 'prr-err'; p.textContent = 'This data failed to load.'; el.replaceChildren(p); return; }
+    if (d.status !== 'ok' || !d.data) { el.replaceChildren(); return; }
+    const msg = (t) => { const p = document.createElement('p'); p.className = 'prr-sub'; p.style.margin = '0'; p.textContent = t; return p; };
+    if (!String(dash.params().q || '').trim()) { el.replaceChildren(); return; }
+    if (!d.data.length) { el.replaceChildren(msg('No races match that search.')); return; }
+    const total = d.data[0].total_matches;
+    const head = msg(total > d.data.length ? `${PRR.fmt(total)} races match; showing the newest ${d.data.length}.` : `${PRR.fmt(total)} race${total === 1 ? '' : 's'} match.`);
+    const fmtDate = (s) => { const dt = d3.utcParse('%Y-%m-%d')(s); return dt ? d3.utcFormat('%b %-d, %Y')(dt) : s; };
+    el.replaceChildren(head, ...d.data.map((e) => {
+      const card = document.createElement('div'); card.className = 'prr-hit';
+      const nm = document.createElement('p'); nm.className = 'prr-hit-name'; nm.textContent = e.name;
+      const meta = document.createElement('p'); meta.className = 'prr-hit-meta';
+      meta.textContent = [fmtDate(e.date), e.municipality || '—', e.sport === 'Running' ? 'Road running' : e.sport, e.modality !== 'In-person' ? e.modality : null, 'Timer: ' + (e.timer === 'Timer not named (RaceResult)' ? 'not named' : e.timer), 'Source: ' + e.source].filter(Boolean).join(' · ');
+      const dist = document.createElement('p'); dist.className = 'prr-hit-dist';
+      if (e.distances) { const b = document.createElement('b'); b.textContent = e.distances; dist.appendChild(b); } else dist.textContent = 'No per-distance results published';
+      if (e.men != null && e.women != null && e.men + e.women > 0) dist.append(document.createTextNode(` · ${PRR.fmt(e.women)} women, ${PRR.fmt(e.men)} men (${d3.format('.0%')(e.women / (e.men + e.women))} women)`));
+      const fin = document.createElement('div'); fin.className = 'prr-hit-fin';
+      const n = document.createElement('p'); n.className = 'n'; n.textContent = e.finishers ? PRR.fmt(e.finishers) : '—';
+      const l = document.createElement('p'); l.className = 'l'; l.textContent = 'finishes';
+      fin.append(n, l);
+      card.append(nm, fin, meta, dist);
+      return card;
+    }));
+  });
+
+  dash.draw('ch_muni', (el) => {
+    const d = dash.data('munis');
+    if (PRR.fail(el, d)) return;
+    el.replaceChildren();
+    const rows = d.data;
+    const W = el.clientWidth || 320, bh = 26, H = rows.length * bh + 6;
+    const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Top 15 municipalities by number of events, 2023 to 2026');
+    const lab = svg.append('g').selectAll('text').data(rows).join('text').attr('class', 'prr-axis').attr('y', (r, i) => i * bh + bh / 2 + 4).text((r) => r.municipality);
+    let lw = 0; lab.each(function () { lw = Math.max(lw, this.getComputedTextLength()); });
+    lab.attr('x', lw).attr('text-anchor', 'end');
+    const x = d3.scaleLinear().domain([0, d3.max(rows, (r) => r.events) || 1]).range([0, Math.max(40, W - lw - 50)]);
+    const tip = PRR.tip(el);
+    svg.append('g').selectAll('rect').data(rows).join('rect').attr('x', lw + 8).attr('y', (r, i) => i * bh + 5).attr('height', bh - 10)
+      .attr('width', (r) => x(r.events)).attr('rx', 2).style('fill', (r, i) => (i === 0 ? 'var(--prr-hl)' : PRR.PRIMARY))
+      .on('pointermove', (ev, r) => tip.show(ev, [[r.municipality, ''], ['Events:', PRR.fmt(r.events)], ['Finishes:', PRR.fmt(r.finishes)]]))
+      .on('pointerleave', () => tip.hide());
+    svg.append('g').selectAll('text').data(rows).join('text').attr('x', (r) => lw + 12 + x(r.events)).attr('y', (r, i) => i * bh + bh / 2 + 4)
+      .style('fill', 'var(--color-fg)').style('font-size', 'var(--cds-font-size-caption)').style('font-family', 'var(--prr-body)').text((r) => PRR.fmt(r.events));
+    el.appendChild(el.querySelector('.prr-tip'));
+  });
+
+  dash.draw('yearsel', (sel) => {
+    const g = dash.data('years');
+    const opts = g.status === 'ok' ? g.data.map((r) => new Option(String(r.year), String(r.year))) : [];
+    sel.replaceChildren(new Option('All years', ''), ...opts);
+    sel.value = dash.params().tyear || '';
+    sel.onchange = () => dash.setParams({ tyear: sel.value || '' });
+  });
+
+  dash.draw('tb_top', (tb) => {
+    const d = dash.data('top_races');
+    if (d.status === 'error') { const tr = document.createElement('tr'); const td = document.createElement('td'); td.colSpan = 5; td.className = 'prr-err'; td.textContent = 'This data failed to load.'; tr.appendChild(td); tb.replaceChildren(tr); return; }
+    if (d.status !== 'ok' || !d.data) { tb.replaceChildren(); return; }
+    if (!d.data.length) { const tr = document.createElement('tr'); const td = document.createElement('td'); td.colSpan = 5; td.className = 'prr-sub'; td.textContent = 'No races match these filters.'; tr.appendChild(td); tb.replaceChildren(tr); return; }
+    tb.replaceChildren(...d.data.map((e, i) => {
+      const tr = document.createElement('tr');
+      if (i === 0) tr.className = 'prr-hl-row';
+      const dt = d3.utcParse('%Y-%m-%d')(e.date);
+      for (const [v, cls] of [[dt ? d3.utcFormat('%b %-d, %Y')(dt) : e.date, ''], [e.race, ''], [e.distance, ''], [e.municipality || '—', ''], [PRR.fmt(e.finishes), 'n']]) {
+        const td = document.createElement('td'); td.textContent = v; if (cls) td.className = cls; tr.appendChild(td);
+      }
+      return tr;
+    }));
+  });
+
+  // redraw charts when the container width changes
+  let rz = 0;
+  window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => dash.setParams({}), 200); });
+})();
+</script>

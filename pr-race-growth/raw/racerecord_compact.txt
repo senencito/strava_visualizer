@@ -1,0 +1,628 @@
+EV
+6065|5k Pepito Marrero 2025|11/2/2025|San Juan, PR
+6067|5k Pepito Marrero|11/2/2025|San Juan, PR
+6897|Bravura 5k|11/29/2026|Isabela, PR
+6898|5k de los Santos Inocentes|11/29/2026|Hatillo, PR
+6888|32da Edición - Medio Maratón Che Márquez|11/28/2026|Toa Baja, PR
+6895|Hacienda San Jose Turkey Race|11/28/2026|Caguas, PR
+6893|Christmas by the Sea 5k|11/28/2026|Camuy, PR
+6894|10k: Da Gracias|11/28/2026|San Juan, PR
+6892|Turkey Run Puerto Rico|11/26/2026|San Juan, PR
+6891|5K Happy Thanks Run 2026|11/26/2026|Santa Isabel, PR
+6886|5k El Mago Foundation|11/22/2026|Bayamón, PR
+6877|Manatí Half Marathon & 5k Fun Run 2026|11/22/2026|Manatí, PR
+6882|Selectos 5k Carrera del Pavo|11/22/2026|Lajas, PR
+6883|Explosivas 5k|11/22/2026|Aguadilla, PR
+6885|5k Corriendo con Propósito|11/22/2026|Isabela, PR
+6880|5k De la Salud|11/21/2026|Castaner
+6878|1er 5k Ciegos con Visión|11/21/2026|San Juan, PR
+6879|2da Edición - 5k Nueva Mujer|11/21/2026|Cayey, PR
+6881|1st 5K - Porsche Lovers Foundation|11/21/2026|Salinas, PR
+6873|5k Lajas Coop|11/15/2026|Lajas, PR
+6870|1era Edición 4.5Kfe|11/15/2026|Ciales, PR
+6871|Carrera PI (π) C3TEC 2026|11/15/2026|Caguas
+6872|5k Pepito Marrero 2026|11/15/2026|San Juan, PR
+6862|Adopta un Atleta de la Fundacion JJ Barea Challenge|11/14/2026|San Juan, PR
+6869|5k Kanela Coffee Glow Run|11/14/2026|Juana Diaz, PR
+6863|Encaminada 5k por la Diabetes 2026|11/14/2026|San Juan, PR
+6865|2 Millas Parcelas Vazquez|11/14/2026|Salinas, PR
+6867|5k Corre y Recicla|11/14/2026|Hatillo, PR
+6868|3K Canino Neon|11/14/2026|Coamo, PR
+6864|5k Kilómetros de Esperanza|11/14/2026|Trujillo Alto, PR
+6860|5k & 2k Amgen|11/12/2026|Juncos, PR
+6859|5k Veterans Day Run|11/11/2026|Coamo, PR
+6857|5k Corriendo por la Egida 2026|11/7/2026|Juncos, PR
+6772|LOLA Challenge Weekend|11/6/2026|San Juan, PR
+6852|5K del Distrito Capitolino 2026|11/4/2026|San Juan, PR
+6846|TRIALO DE DORADO|11/1/2026|Dorado
+6849|Sunset Rincon|11/1/2026|Rincon
+6848|2da Edición - 5k Dulce Valentia|11/1/2026|Yabucoa, PR
+6850|10k Modesto Carrion|11/1/2026|Juncos, PR
+6844|5k Clase Dynasty 2027|11/1/2026|Salinas, PR
+6845|3k Horror Run|10/31/2026|Santa Isabel, PR
+6847|5k Halloween Trialfesta|10/31/2026|Bayamon
+6843|Nightmare Brusi Beach 5k|10/31/2026|Camuy, PR
+6826|5k Base Ramey|10/25/2026|Aguadilla
+6827|5k Palo Blanco|10/25/2026|Rio Grande, PR
+6829|5k Prosigo a la Meta 2026|10/25/2026|Ciales, PR
+6821|5k Corre, Inspira y Transforma Vidas|10/24/2026|Vega Alta, PR
+6822|5k Explosivo Run|10/24/2026|Moca, PR
+6825|5K Trail Siempre Saludable - Ciales|10/24/2026|Ciales, PR
+6807|36 Edicion  5k Arrecostao|10/18/2026|Trujillo Alto, PR
+6808|5k La Tierra es Nuestra - 4ta Edición|10/18/2026|San Juan, PR
+6809|5K ALBIZU|10/18/2026|San Juan, PR
+6812|5K Fajardo Lucha Contra el Cancer|10/18/2026|Fajardo
+6810|1ra Edición 10k El Criollo|10/18/2026|Caguas, PR
+6811|5k Run Challenge 2026|10/18/2026|Aguadilla, PR
+6803|1er 5k Colegio Perpetuo Socorro|10/17/2026|Salinas, PR
+6805|5k Run For Hope 2026|10/17/2026|Añasco, PR
+6804|2do 5k de Sanidad Interior|10/17/2026|Villalba
+6794|5k de la Raza|10/11/2026|Añasco, PR
+6795|58va Edición - Medio Maratón de Puerto Rico|10/11/2026|Villalba, PR
+6792|5k CrediCoop San Blas|10/10/2026|Coamo, PR
+6793|5k Team Genesis|10/10/2026|Ciales, PR
+6769|10K DEL PUENTE EN YABUCOA Y 5K FUN RUN|10/4/2026|YABUCOA
+6785|10k San Francisco de Asis|10/4/2026|Aguada
+6782|Formula Fun 5k|10/4/2026|Gurabo, PR
+6783|Eternal 5k|10/4/2026|Isabela, PR
+6780|1ra Edición Eliasib 5k|10/4/2026|Guayama, PR
+6779|5k del Reloj de Puerto Rico|10/3/2026|Aibonito, PR
+6773|2da Edición - 5k Glow Pink "Brilla Por La Vida"|10/2/2026|Salinas, PR
+6757|10k & 5k Fun Run el Ajoguillo|9/27/2026|Coamo
+6755|5k Construye Tu Ruta|9/27/2026|San Juan, PR
+6756|3k Te Quiero en Mi Futuro|9/27/2026|Villalba, PR
+6753|5k por Alyra 2026|9/26/2026|Vega Alta, PR
+6742|Trialo Ciudad del Encanto|9/20/2026|Aguadilla
+6743|27ma Edición 10k Domingo Apellaniz|9/20/2026|Cataño, PR
+6744|3k Marcando Huellas|9/20/2026|Santa Isabel, PR
+6745|5k Iglesia Evangelica|9/20/2026|Caguas, PR
+6739|Nado 360 Aguadilla|9/19/2026|Aguadilla, PR
+6740|La Ola 5k 2026|9/19/2026|Fajardo, PR
+6741|Encanto Challenge Weekend - 5k|9/19/2026|Aguadilla, PR
+6723|5k Juntos Avanzamos por la Salud Renal|9/13/2026|San Sebastian, PR
+6726|11mo Dúalo Valerosos|9/13/2026|Ciales, PR
+6728|5k & 10k Fuerza y Esperanza|9/13/2026|Aguadilla, PR
+6729|5k Fundacion Becas, Pasion y Logros|9/13/2026|Guayama, PR
+6719|All in 5k|9/12/2026|Lajas, PR
+6721|FIT2 RUN X BROOKS IN PR|9/12/2026|Cabo Rojo, PR
+6722|5k Transformando Vidas 2026|9/12/2026|Caguas, PR
+6724|2da Edicion 5k de los Abuelos|9/12/2026|Mayaguez, PR
+6707|FIT2 RUN X BROOKS IN PR|9/9/2026|Carolina, PR
+6698|5k Fundacion Fredo Vega|9/6/2026|Salina
+6695|Pisando Fuerte|9/6/2026|Aguada, PR
+6697|10k Hector Papo Diaz|9/6/2026|Villalba, PR
+6694|5k Por Ti|9/6/2026|Toa Baja
+6699|Festival Misionero y Caminatón ¡Viva Loíza! 5K|9/6/2026|Loíza, PR
+6686|TRI LOLA|9/5/2026|Guanica, PR
+6688|Run and Fly|9/5/2026|Fajardo, PR
+6690|5k Pastoreo|9/5/2026|Dorado, PR
+6691|3k Por Ellos 2026|9/5/2026|Juana Díaz, PR
+6674|5k Santa Rosa de Lima|8/30/2026|Rincón, PR
+6673|Las 16 millas de Sabrina|8/30/2026|Toa Baja, PR
+6661|Corre o Camínalo con Sharky 5K - Tiburones de Aguadilla|8/23/2026|Aguadilla, PR
+6664|5k Knockout Cancer|8/23/2026|Fajardo, PR
+6660|5k Pabellon de la Fama del Deporte Santa Isabelino|8/23/2026|Santa Isabel, PR
+6658|21k Trailfesta|8/22/2026|Bayamon, PR
+6659|8k Vive|8/22/2026|San Juan, PR
+6640|8k Lola|8/16/2026|Ponce, PR
+6637|Sunset Aguada|8/15/2026|Aguada, PR
+6638|Coqui Dorado 5k|8/15/2026|Cayey, PR
+6611|5K Puente Blanco|8/9/2026|Quebradillas, PR
+6612|Garnier Green Road 5k 2026|8/8/2026|Dorado, PR
+6610|SURVIVOR 5K|8/8/2026|San Juan, PR
+6596|5k Parranda los Nietos de Papa|8/2/2026|San Sebastian, PR
+6593|5k Hunga Maldonado|8/2/2026|Villalba, PR
+6595|10k Isla Run Trip Canovanas|8/2/2026|Canóvanas, PR
+6594|5k Por la Salud 2026|8/2/2026|San Juan, PR
+6591|5k Acrosport|8/1/2026|Hatillo, PR
+6575|5k Pachanga Fest|7/26/2026|Dorado, PR
+6583|5k Sal|7/26/2026|Luquillo, PR
+6581|5k Running VIP - El Tony de Corozal|7/26/2026|Corozal, PR
+6570|10K La Constitución Edición 40|7/25/2026|Coamo, PR
+6574|Carrera 12K El Gigante 2026|7/25/2026|Adjuntas, PR
+6562|5K  Carrera de la Fe|7/19/2026|Luquillo, PR
+6559|10k Festival del Mojo Isleño 2026|7/19/2026|Salinas, PR
+6560|Cruce de Nado 2026|7/19/2026|Catano, PR
+6556|Christmas in July 8k|7/18/2026|Aguada, PR
+6532|Tri Cataño 2026|7/12/2026|Cataño, PR
+6530|5k The Kingdon|7/12/2026|Dorado, PR
+6531|5k CIES Puerto Rico|7/12/2026|Mayaguez, PR
+6529|5k Centro Buen Pastor|7/12/2026|Caguas, PR
+6534|8k La Cima De El Yunque 2026 (2da Edicion)|7/12/2026|Rio Grande, PR
+6522|La Isla Run Trip Los Tubos Manati|7/11/2026|Manati, PR
+6533|5k Aguas Termales 2026|7/11/2026|Coamo
+6526|10k Virgen del Carmen 2026|7/11/2026|Hatillo, PR
+6501|Dualo MTB Salinas|7/5/2026|Salinas, PR
+6500|5k Playa El Faro|7/5/2026|Arroyo, PR
+6498|Fundacion Gestos Positivos 5k|7/4/2026|Rio Grande, PR
+6455|5k  Roberto Espada|6/28/2026|Salinas, PR
+6484|5k Balseada|6/28/2026|Camuy, PR
+6451|10k San Juan Bautista|6/28/2026|San Juan, PR
+6453|Isla Run Trip 2da edicion|6/28/2026|Aguadilla, PR
+6456|5k Valerosos|6/28/2026|Canovanas, PR
+6449|5k Deja tu Huella|6/28/2026|Caguas, PR
+6450|Dualo PR|6/28/2026|Vega Baja, PR
+6447|5k  Juventud Raudal|6/27/2026|VEGA BAJA, PR
+6448|5k Cabecitas de Oro|6/27/2026|Adjuntas, PR
+6481|5K Cada Paso Por La Familia|6/27/2026|San Juan, PR
+6445|7k Honor a Papa|6/21/2026|Isabela, PR
+6443|5k Metro Run Club|6/20/2026|Canóvanas, PR
+6444|5k Fire Up|6/20/2026|Salinas, PR
+6432|Margarita 5k|6/14/2026|Cidra, PR
+6422|Trialo de Rincon|6/14/2026|RINCON, PR
+6431|5k Conectando Caminos|6/14/2026|San Juan, PR
+6423|4ta Edicion 5k Corre por sus Recuerdos|6/14/2026|Carolina, PR
+6430|5K  Jauca Jueyeros|6/14/2026|Santa Isabel, PR
+6420|TRI KIDS RINCON|6/13/2026|RINCON, PR
+6427|5k Corre o Caminalo Por Ellos|6/13/2026|San Juan, PR
+6428|5K Carrera por un Propósito- Autismo 2026|6/13/2026|Dorado, PR
+6408|10k MB Celada. Córrelo o Camínalo|6/7/2026|Gurabo, PR
+6405|La Isla Run Trip 5k Aguadilla|6/7/2026|Aguadilla, PR
+6406|5k Comedor de la Kennedy|6/7/2026|San Juan
+6409|5k Nocturno 2026|6/6/2026|Adjuntas, PR
+6398|5k Corre Por Tu Color|5/31/2026|Catano, PR
+6402|5k Por La Paz|5/31/2026|Fajardo, PR
+6393|EL JOSCO CHALLENGE|5/29/2026|TOA ALTA
+6330|Triatlon de Vega Baja|5/24/2026|VEGA BAJA, PR
+6387|5k Dia de la Recordacion|5/24/2026|Juana Diaz, PR
+6377|Puerto Rico Spring Run 5k|5/24/2026|Coamo
+6385|5k Proteje tu Huella|5/24/2026|San Juan
+6384|5k Sunset Guanica|5/23/2026|Guanica
+6355|TigerFest|5/17/2026|Fajardo, PR
+6357|5K Ruta|5/17/2026|Cayey, PR
+6358|10k Virgen del Pozo|5/17/2026|Sabana Grande, PR
+6359|5k Arexius|5/17/2026|Quebradillas, PR
+6354|5k Patriotas de Lares|5/16/2026|Lares, PR
+6353|5k Clase Azariux|5/16/2026|Rincon, PR
+6349|2k y 5k Kilometros de Amor para FEBASIRU|5/16/2026|San Juan, PR
+6352|5k Huella de Angel|5/15/2026|Yauco, PR
+6343|Fogueo Los Regao|5/14/2026|San Juan, PR
+6345|Los Regao|5/14/2026|San Juan, PR
+6333|5k Corriendo Con Mama|5/10/2026|Aguadilla, PR
+6334|5k Cuna Munoz Rivera|5/10/2026|Barranquitas, PR
+6329|5k La Caña|5/9/2026|San Sebastian, PR
+6331|5k Plenero  por Mama|5/9/2026|Salinas
+6400|Leve Rinning|5/7/2026|
+6310|Nado 360 Open Water Series|5/3/2026|Luquillo
+6307|7.5 San Jose de Aguada|5/3/2026|Aguada
+6312|5k Por La Libre|5/3/2026|Ponce, PR
+6306|Gosen|5/2/2026|Ponce, PR
+6305|10k honor a las Madres|5/1/2026|Ponce, PR
+6296|5k Picorelli|4/26/2026|Aguadilla, PR
+6297|5k Casa del Gozo|4/26/2026|Caguas
+6292|5k Trail Siempre Saludable|4/25/2026|Jayuya
+6294|5k Ponte en los Zapatos de Nuestra Ninez|4/25/2026|San Juan, PR
+6276|5k Run for Life|4/19/2026|Aguadilla
+6275|5k Notre Dame 2026|4/19/2026|Caguas, PR
+6278|5k Altamesa|4/19/2026|San Juan, PR
+6274|InspirARTE|4/19/2026|Naranjito, PR
+6270|1er 5k de Sanidad Interior|4/18/2026|Caguas, PR
+6271|5k La Taberna de Don|4/18/2026|Cayey, PR
+6273|Carrrera 5k Dynasty|4/18/2026|Hatillo
+6272|Correro y Caminalo con Fe y sin Miedo 5k|4/17/2026|Ponce, PR
+6262|Carrera de Jajome|4/12/2026|Cayey, PR
+6263|5k Gladiadores de Contral el Cancer|4/12/2026|Ceiba, PR
+6259|4ta Edición - PVA 3k y 5k Walk, Run N' Roll|4/12/2026|Toa Baja, PR
+6264|5k Glow Run|4/12/2026|Salinas, PR
+6183|10k Hunger|4/11/2026|Dorado, PR
+6258|5k Que Tus Pasos Cuenten|4/11/2026|San Juan, PR
+6253|Trailesta 15k|4/5/2026|Bayamón, PR
+6251|Trailesta 10k|4/4/2026|Bayamón, PR
+6250|Trailesta 5k|4/4/2026|Bayamón, PR
+6236|30 Aniversario 5k San Patricio Plaza|3/29/2026|Guaynabo, PR
+6238|Carrera de Ninos 30 Aniversario San Patricio Plaza|3/29/2026|Guaynabo, PR
+6237|5k Ponte Chango|3/29/2026|Naranjito, PR
+6239|5k Sol y Caña|3/29/2026|Salinas, PR
+6234|Milla Juvenil|3/28/2026|Trujillo Alto
+6235|5k Agrofest|3/28/2026|Guayama, PR
+6226|Amgen Circuit Race|3/26/2026|Juncos, PR
+6218|5k UPR PONCE|3/22/2026|Ponce, PR
+6219|5k Sembrando Vida|3/22/2026|Toa Baja, PR
+6215|13k Malelo|3/22/2026|Luquillo, PR
+6216|5k Academia San Jorge|3/22/2026|San juan, PR
+6209|5k Plaza Palmer|3/21/2026|Caguas, PR
+6210|5k Suena|3/21/2026|San Juan, PR
+6207|Sembrando Vida Ultra|3/20/2026|Toa Baja, PR
+6206|Glow in the Dark Run & Walk 5k|3/20/2026|Mayaguez, PR
+6202|5k Correlo, Caminalo y Ruedalo: Centro Maria de los Angeles|3/15/2026|Toa Baja, PR
+6199|5k Med Centro|3/14/2026|Ponce, PR
+6200|6ta Edición 5k Deja Tu Huella (UAGM)|3/14/2026|San Juan, PR
+6197|5k Vino Nuevo|3/14/2026|Guaynabo, PR
+6198|5k Ibiza|3/14/2026|Salinas, PR
+6179|5k Corre y Camina con el Corazon|3/7/2026|Canovanas, PR
+6171|64ta Edición - Medio Maratón San Blas|3/1/2026|Coamo, PR
+6174|Voces de Raiza|3/1/2026|San Juan, PR
+RS
+20283|6174|5k_Masculino|5.0 kilometers|509|509||40:18|38:05|3/1/2026
+20284|6174|5k_Femenino|5.0 kilometers|942|||47:42|47:28|3/1/2026
+20289|6179|5k_Masculino|5.0 kilometers|94|94||32:59|29:54|3/7/2026
+20297|6179|5k_Femenino|5.0 kilometers|92|||42:42|44:27|3/7/2026
+20303|6183|10k|10.0 kilometers|2273|1249|1024|1:06:04|1:04:08|4/11/2026
+20304|6183|Silla_de_Ruedas|10.0 kilometers|4|3|1|1:02:45|1:07:39|4/11/2026
+20305|6179|5k_Silla_de_Ruedas_Femenino|5.0 kilometers|1|||22:48|22:48|3/7/2026
+20340|6197|5k_General|5.0 kilometers|454|||38:33|37:31|3/14/2026
+20341|6197|Silla_de_Rueda|5.0 kilometers|3|||39:43|45:14|3/14/2026
+20342|6197|Virtual|5.0 kilometers|1|1||35:52|35:52|3/14/2026
+20346|6199|5k|5.0 kilometers|1844|||37:34|36:31|3/14/2026
+20350|6198|5k|5.0 kilometers|215|||34:16|32:56|3/14/2026
+20351|6198|Silla_de_Rueda|5.0 kilometers|1|1||17:49|17:49|3/14/2026
+20352|6200|5K|5.0 kilometers|754|||39:26|38:20|3/14/2026
+20354|6200|Silla_de_Ruedas|5.0 kilometers|1|1||15:34|15:34|3/14/2026
+20355|6202|5k|5.0 kilometers|346|||45:59|44:13|3/15/2026
+20356|6202|Silla_de_Ruedas|5.0 kilometers|1|1||44:05|44:05|3/15/2026
+20361|6206|5k|3.11 miles|269|||33:28|32:33|3/20/2026
+20362|6207|21k|21.0 kilometers|12|||3:09:42|3:41:45|3/21/2026
+20363|6207|49k|49.0 kilometers|2|1|1|6:55:15|6:58:22|3/21/2026
+20364|6207|60k|60.0 kilometers|15|||7:04:40|7:16:44|3/21/2026
+20366|6209|5k|5.0 kilometers|170|92|78|33:28|32:34|3/21/2026
+20367|6209|Patinadores|5.0 kilometers|29|||15:22|15:08|3/21/2026
+20368|6209|Silla_de_Ruedas|5.0 kilometers|4|2|2|23:20|25:25|3/21/2026
+20369|6210|Silla_de_Ruedas|5.0 kilometers|5|4|1|29:27|29:36|3/21/2026
+20370|6210|5k|5.0 kilometers|669|||42:32|41:09|3/21/2026
+20385|6215|13k|13.0 kilometers|683|427|256|1:25:26|1:22:57|3/22/2026
+20386|6215|Silla_de_Ruedas|13.0 kilometers|2|2||50:47|55:51|3/22/2026
+20387|6216|5k|5.0 kilometers|207|||40:18|39:48|3/21/2026
+20393|6218|5k|5.0 kilometers|328|||36:12|34:19|3/22/2026
+20394|6219|5k|5.0 kilometers|192|||39:28|36:38|3/22/2026
+20395|6219|Silla_de_Ruedas|5.0 kilometers|2|2||50:57|1:08:56|3/22/2026
+20434|6234|1_mile|1.0 miles|75|46|29|18:25|8:47|3/27/2026
+20435|6235|5k|5.0 kilometers|288|||37:32|37:00|3/28/2026
+20436|6236|5k|5.0 kilometers|2673|||40:51|39:06|3/29/2026
+20437|6237|5k|5.0 kilometers|417|||38:31|36:48|3/29/2026
+20438|6238|1200M|1.2 kilometers|7|4|3|5:33|5:15|3/29/2026
+20439|6238|800M|0.8 kilometers|14|10|4|3:44|3:34|3/29/2026
+20440|6238|600M|0.6 kilometers|21|||11:00|2:54|3/29/2026
+20441|6239|5k|5.0 kilometers|357|||38:15|37:19|3/29/2026
+20442|6239|Silla_de_Ruedas|5.0 kilometers|1|1||42:25|42:25|3/29/2026
+20469|6250|5k|5.0 kilometers|84|||47:55|47:39|4/4/2026
+20470|6250|Challenge|5.0 kilometers|124|81|43|40:48|38:07|4/4/2026
+20471|6251|10k|10.0 kilometers|32|||1:43:09|1:50:04|4/4/2026
+20472|6251|Challenge|10.0 kilometers|115|73|42|1:40:53|1:34:50|4/4/2026
+20476|6253|15k|15.0 kilometers|31|19|12|3:03:57|3:12:10|4/5/2026
+20477|6253|Challenge|15.0 kilometers|110|69|41|3:13:41|3:11:46|4/5/2026
+20489|6258|5k|5.0 kilometers|1446|||41:18|40:24|4/11/2026
+20490|6258|Virtual|5.0 kilometers|8|||45:11|45:45|4/11/2026
+20491|6259|3k|3.0 kilometers|76|||41:42|38:06|4/12/2026
+20492|6259|3k_(Silla_de_Ruedas)|3.0 kilometers|4|2|2|56:15|1:09:03|4/12/2026
+20493|6259|3k_(Andador)|3.0 kilometers|11|7|4|45:43|36:16|4/12/2026
+20495|6259|3k_(Patines)|3.0 kilometers|10|5|5|11:34|10:22|4/12/2026
+20496|6259|3k_(Niños)|3.0 kilometers|9|||27:12|29:06|4/12/2026
+20497|6259|5k|5.0 kilometers|448|||39:46|37:40|4/12/2026
+20499|6259|5k_(Andador)|5.0 kilometers|8|4|4|55:13|53:01|4/12/2026
+20500|6259|5k_(Bicicleta)|5.0 kilometers|4|4||26:17|27:11|4/12/2026
+20501|6259|5k_(Patines)|5.0 kilometers|25|||19:29|14:33|4/12/2026
+20502|6259|5k_(Niños)|5.0 kilometers|6|5|1|47:44|54:06|4/12/2026
+20503|6259|11_millas_(Rodada)|11.0 miles|18|11|7|1:13:05|1:29:19|4/12/2026
+20504|6259|11_millas_(Patines)|11.0 miles|15|9|6|47:44|43:37|4/12/2026
+20510|6262|16k|16.0 kilometers|471|288|183|1:42:37|1:39:55|4/12/2026
+20511|6262|5k|5.0 kilometers|277|||40:54|39:32|4/12/2026
+20512|6262|10k|10.0 kilometers|361|||1:12:19|1:10:00|4/12/2026
+20513|6263|5K|5.0 kilometers|502|||38:23|37:34|4/12/2026
+20514|6264|5k|5.0 kilometers|412|||37:38|37:10|4/12/2026
+20527|6270|5k|5.0 kilometers|392|||48:14|49:13|4/18/2026
+20528|6271|5k|5.0 kilometers|354|226|128|32:25|30:48|4/18/2026
+20529|6271|Silla_de_Ruedas|5.0 kilometers|2|2||26:18|35:25|4/18/2026
+20530|6272|5k|5.0 kilometers|412|||41:09|40:14|4/17/2026
+20531|6273|5k|5.0 kilometers|1212|||39:05|38:27|4/18/2026
+20532|6273|Silla_de_Ruedas|5.0 kilometers|1|||1:06:38|1:06:38|4/18/2026
+20533|6274|5k|5.0 kilometers|536|||38:47|37:48|4/19/2026
+20534|6275|5k|5.0 kilometers|599|308|291|34:35|32:53|4/19/2026
+20535|6276|5k|5.0 kilometers|703|367|336|32:39|31:56|4/19/2026
+20539|6278|5k|5.0 kilometers|513|||40:49|39:40|4/19/2026
+20540|6278|Adaptados|5.0 kilometers|2|2||1:24:52|1:24:52|4/19/2026
+20541|6278|1k|1.0 kilometers|13|7|6|18:24|11:30|4/19/2026
+20575|6292|5k|5.0 kilometers|336|194|142|57:15|52:06|4/25/2026
+20579|6294|5k|5.0 kilometers|355|||37:52|34:56|4/25/2026
+20581|6296|5k|5.0 kilometers|167|90|77|33:18|31:31|4/26/2026
+20583|6296|Silla_de_Ruedas|5.0 kilometers|3|2|1|24:06|17:05|4/26/2026
+20584|6297|5k|5.0 kilometers|163|86|77|41:26|40:14|4/26/2026
+20597|6305|10k|10.0 kilometers|110|65|45|1:01:07|1:00:20|5/2/2026
+20598|6306|5k|5.0 kilometers|533|||39:25|39:09|5/2/2026
+20599|6307|7.5k|7.5 kilometers|227|168|59|47:07|45:13|5/3/2026
+20614|6310|5,000_metros|5.0 kilometers|30|24|6|1:45:57|1:47:04|5/3/2026
+20615|6310|2,000_metros|2.0 kilometers|70|43|27|46:41|45:05|5/3/2026
+20616|6310|1,000_metros|1.0 kilometers|38|22|16|24:58|22:12|5/2/2026
+20623|6312|5k|5.0 kilometers|184|98|86|34:33|32:06|5/3/2026
+20649|6329|5k|5.0 kilometers|623|339|284|33:17|32:13|5/9/2026
+20650|6330|Individual|0.75K Swim20K Bike5K Run|173|120|53|1:34:03|1:32:11|5/24/2026
+20651|6331|5k|5.0 kilometers|1147|||39:47|39:09|5/9/2026
+20652|6331|Silla_de_Ruedas|5.0 kilometers|3|2|1|34:50|35:47|5/9/2026
+20653|6333|5k|5.0 kilometers|449|||39:53|40:01|5/10/2026
+20654|6334|5k|5.0 kilometers|213|109|104|28:41|27:03|5/10/2026
+20655|6334|Silla_de_Ruedas|5.0 kilometers|1|1||13:56|13:56|5/10/2026
+20690|6343|Fogueo|5.0 kilometers|81|48|33|37:54|37:48|5/14/2026
+20711|6349|5k_(Corredor)|5.0 kilometers|418|241|177|34:22|33:17|5/16/2026
+20712|6349|2k_(Caminante)|2.0 kilometers|77|||25:27|24:58|5/16/2026
+20713|6349|5k_(Caminante)|5.0 kilometers|169|||50:56|50:12|5/16/2026
+20714|6349|2k_(Corredor)|2.0 kilometers|27|||19:25|17:14|5/16/2026
+20715|6349|2k_(Silla_de_Ruedas)|2.0 kilometers|1|||26:00|26:00|5/16/2026
+20716|6349|5k_(Silla_de_Ruedas)|5.0 kilometers|9|7|2|24:48|23:07|5/16/2026
+20717|6349|5k_(Handcycle)|5.0 kilometers|2|2||10:32|10:36|5/16/2026
+20720|6349|5k_(Amputado)|5.0 kilometers|1|1||38:37|38:37|5/16/2026
+20723|6352|5k|5.0 kilometers|186|||39:13|39:39|5/16/2026
+20724|6353|5k|5.0 kilometers|55|||32:58|32:40|5/16/2026
+20725|6354|5k|5.0 kilometers|220|114|106|39:27|38:29|5/16/2026
+20726|6355|5k|5.0 kilometers|366|184|182|39:48|39:08|5/17/2026
+20729|6357|5k|5.0 kilometers|110|63|47|35:50|34:41|5/17/2026
+20731|6358|10k|10.0 kilometers|451|312|139|1:00:11|57:57|5/17/2026
+20732|6359|5k|5.0 kilometers|560|||38:50|38:17|5/17/2026
+20773|6330|Relevo_Mixto|0.75K Swim20K Bike5K Run|14|10|4|1:20:46|1:17:53|5/24/2026
+20774|6330|Relevo_Masculino|0.75K Swim20K Bike5K Run|4|4||1:12:17|1:19:37|5/24/2026
+20775|6330|Relevo_Femenino|0.75K Swim20K Bike5K Run|2|||1:39:06|1:51:06|5/24/2026
+20777|6384|5k|5.0 kilometers|457|||37:16|36:04|5/23/2026
+20779|6385|5k|5.0 kilometers|495|||43:16|43:25|5/24/2026
+20784|6377|5k|5.0 kilometers|457|242|215|35:06|33:12|5/24/2026
+20785|6385|Silla_de_Ruedas|5.0 kilometers|1|||57:04|57:04|5/24/2026
+20786|6387|5k|5.0 kilometers|565|329|236|31:22|28:55|5/24/2026
+20801|6393|5k|5.0 kilometers|449|236|213|34:26|33:05|5/29/2026
+20802|6393|10k|10.0 kilometers|334|198|136|1:07:41|1:06:10|5/30/2026
+20803|6393|15k|15.0 kilometers|332|192|140|1:51:01|1:48:11|5/30/2026
+20812|6393|Silla_de_Ruedas|5.0 kilometers|1|||1:04:48|1:04:48|5/29/2026
+20828|6398|5k|5.0 kilometers|450|||38:39|38:32|5/31/2026
+20829|6398|Silla_de_Ruedas|5.0 kilometers|1|||21:47|21:47|5/31/2026
+20835|6402|5k|5.0 kilometers|144|85|59|38:41|37:11|5/31/2026
+20836|6402|Silla_de_Ruedas|5.0 kilometers|4|3|1|34:36|36:11|5/31/2026
+20842|6405|5k|5.0 kilometers|2542|||39:55|39:15|6/7/2026
+20843|6406|5k|5.0 kilometers|994|||42:23|41:52|6/7/2026
+20847|6408|10k|10.0 kilometers|446|255|191|1:06:37|1:04:58|6/7/2026
+20848|6408|Silla_de_Ruedas|10.0 kilometers|5|4|1|53:14|51:32|6/7/2026
+20849|6409|5k|5.0 kilometers|403|211|192|34:52|33:54|6/6/2026
+20857|6405|Silla_de_Ruedas|5.0 kilometers|1|||37:42|37:42|6/7/2026
+20875|6420|15|0.35K Swim10K Bike2.5K Run|4|2|2|48:05|48:03|6/13/2026
+20876|6420|13|0.3K Swim7K Bike2K Run|7|6|1|38:19|39:30|6/13/2026
+20877|6420|11|0.2K Swim5K Bike1.5K Run|4|3|1|27:39|26:36|6/13/2026
+20879|6420|9|0.1K Swim2K Bike1K Run|8|5|3|15:36|14:48|6/13/2026
+20881|6420|7|0.05K Swim1K Bike0.5K Run|13|8|5|11:56|11:51|6/13/2026
+20882|6420|5|0.03K Swim0.5K Bike0.2K Run|10|6|4|8:05|8:06|6/13/2026
+20883|6420|3_under|0.02K Swim0.15K Bike0.07K Run|4|||4:40|4:43|6/13/2026
+20884|6422|Sprint|0.75K Swim20K Bike5K Run|448|321|127|1:34:36|1:32:28|6/10/2026
+20887|6422|Dualo|1.25K Run20K Bike5K Run|36|26|10|1:29:31|1:23:35|6/10/2026
+20888|6422|Relevo|0.75K Swim20K Bike5K Run|36|||1:35:39|1:31:46|6/10/2026
+20889|6423|5k|5.0 kilometers|492|||39:04|38:58|6/14/2026
+20905|6427|5k|5.0 kilometers|263|||42:16|42:50|6/13/2026
+20906|6428|5k|5.0 kilometers|720|||41:49|41:21|6/13/2026
+20907|6428|Silla_de_Ruedas|5.0 kilometers|2|1|1|41:29|50:48|6/13/2026
+20910|6430|5k|5.0 kilometers|270|155|115|33:07|32:14|6/14/2026
+20912|6431|5k|5.0 kilometers|448|260|188|36:18|35:00|6/14/2026
+20914|6432|5k|5.0 kilometers|546|||41:49|40:33|6/14/2026
+20932|6443|5k|5.0 kilometers|445|||38:13|36:45|6/20/2026
+20935|6444|5k|5.0 kilometers|312|171|141|33:51|32:21|6/20/2026
+20936|6445|7k|7.0 kilometers|559|343|216|52:24|50:19|6/21/2026
+20937|6445|Silla_de_Ruedas|7.0 kilometers|1|1||1:05:10|1:05:10|6/21/2026
+20939|6447|5k|5.0 kilometers|241|||36:40|36:16|6/27/2026
+20940|6449|5k|5.0 kilometers|1537|||32:04|30:54|6/28/2026
+20947|6451|10k|10.0 kilometers|2622|||1:08:14|1:05:48|6/28/2026
+20948|6451|Silla_de_Ruedas|10.0 kilometers|8|5|3|43:51|43:14|6/28/2026
+20950|6453|5k|5.0 kilometers|2578|||39:40|38:51|6/28/2026
+20951|6455|5k|5.0 kilometers|203|113|90|34:17|33:27|6/28/2026
+20952|6448|5k|5.0 kilometers|157|86|71|34:50|31:39|6/27/2026
+20999|6451|Patinadores_10k|10.0 kilometers|32|18|14|27:55|27:23|6/28/2026
+21012|6481|5k|5.0 kilometers|696|||39:22|37:41|6/27/2026
+21013|6481|Silla_de_Ruedas|5.0 kilometers|4|3|1|18:06|17:57|6/27/2026
+21016|6450|Individual_MTB|5K Run 5k20K Bike2.5K Run 2.5k|32|26|6|1:40:32|1:38:50|6/28/2026
+21017|6450|Individual|5K Run 5k20K Bike2.5K Run 2.5k|60|50|10|1:29:14|1:24:38|6/28/2026
+21018|6450|Relevo|5K Run 5k20K Bike2.5K Run 2.5k|11|9|2|1:28:12|1:23:35|6/28/2026
+21019|6456|5k|5.0 kilometers|341|||41:14|41:11|6/28/2026
+21020|6451|Patinadores_5k|5.0 kilometers|8|||17:32|17:24|6/28/2026
+21024|6484|5k|5.0 kilometers|557|283|274|37:39|37:16|6/28/2026
+21061|6498|5k|5.0 kilometers|411|||44:40|45:25|7/4/2026
+21066|6500|5k|5.0 kilometers|340|||36:17|35:26|7/5/2026
+21067|6501|Individual|5K Run20K Bike2.5K Run|41|32|9|1:35:02|1:32:20|7/5/2026
+21068|6501|Relevo_Mixto|5K Run20K Bike2.5 Mile Run|9|||1:33:21|1:38:43|7/5/2026
+21069|6501|Relevo|5K Run20K Bike2.5K Run|11|9|2|1:20:52|1:16:30|7/5/2026
+21151|6522|5K|5.0 kilometers|2727|||40:31|39:49|7/11/2026
+21157|6526|10k|10.0 kilometers|2846|1505|1341|1:07:19|1:05:07|7/11/2026
+21158|6526|Silla_de_Ruedas|10.0 kilometers|5|3|2|57:13|44:53|7/11/2026
+21159|6526|Impedimentos|10.0 kilometers|7|4|3|1:17:22|1:20:43|7/11/2026
+21172|6530|5k|5.0 kilometers|116|58|58|41:28|40:30|7/12/2026
+21173|6531|5k|5.0 kilometers|106|61|45|38:18|36:31|7/12/2026
+21174|6532|Sprint|0.75K Swim20K Bike5K Run|126|97|29|1:30:17|1:25:58|7/12/2026
+21175|6532|Sprint_(Relevo)|0.75K Swim20K Bike5K Run|12|||1:22:31|1:25:31|7/12/2026
+21177|6532|Super_Sprint|0.35K Swim10K Bike2.5K Run|31|||1:04:37|58:33|7/12/2026
+21178|6533|5k|5.0 kilometers|1351|719|632|33:05|31:47|7/11/2026
+21179|6533|Silla_de_Ruedas|5.0 kilometers|1|1||19:21|19:21|7/11/2026
+21180|6534|8k|8.0 kilometers|481|261|220|1:21:22|1:20:11|7/12/2026
+21228|6556|8k|8.0 kilometers|926|||1:01:45|1:00:27|7/18/2026
+21239|6559|10k|10.0 kilometers|2562|1432|1130|1:08:55|1:06:44|7/19/2026
+21240|6559|Silla_de_Ruedas|10.0 kilometers|4|3|1|58:24|40:03|7/19/2026
+21241|6560|Cruce_a_Nado|2.2 kilometers|243|159|84|54:10|53:59|7/19/2026
+21243|6560|Cat._Adaptada|2.2 kilometers|2|2||46:31|49:30|7/19/2026
+21246|6562|5k|5.0 kilometers|445|||41:02|41:40|7/19/2026
+21271|6570|10k|10.0 kilometers|528|340|188|57:22|56:35|7/25/2026
+21272|6570|Silla_de_Ruedas|10.0 kilometers|3|3||39:57|29:46|7/25/2026
+21281|6574|12k|12.0 kilometers|334|230|104|1:11:46|1:08:54|7/25/2026
+21282|6575|5k|5.0 kilometers|1455|||39:27|38:45|7/26/2026
+21305|6581|5k|5.0 kilometers|600|338|262|34:40|33:00|7/26/2026
+21314|6583|5k|5.0 kilometers|304|166|138|39:37|38:10|7/26/2026
+21329|6591|5k|5.0 kilometers|336|||40:37|39:59|8/1/2026
+21339|6593|5k|5.0 kilometers|593|326|267|35:02|32:58|8/2/2026
+21341|6595|10k|10.0 kilometers|1604|||1:17:58|1:16:12|8/1/2026
+21342|6596|5k|5.0 kilometers|395|201|194|36:43|36:06|8/2/2026
+21343|6594|5K|5.0 kilometers|84|||42:03|43:57|8/2/2026
+21392|6612|Silla_de_Ruedas|5.0 kilometers|4|4||16:10|17:33|8/8/2026
+21393|6612|Elite|5.0 kilometers|44|38|6|22:37|21:11|8/8/2026
+21394|6612|5k|5.0 kilometers|3850|||39:53|39:19|8/8/2026
+21485|6637|5k|5.0 kilometers|605|||37:57|37:58|8/15/2026
+21486|6638|5k|5.0 kilometers|463|239|224|33:26|32:50|8/15/2026
+21488|6640|8k|8.0 kilometers|883|||57:05|54:49|8/16/2026
+21568|6658|Individual|21.0 kilometers|109|80|29|3:26:11|3:22:16|8/22/2026
+21569|6658|Equipo_(2_personas)|21.0 kilometers|9|||3:48:41|3:53:07|8/22/2026
+21573|6659|Silla_de_Ruedas|8.0 kilometers|8|5|3|46:17|37:56|8/22/2026
+21574|6659|8k|8.0 kilometers|473|258|215|1:01:45|59:17|8/22/2026
+21575|6661|5k|5.0 kilometers|417|222|195|36:37|35:32|8/23/2026
+21577|6660|5k|5.0 kilometers|445|244|201|35:35|33:21|8/23/2026
+21584|6664|5k|5.0 kilometers|913|||36:11|35:08|8/23/2026
+21616|6673|5k|5.0 kilometers|235|||43:22|40:34|8/30/2026
+21617|6673|10mi|10.0 miles|371|||2:00:09|1:56:30|8/30/2026
+21618|6673|16mi|16.0 miles|874|529|345|2:53:51|2:50:47|8/30/2026
+21619|6674|5k|5.0 kilometers|308|170|138|30:48|29:37|8/30/2026
+21656|6686|Sprint|0.75K Swim20K Bike5K Run|110|78|32|3:48:31|1:43:18|9/5/2026
+21659|6686|Duathlon_2.5K_RUN|5K Run20K Bike2.5K Run|17|13|4|1:38:59|1:36:54|9/5/2026
+21661|6686|Sprint_Relevo|0.75K Swim20K Bike5K Run|16|9|7|1:40:56|1:38:33|9/5/2026
+21662|6686|Full/Long_Distance|1.5K Swim40K Bike10K Run|74|63|11|3:06:20|3:03:03|9/5/2026
+21663|6686|Full_Relevo|1.5K Swim40K Bike10K Run|4|3|1|3:04:41|2:41:39|9/5/2026
+21668|6686|Niños 13-15|kids|9|7|2|42:14|41:03|9/5/2026
+21669|6686|Niños 10-12|kids|4|3|1|30:54|26:01|9/5/2026
+21670|6686|Niños 7-9|kids|9|5|4|12:38|11:27|9/5/2026
+21671|6686|Niños 4-6|kids|8|6|2|4:51|4:44|9/5/2026
+21672|6688|5k|5.0 kilometers|251|||38:54|38:16|9/5/2026
+21673|6688|Silla_de_Ruedas|5.0 kilometers|1|1||16:08|16:08|9/5/2026
+21677|6690|5k|5.0 kilometers|140|||35:51|35:01|9/5/2026
+21679|6691|Corredor_(Individual)|3.0 kilometers|175|||39:05|30:47|9/5/2026
+21680|6691|Corredor_(+_1_Mascota)|3.0 kilometers|171|||34:26|33:32|9/5/2026
+21681|6691|Corredor_(+_2_Mascotas)|3.0 kilometers|7|||1:52:04|42:11|9/5/2026
+21682|6691|Silla_de_Ruedas|3.0 kilometers|1|||41:46|41:46|9/5/2026
+21686|6694|5k|5.0 kilometers|205|||39:16|39:34|9/6/2026
+21687|6694|Silla_de_Ruedas|5.0 kilometers|7|7||32:13|20:02|9/6/2026
+21688|6695|5k|5.0 kilometers|870|||41:32|41:19|9/6/2026
+21693|6697|10k|10.0 kilometers|273|197|76|57:50|55:34|9/6/2026
+21695|6698|5k|5.0 kilometers|1805|||44:56|41:55|9/6/2026
+21696|6699|5k|5.0 kilometers|40|||42:43|44:13|9/6/2026
+21721|6707|5k|5.0 kilometers|101|||34:37|34:54|9/9/2026
+21740|6719|5k|5.0 kilometers|153|90|63|32:33|31:27|9/12/2026
+21742|6721|5k|5.0 kilometers|132|72|59|45:37|43:26|9/12/2026
+21743|6723|5k|5.0 kilometers|444|||41:06|39:35|9/13/2026
+21744|6722|5k|5.0 kilometers|227|||41:37|40:51|9/12/2026
+21745|6724|5k|5.0 kilometers|87|52|35|44:02|40:28|9/12/2026
+21754|6726|Individual|5K Run20K Bike2.5K Run|106|92|14|4:00:22|1:17:39|9/13/2026
+21756|6726|Relevo_Mixto|5K Run20K Bike2.5K Run|10|||1:12:49|1:13:15|9/13/2026
+21757|6726|Relevo_Masculino|5K Run20K Bike2.5K Run|18|17||1:03:05|1:01:51|9/13/2026
+21758|6726|Relevo_Femenino|5K Run20K Bike2.5K Run|6|||1:17:09|1:09:23|9/13/2026
+21760|6728|5k|5.0 kilometers|533|||39:19|37:38|9/13/2026
+21761|6728|10k|10.0 kilometers|202|120|82|1:01:24|59:27|9/13/2026
+21762|6728|5k_(Empleados)|5.0 kilometers|8|||43:23|43:28|9/13/2026
+21763|6728|10k_(Empleados)|10.0 kilometers|2|1|1|1:14:55|1:27:43|9/13/2026
+21764|6728|5k_(Silla_de_Ruedas)|5.0 kilometers|1|1||16:34|16:34|9/13/2026
+21765|6728|10k_(Silla_de_Ruedas)|10.0 kilometers|2|1|1|44:02|51:40|9/13/2026
+21766|6729|5k|5.0 kilometers|210|111|99|36:47|37:10|9/13/2026
+21787|6739|1,000m|1.0 kilometers|43|28|15|28:00|26:22|9/19/2026
+21788|6739|2,000m|2.0 kilometers|43|25|18|53:57|53:51|9/19/2026
+21789|6739|5,000m|5.0 kilometers|16|11|5|2:01:21|1:56:47|9/19/2026
+21790|6740|5k|5.0 kilometers|319|||40:46|40:31|9/19/2026
+21791|6741|5k|5.0 kilometers|120|64|56|55:37|31:22|9/19/2026
+21792|6742|Sprint|0.75K Swim20K Bike5K Run|206|153|53|7:53:47|1:34:31|9/20/2026
+21793|6742|Sprint_(Relevo)|0.75K Swim20K Bike5K Run|11|||1:33:36|1:33:46|9/20/2026
+21794|6743|10k|10.0 kilometers|773|475|298|1:07:57|1:06:32|9/20/2026
+21795|6743|Silla_de_Ruedas|10.0 kilometers|4|3|1|36:43|39:11|9/20/2026
+21796|6744|3k|3.0 kilometers|164|||26:55|27:27|9/20/2026
+21800|6745|5k|5.0 kilometers|115|65|50|38:32|38:01|9/20/2026
+21836|6753|5k|5.0 kilometers|249|||39:26|37:59|9/26/2026
+21838|6755|5k|5.0 kilometers|441|257|184|36:25|35:25|9/27/2026
+21839|6756|3k|3.0 kilometers|323|||26:17|27:01|9/27/2026
+21840|6757|10k|10.0 kilometers|512|307|205|1:05:47|1:03:50|9/28/2026
+21841|6757|5k|5.0 kilometers|258|||38:00|37:29|9/28/2026
+21842|6757|Silla_de_Ruedas|10.0 kilometers|3|3||1:11:04|1:03:37|9/27/2026
+21888|6769|10k|10.0 kilometers|594|351|243|1:03:37|1:01:24|10/4/2026
+21897|6772|5k (Nov 6)|5.0 kilometers|6682|||8:29:21|35:09|11/6/2026
+21898|6772|10k (Nov 7)|10.0 kilometers|5718|||7:00:11|1:10:35|11/7/2026
+21901|6773|5k|5.0 kilometers|1400|||43:45|44:09|10/2/2026
+21902|6773|Silla_de_Ruedas|5.0 kilometers|1|||47:51|47:51|10/2/2026
+21916|6779|5k|5.0 kilometers|350|||39:41|38:34|10/3/2026
+21917|6780|5k|5.0 kilometers|124|||38:57|38:47|10/4/2026
+21921|6782|5k|5.0 kilometers|244|141|103|35:13|33:51|10/4/2026
+21922|6769|Silla_de_Ruedas|10.0 kilometers|6|4|2|1:00:43|39:10|10/4/2026
+21923|6769|5k|5.0 kilometers|81|||39:50|37:36|10/4/2026
+21924|6783|5k|5.0 kilometers|341|176|165|37:00|36:50|10/4/2026
+21928|6785|10k|10.0 kilometers|474|296|178|1:01:27|59:32|10/4/2026
+21945|6792|5k|5.0 kilometers|417|245|172|34:27|33:23|10/10/2026
+21947|6793|5k|5.0 kilometers|131|73|58|35:34|33:48|10/10/2026
+21948|6794|5k|5.0 kilometers|713|409|304|33:06|31:51|10/11/2026
+21949|6794|Atleta_Impedimento|5.0 kilometers|6|3|3|38:48|38:56|10/11/2026
+21950|6795|21k|21.0 kilometers|276|201|75|2:05:48|2:02:46|10/11/2026
+21970|6803|5k|5.0 kilometers|259|||56:33|39:30|10/17/2026
+21972|6805|5k|5.0 kilometers|137|||40:26|40:17|10/17/2026
+21973|6804|5k|5.0 kilometers|174|||48:03|48:01|10/17/2026
+21976|6807|Infantil_(12_y_13_años)|1.2 kilometers|21|||7:25|4:56|10/18/2026
+21977|6807|Infantil_(10_y_11_años)|0.8 kilometers|33|||3:23|3:10|10/18/2026
+21978|6807|Infantil_(8_y_9_años)|0.5 kilometers|48|26|22|2:08|2:04|10/18/2026
+21979|6807|Infantil_(6_y_7_años)|0.06 kilometers|22|12|10|0:16|0:15|10/18/2026
+21980|6807|Infantil_(5_años)|0.06 kilometers|9|||0:35|0:17|10/18/2026
+21981|6808|5k|5.0 kilometers|403|||40:34|37:56|10/18/2026
+21982|6807|5k|5.0 kilometers|1317|690|627|1:09:26|33:10|10/18/2026
+21983|6810|10k|10.0 kilometers|487|297|190|1:04:28|1:01:12|10/18/2026
+21984|6810|Silla_de_Ruedas|10.0 kilometers|5|4|1|41:19|33:58|10/18/2026
+21985|6809|General|5.0 kilometers|438|||41:45|41:24|10/18/2026
+21986|6809|Facultad_Empleado|5.0 kilometers|22|||45:10|48:54|10/18/2026
+21987|6809|Estudiante|5.0 kilometers|163|||46:14|46:44|10/18/2026
+21989|6811|5k|5.0 kilometers|424|||40:25|39:32|10/18/2026
+21990|6812|5k|5.0 kilometers|562|||44:25|44:56|10/18/2026
+22021|6821|5k|5.0 kilometers|85|44|41|38:19|35:50|10/24/2026
+22025|6822|5k|5.0 kilometers|247|126|121|1:19:14|37:58|10/24/2026
+22026|6772|21k (Nov 8)|21.0 kilometers|4851|||2:42:10|2:39:52|11/8/2026
+22028|6825|5k|5.0 kilometers|109|55|54|46:59|41:13|10/24/2026
+22029|6826|5k|5.0 kilometers|887|462|425|2:56:36|35:18|10/26/2026
+22031|6827|5k|5.0 kilometers|155|||41:45|41:34|10/25/2026
+22034|6829|5k|5.0 kilometers|323|||36:46|36:02|10/25/2026
+22093|6843|5k|5.0 kilometers|506|||40:52|40:16|10/31/2026
+22095|6845|3k|3.0 kilometers|882|||25:17|25:12|10/31/2026
+22096|6846|Sprint|0.75K Swim19K Bike5K Run|182|144|38|3:00:07|1:27:18|11/1/2026
+22097|6846|Dualo|5K Run20K Bike2.5K Run|28|16|12|1:22:29|1:20:23|11/1/2026
+22098|6846|Sprint_(Relevo)|0.75K Swim20K Bike5K Run|9|5|4|1:26:22|1:18:12|11/1/2026
+22099|6846|Dualo_(Relevo)|5K Run20K Bike2.5K Run|3|3||1:04:59|1:02:35|11/1/2026
+22100|6847|5k|5.0 kilometers|244|||1:05:36|59:56|10/31/2026
+22101|6843|Silla_de_Ruedas|5.0 kilometers|1|||46:58|46:58|10/31/2026
+22102|6848|5k|5.0 kilometers|521|||38:13|37:04|11/1/2026
+22103|6844|5k|5.0 kilometers|542|||1:59:49|38:59|11/1/2026
+22104|6849|5k|5.0 kilometers|580|||37:37|37:00|11/1/2026
+22105|6850|10k|10.0 kilometers|220|161|59|2:02:15|1:00:08|11/1/2026
+22106|6850|Silla_de_Ruedas|10.0 kilometers|1|1||45:06|45:06|11/1/2026
+22109|6852|5k|5.0 kilometers|180|101|79|36:12|35:11|11/4/2026
+22110|6852|1k_Empleados|1.0 kilometers|35|||26:42|24:21|11/4/2026
+22111|6852|5k_Empleados|5.0 kilometers|135|||41:58|42:16|11/4/2026
+22112|6852|1k|1.0 kilometers|1|||24:16|24:16|11/4/2026
+22134|6857|5k|5.0 kilometers|192|||52:30|53:03|11/7/2026
+22137|6772|Adaptada_5k|5.0 kilometers|3|||44:17|27:19|11/6/2026
+22138|6772|Adaptada_10k|10.0 kilometers|2|1|1|55:23|51:24|11/7/2026
+22139|6772|Adaptada_21k|21.0 kilometers|3|||2:56:10|2:06:25|11/8/2026
+22146|6859|5k|5.0 kilometers|687|384|303|36:51|35:06|11/11/2026
+22148|6860|5k|5.0 kilometers|84|52|32|30:37|28:48|11/12/2026
+22149|6860|2.5k|2.5 kilometers|26|||25:08|25:13|11/12/2026
+22152|6862|2k|2.0 kilometers|41|||19:25|18:51|11/14/2026
+22153|6862|5k|5.0 kilometers|563|||37:44|35:55|11/14/2026
+22154|6862|10k|10.0 kilometers|247|140|107|1:10:27|1:07:16|11/15/2026
+22155|6863|5k|5.0 kilometers|1242|||45:25|43:58|11/14/2026
+22156|6864|5k|5.0 kilometers|98|49|49|48:13|47:47|11/14/2026
+22157|6862|Silla_de_Rueda|5.0 kilometers|1|1||15:01|15:01|11/14/2026
+22158|6865|2_millas|2.0 miles|121|67|54|21:17|21:17|11/14/2026
+22159|6867|5k|5.0 kilometers|222|116|106|1:21:16|40:14|11/14/2026
+22160|6868|3k|3.0 kilometers|172|||25:37|25:18|11/14/2026
+22161|6869|5k|5.0 kilometers|540|||40:16|40:08|11/14/2026
+22162|6870|4.5k|4.5 kilometers|407|||36:24|35:44|11/15/2026
+22163|6871|5k|5.0 kilometers|218|109|109|36:00|34:46|11/15/2026
+22164|6872|5k|5.0 kilometers|273|190|83|39:21|38:04|11/15/2026
+22165|6873|5k|5.0 kilometers|182|96|86|38:09|36:46|11/15/2026
+22170|6877|21k|13.1 miles|1746|1119|627|2:19:38|2:15:38|11/22/2026
+22171|6877|5k|3.1 miles|464|||41:05|39:15|11/22/2026
+22172|6877|Silla_de_Ruedas_(21k)|13.1 miles|3|2|1|1:41:25|1:51:08|11/22/2026
+22174|6878|4.5k|4.5 kilometers|299|||42:17|42:08|11/21/2026
+22175|6879|5k|5.0 kilometers|470|||39:50|38:59|11/21/2026
+22176|6880|5k_(Público_General)|3.1 miles|364|207|157|30:50|29:02|11/21/2026
+22177|6880|5k_(Empleados_HGC)|3.1 miles|14|||36:52|33:07|11/21/2026
+22178|6881|5K|5.0 kilometers|127|67|60|35:03|33:15|11/21/2026
+22179|6881|Silla_de_Ruedas|5.0 kilometers|2|2||18:12|15:38|11/21/2026
+22180|6882|5k|5.0 kilometers|100|59|41|37:27|35:03|11/22/2026
+22181|6883|5k|5.0 kilometers|175|94|81|36:33|36:16|11/22/2026
+22188|6885|5k|5.0 kilometers|286|155|131|37:12|35:34|11/22/2026
+22189|6886|5K|3.1 miles|510|265|245|48:00|37:46|11/22/2026
+22190|6886|Silla_de_Ruedas|3.1 miles|6|4|2|37:15|27:35|11/22/2026
+22198|6888|5k|3.1 miles|358|||35:58|35:22|11/28/2026
+22199|6888|21k|13.1 miles|1765|1127|638|2:14:14|2:10:34|11/29/2026
+22200|6888|silla_de_Ruedas|13.1 miles|3|2|1|1:29:29|1:05:22|11/29/2026
+22201|6888|Silla_de_Ruedas_5k|3.1 miles|3|2|1|26:21|17:21|11/28/2026
+22207|6891|5k|5.0 kilometers|195|||35:07|34:39|11/26/2026
+22208|6892|5k|3.1 miles|1996|||36:27|34:36|11/26/2026
+22209|6892|Silla_de_Ruedas_5k|3.11 miles|1|||23:16|23:16|11/26/2026
+22210|6893|5k|5.0 kilometers|1571|||41:02|40:27|11/28/2026
+22211|6894|10k|10.0 kilometers|340|187|153|1:17:29|1:15:14|11/28/2026
+22212|6894|Silla_de_Ruedas|10.0 kilometers|5|4|1|44:55|31:14|11/28/2026
+22213|6895|200M|0.2 kilometers|10|||0:50|0:48|11/28/2026
+22214|6895|300M|0.3 kilometers|9|||1:15|1:09|11/28/2026
+22215|6895|400M|0.4 kilometers|9|||1:41|1:32|11/28/2026
+22216|6895|500M|0.5 kilometers|13|||1:54|1:47|11/28/2026
+22217|6895|600M|0.6 kilometers|1|||2:36|2:36|11/28/2026
+22218|6895|700M|0.7 kilometers|6|3|3|22:30|4:35|11/28/2026
+22219|6895|5k|5.0 kilometers|61|34|27|32:55|32:00|11/28/2026
+22222|6897|5k|5.0 kilometers|1199|||41:50|40:04|11/29/2026
+22223|6898|5k|5.0 kilometers|893|||41:26|40:50|11/29/2026
+20271|6171|21K General|21.0 kilometers|4251|2824|1427|2:19:25||3/1/2026
+20272|6171|21K Wheelchair|21.0 kilometers|4|3|1|2:21:18|2:33:45|3/1/2026
